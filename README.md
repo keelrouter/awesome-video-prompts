@@ -8,21 +8,25 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 
 ## 今日热门模型 / Today's trending models
 
-统计仅来自 2026-12-01 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
+统计仅来自 2026-12-02 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
 
 | 模型 tag | 出现次数 |
 | --- | ---: |
 | [`grok-imagine`](#tag-grok-imagine) | 4 |
-| [`kling`](#tag-kling) | 2 |
-| [`runway`](#tag-runway) | 2 |
-| [`sora`](#tag-sora) | 2 |
-| [`veo`](#tag-veo) | 2 |
+| [`chatgpt`](#tag-chatgpt) | 1 |
+| [`claude`](#tag-claude) | 1 |
 | [`seedance`](#tag-seedance) | 1 |
+| [`suno`](#tag-suno) | 1 |
+| [`veo`](#tag-veo) | 1 |
 
 ## 按模型浏览 / Browse by tag
 
 ### <a id="tag-grok-imagine"></a>`grok-imagine`
 
+- [Grok Imagine：雨夜东京拉面店外的四镜头真人电影感短片](https://x.com/minchoi/status/2127624472048050384) — @minchoi · 193 likes · 15 reposts · 112 bookmarks
+- [Grok 上快节奏日式动画 OP 视觉提示词](https://x.com/Skyebrows/status/2127885748904853529) — @Skyebrows · 45 likes · 2 reposts · 2 bookmarks
+- [用 Claude 把歌词拆成 Grok Imagine 分镜提示词](https://x.com/free_ai_guides/status/2127719411897565496) — @free_ai_guides · 18 likes · 2 reposts · 26 bookmarks
+- [Grok Imagine《冰川决斗》图像与视频提示词](https://x.com/DavidLi36143625/status/2127877373471396154) — @DavidLi36143625 · 2 likes · 0 reposts · 1 bookmarks
 - [Grok Imagine：钩针双曲面缓缓起伏（循环）](https://x.com/carolletta/status/2127387213520633976) — @carolletta · 29 likes · 2 reposts · 0 bookmarks
 - [Grok Imagine：《瓷与金的极乐》十五秒分镜系列](https://x.com/DavidLi36143625/status/2127263702806392952) — @DavidLi36143625 · 1 likes · 0 reposts · 1 bookmarks
 - [Grok Imagine：柿色与柏色阅读沙龙](https://x.com/DavidLi36143625/status/2127426442783027267) — @DavidLi36143625 · 1 likes · 0 reposts · 1 bookmarks
@@ -32,6 +36,42 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 - [Grok Imagine Agent：多镜头完整提示词组](https://x.com/DavidLi36143625/status/2126209376415559815) — @DavidLi36143625 · 1 likes · 0 reposts · 1 bookmarks
 - [Grok Imagine：山地度假村温室 editorial 图转视频](https://x.com/DavidLi36143625/status/2126308345472852463) — @DavidLi36143625 · 1 likes · 0 reposts · 1 bookmarks
 - [Grok Imagine Agent：Little Ember Wings 多镜头完整提示词组](https://x.com/DavidLi36143625/status/2125919161398485262) — @DavidLi36143625 · 1 likes · 0 reposts · 1 bookmarks
+
+### <a id="tag-chatgpt"></a>`chatgpt`
+
+- [ChatGPT 分镜板 + Seedance：短片《The Last Biscuit》](https://x.com/HeyAbhishek/status/2127738749702565963) — @HeyAbhishek · 88 likes · 7 reposts · 96 bookmarks
+- [把爆款视频拆成图生视频分镜](https://x.com/TawohAwa/status/2127036383407530368) — @TawohAwa · 2 likes · 0 reposts · 1 bookmarks
+- [用对话生成角色一致的短剧分镜提示词](https://x.com/TawohAwa/status/2127036374888898763) — @TawohAwa · 2 likes · 0 reposts · 0 bookmarks
+- [短视频导演：脚本、分镜与生图提示词模板](https://x.com/touming269892/status/2126133917216395637) — @touming269892 · 4 likes · 0 reposts · 0 bookmarks
+- [30 秒告别短片工作流（含 Veo / Kling 示例提示词）](https://x.com/AIPulseNewsX/status/2126020754160689611) — @AIPulseNewsX · 10 likes · 2 reposts · 5 bookmarks
+
+### <a id="tag-claude"></a>`claude`
+
+- [用 Claude 把歌词拆成 Grok Imagine 分镜提示词](https://x.com/free_ai_guides/status/2127719411897565496) — @free_ai_guides · 18 likes · 2 reposts · 26 bookmarks
+- [把爆款视频拆成图生视频分镜](https://x.com/TawohAwa/status/2127036383407530368) — @TawohAwa · 2 likes · 0 reposts · 1 bookmarks
+- [AI 视频角色一致性系统（含可复制提示词）](https://x.com/CanKilincYT/status/2126365523407499674) — @CanKilincYT · 9 likes · 2 reposts · 20 bookmarks
+- [短视频导演：脚本、分镜与生图提示词模板](https://x.com/touming269892/status/2126133917216395637) — @touming269892 · 4 likes · 0 reposts · 0 bookmarks
+- [30 秒告别短片工作流（含 Veo / Kling 示例提示词）](https://x.com/AIPulseNewsX/status/2126020754160689611) — @AIPulseNewsX · 10 likes · 2 reposts · 5 bookmarks
+
+### <a id="tag-seedance"></a>`seedance`
+
+- [ChatGPT 分镜板 + Seedance：短片《The Last Biscuit》](https://x.com/HeyAbhishek/status/2127738749702565963) — @HeyAbhishek · 88 likes · 7 reposts · 96 bookmarks
+- [Seedance 2.5：Lady Kureha 十四镜斗剑短片](https://x.com/itsPixieVerse/status/2127362251573301622) — @itsPixieVerse · 858 likes · 62 reposts · 562 bookmarks
+- [历史故事频道：角色、选题、脚本与分镜提示词](https://x.com/daodao166888/status/2126647256128573583) — @daodao166888 · 8 likes · 0 reposts · 25 bookmarks
+
+### <a id="tag-suno"></a>`suno`
+
+- [用 Claude 把歌词拆成 Grok Imagine 分镜提示词](https://x.com/free_ai_guides/status/2127719411897565496) — @free_ai_guides · 18 likes · 2 reposts · 26 bookmarks
+- [30 秒告别短片工作流（含 Veo / Kling 示例提示词）](https://x.com/AIPulseNewsX/status/2126020754160689611) — @AIPulseNewsX · 10 likes · 2 reposts · 5 bookmarks
+- [Grok Imagine Agent：Little Ember Wings 多镜头完整提示词组](https://x.com/DavidLi36143625/status/2125919161398485262) — @DavidLi36143625 · 1 likes · 0 reposts · 1 bookmarks
+
+### <a id="tag-veo"></a>`veo`
+
+- [在 Gemini 里用 Veo 续拍《宋朝点茶》的示例提示词与流程](https://x.com/vincent_ddup/status/2127759118265962999) — @vincent_ddup · 23 likes · 0 reposts · 13 bookmarks
+- [竖屏仙侠短剧《破葫芦灵露》第一集分镜脚本](https://x.com/MrPromptStudio/status/2127383790901436471) — @MrPromptStudio · 5 likes · 0 reposts · 3 bookmarks
+- [竖屏无限流短剧《未登记副本》第一集分镜脚本](https://x.com/MrPromptStudio/status/2127401549160960469) — @MrPromptStudio · 4 likes · 1 reposts · 2 bookmarks
+- [AI 视频角色一致性系统（含可复制提示词）](https://x.com/CanKilincYT/status/2126365523407499674) — @CanKilincYT · 9 likes · 2 reposts · 20 bookmarks
+- [30 秒告别短片工作流（含 Veo / Kling 示例提示词）](https://x.com/AIPulseNewsX/status/2126020754160689611) — @AIPulseNewsX · 10 likes · 2 reposts · 5 bookmarks
 
 ### <a id="tag-kling"></a>`kling`
 
@@ -52,32 +92,6 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 
 - [竖屏仙侠短剧《破葫芦灵露》第一集分镜脚本](https://x.com/MrPromptStudio/status/2127383790901436471) — @MrPromptStudio · 5 likes · 0 reposts · 3 bookmarks
 - [竖屏无限流短剧《未登记副本》第一集分镜脚本](https://x.com/MrPromptStudio/status/2127401549160960469) — @MrPromptStudio · 4 likes · 1 reposts · 2 bookmarks
-
-### <a id="tag-veo"></a>`veo`
-
-- [竖屏仙侠短剧《破葫芦灵露》第一集分镜脚本](https://x.com/MrPromptStudio/status/2127383790901436471) — @MrPromptStudio · 5 likes · 0 reposts · 3 bookmarks
-- [竖屏无限流短剧《未登记副本》第一集分镜脚本](https://x.com/MrPromptStudio/status/2127401549160960469) — @MrPromptStudio · 4 likes · 1 reposts · 2 bookmarks
-- [AI 视频角色一致性系统（含可复制提示词）](https://x.com/CanKilincYT/status/2126365523407499674) — @CanKilincYT · 9 likes · 2 reposts · 20 bookmarks
-- [30 秒告别短片工作流（含 Veo / Kling 示例提示词）](https://x.com/AIPulseNewsX/status/2126020754160689611) — @AIPulseNewsX · 10 likes · 2 reposts · 5 bookmarks
-
-### <a id="tag-seedance"></a>`seedance`
-
-- [Seedance 2.5：Lady Kureha 十四镜斗剑短片](https://x.com/itsPixieVerse/status/2127362251573301622) — @itsPixieVerse · 858 likes · 62 reposts · 562 bookmarks
-- [历史故事频道：角色、选题、脚本与分镜提示词](https://x.com/daodao166888/status/2126647256128573583) — @daodao166888 · 8 likes · 0 reposts · 25 bookmarks
-
-### <a id="tag-chatgpt"></a>`chatgpt`
-
-- [把爆款视频拆成图生视频分镜](https://x.com/TawohAwa/status/2127036383407530368) — @TawohAwa · 2 likes · 0 reposts · 1 bookmarks
-- [用对话生成角色一致的短剧分镜提示词](https://x.com/TawohAwa/status/2127036374888898763) — @TawohAwa · 2 likes · 0 reposts · 0 bookmarks
-- [短视频导演：脚本、分镜与生图提示词模板](https://x.com/touming269892/status/2126133917216395637) — @touming269892 · 4 likes · 0 reposts · 0 bookmarks
-- [30 秒告别短片工作流（含 Veo / Kling 示例提示词）](https://x.com/AIPulseNewsX/status/2126020754160689611) — @AIPulseNewsX · 10 likes · 2 reposts · 5 bookmarks
-
-### <a id="tag-claude"></a>`claude`
-
-- [把爆款视频拆成图生视频分镜](https://x.com/TawohAwa/status/2127036383407530368) — @TawohAwa · 2 likes · 0 reposts · 1 bookmarks
-- [AI 视频角色一致性系统（含可复制提示词）](https://x.com/CanKilincYT/status/2126365523407499674) — @CanKilincYT · 9 likes · 2 reposts · 20 bookmarks
-- [短视频导演：脚本、分镜与生图提示词模板](https://x.com/touming269892/status/2126133917216395637) — @touming269892 · 4 likes · 0 reposts · 0 bookmarks
-- [30 秒告别短片工作流（含 Veo / Kling 示例提示词）](https://x.com/AIPulseNewsX/status/2126020754160689611) — @AIPulseNewsX · 10 likes · 2 reposts · 5 bookmarks
 
 ### <a id="tag-gemini"></a>`gemini`
 
@@ -128,11 +142,6 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 
 - [Magnific Move：矢量描边运动合成](https://x.com/magnific/status/2126356401836724723) — @magnific · 2 likes · 0 reposts · 1 bookmarks
 
-### <a id="tag-suno"></a>`suno`
-
-- [30 秒告别短片工作流（含 Veo / Kling 示例提示词）](https://x.com/AIPulseNewsX/status/2126020754160689611) — @AIPulseNewsX · 10 likes · 2 reposts · 5 bookmarks
-- [Grok Imagine Agent：Little Ember Wings 多镜头完整提示词组](https://x.com/DavidLi36143625/status/2125919161398485262) — @DavidLi36143625 · 1 likes · 0 reposts · 1 bookmarks
-
 ### <a id="tag-elevenlabs"></a>`elevenlabs`
 
 - [30 秒告别短片工作流（含 Veo / Kling 示例提示词）](https://x.com/AIPulseNewsX/status/2126020754160689611) — @AIPulseNewsX · 10 likes · 2 reposts · 5 bookmarks
@@ -143,115 +152,143 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 
 ## 最新收集 / Latest collection
 
+- **[2026-12-02](archive/2026-12-02.md)** — 6 条
 - **[2026-12-01](archive/2026-12-01.md)** — 7 条
 - **[2026-11-30](archive/2026-11-30.md)** — 6 条
 - **[2026-11-29](archive/2026-11-29.md)** — 6 条
 - **[2026-11-28](archive/2026-11-28.md)** — 10 条
 - **[2026-11-27](archive/2026-11-27.md)** — 2 条
 
-### 2026-12-01 精选
+### 2026-12-02 精选
 
-完整正文、热度数字与原帖链接见 [archive/2026-12-01.md](archive/2026-12-01.md)。下方长提示词只展示节选。
+完整正文、热度数字与原帖链接见 [archive/2026-12-02.md](archive/2026-12-02.md)。下方长提示词只展示节选。
 
-### Seedance 2.5：Lady Kureha 十四镜斗剑短片
-
-- **模型 tags：** `seedance`
-- **来源：** [https://x.com/itsPixieVerse/status/2127362251573301622](https://x.com/itsPixieVerse/status/2127362251573301622)
-- **作者：** [@itsPixieVerse](https://x.com/itsPixieVerse)
-- 所属讨论串：https://x.com/itsPixieVerse/status/2127362251573301622
-- 同组回复：https://x.com/itsPixieVerse/status/2127362264298590376
-- **热度：** 858 likes · 62 reposts · 562 bookmarks
-- **发布时间：** 2026-11-30 19:20 CST (UTC+8)
-- **收集时间：** 2026-12-01 09:23 CST (UTC+8)
-
-**提示词正文：**
-
-> Seedance 2.5 Prompt:
->
-> Cinematic 2.5D animation in the style of fully painterly rendering, characters and environments look like gouache concept-art paintings in motion, visible brush texture on skin, cloth and buildings, flat posterized color blocks with hard-edged light shapes, matte finish, soft filmic volumetric lighting, shallow depth of field. NOT flat 2D cartoon, NO bold black outlines, NO cel-shading, NOT glossy CGI, NOT Unreal Engine, NO photorealism, no plastic skin.
->
-> …（全文见 [archive/2026-12-01.md](archive/2026-12-01.md)）
-
-### Grok Imagine：钩针双曲面缓缓起伏（循环）
+### Grok Imagine：雨夜东京拉面店外的四镜头真人电影感短片
 
 - **模型 tags：** `grok-imagine`
-- **来源：** [https://x.com/carolletta/status/2127387213520633976](https://x.com/carolletta/status/2127387213520633976)
-- **作者：** [@carolletta](https://x.com/carolletta)
-- **热度：** 29 likes · 2 reposts · 0 bookmarks
-- **发布时间：** 2026-11-30 21:00 CST (UTC+8)
-- **收集时间：** 2026-12-01 09:23 CST (UTC+8)
+- **来源：** [https://x.com/minchoi/status/2127624472048050384](https://x.com/minchoi/status/2127624472048050384)
+- **作者：** [@minchoi](https://x.com/minchoi)
+- 所属讨论串：https://x.com/minchoi/status/2127624472048050384
+- 同组回复：https://x.com/minchoi/status/2127624598543888541
+- **热度：** 193 likes · 15 reposts · 112 bookmarks
+- **发布时间：** 2026-12-01 12:42 CST (UTC+8)
+- **收集时间：** 2026-12-02 09:23 CST (UTC+8)
 
 **提示词正文：**
 
-> the crochet hyperbolic ruffles gently breathe and undulate in a slow pulse, seamless loop, static camera, soft fibre sounds, no music
+> Grok Imagine
+>
+> PROMPT:
+> Photoreal live-action cinematic video, 15 seconds, 16:9, no on-screen text, no logos, no watermark.
+>
+> A continuous nighttime sequence on a rainy Tokyo street. Heavy rain. Wet asphalt with strong neon and traffic reflections. Taxis and a city bus passing, stacked vertical Japanese signage glowing red and white, traffic lights, a crosswalk, and other pedestrians with umbrellas in the background.
+>
+> …（全文见 [archive/2026-12-02.md](archive/2026-12-02.md)）
 
-### 竖屏仙侠短剧《破葫芦灵露》第一集分镜脚本
+### ChatGPT 分镜板 + Seedance：短片《The Last Biscuit》
 
-- **模型 tags：** `kling` `sora` `runway` `veo`
-- **来源：** [https://x.com/MrPromptStudio/status/2127383790901436471](https://x.com/MrPromptStudio/status/2127383790901436471)
-- **作者：** [@MrPromptStudio](https://x.com/MrPromptStudio)
-- 所属讨论串：https://x.com/MrPromptStudio/status/2127383790901436471
-- 同组回复：https://x.com/MrPromptStudio/status/2127383825751871873
-- **热度：** 5 likes · 0 reposts · 3 bookmarks
-- **发布时间：** 2026-11-30 20:46 CST (UTC+8)
-- **收集时间：** 2026-12-01 09:23 CST (UTC+8)
+- **模型 tags：** `chatgpt` `seedance`
+- **来源：** [https://x.com/HeyAbhishek/status/2127738749702565963](https://x.com/HeyAbhishek/status/2127738749702565963)
+- **作者：** [@HeyAbhishek](https://x.com/HeyAbhishek)
+- 所属讨论串：https://x.com/HeyAbhishek/status/2127738749702565963
+- 同组回复：https://x.com/HeyAbhishek/status/2127738778391564677
+- 同组回复：https://x.com/HeyAbhishek/status/2127738825803956382
+- **热度：** 88 likes · 7 reposts · 96 bookmarks
+- **发布时间：** 2026-12-01 20:17 CST (UTC+8)
+- **收集时间：** 2026-12-02 09:23 CST (UTC+8)
 
 **提示词正文：**
 
-> 【Story Synopsis】
-> High above the clouds, immortal sword cultivators soar across jade peaks, chasing eternal life. Down at the muddy foot of the mountain, a mortal laborer born with shattered "trash" spiritual roots spends ten years weeding withered herb plots just to survive.
+> Step 1: Create your storyboard
 >
-> …（全文见 [archive/2026-12-01.md](archive/2026-12-01.md)）
-
-### 竖屏无限流短剧《未登记副本》第一集分镜脚本
-
-- **模型 tags：** `kling` `sora` `runway` `veo`
-- **来源：** [https://x.com/MrPromptStudio/status/2127401549160960469](https://x.com/MrPromptStudio/status/2127401549160960469)
-- **作者：** [@MrPromptStudio](https://x.com/MrPromptStudio)
-- 所属讨论串：https://x.com/MrPromptStudio/status/2127401549160960469
-- 同组回复：https://x.com/MrPromptStudio/status/2127401589728264602
-- **热度：** 4 likes · 1 reposts · 2 bookmarks
-- **发布时间：** 2026-11-30 21:57 CST (UTC+8)
-- **收集时间：** 2026-12-01 09:23 CST (UTC+8)
-
-**提示词正文：**
-
-> 【Story Synopsis】
+> Start by mapping out your entire scene in a single image using ChatGPT.
 >
-> In a world ruled by the Global Survival Trials, every deadly dungeon from F-Rank to S-Rank is cataloged, livestreamed, and dissected by elite guilds. Veteran players survive by memorizing walkthroughs. Rookies survive by praying.
-> During his very first selection, a quiet, sharp-eyed rookie is framed by an arrogant guild captain and shoved straight into a cordoned-off, malfunctioning black portal nobody has touched in five years.
+> Prompt to use:
 >
-> …（全文见 [archive/2026-12-01.md](archive/2026-12-01.md)）
+> "Create a single vertical animation pre-production board for an original emotional 3D animated short film titled “The Last Biscuit”.
+>
+> The output must be one image only and combine:
+> 1. a character design sheet
+> 2. a hand-drawn storyboard page
+>
+> …（全文见 [archive/2026-12-02.md](archive/2026-12-02.md)）
 
-### Grok Imagine：《瓷与金的极乐》十五秒分镜系列
+### Grok 上快节奏日式动画 OP 视觉提示词
 
 - **模型 tags：** `grok-imagine`
-- **来源：** [https://x.com/DavidLi36143625/status/2127263702806392952](https://x.com/DavidLi36143625/status/2127263702806392952)
+- **来源：** [https://x.com/Skyebrows/status/2127885748904853529](https://x.com/Skyebrows/status/2127885748904853529)
+- **作者：** [@Skyebrows](https://x.com/Skyebrows)
+- 所属讨论串：https://x.com/Skyebrows/status/2127885748904853529
+- 同组回复：https://x.com/Skyebrows/status/2127886048696885614
+- **热度：** 45 likes · 2 reposts · 2 bookmarks
+- **发布时间：** 2026-12-02 06:01 CST (UTC+8)
+- **收集时间：** 2026-12-02 09:23 CST (UTC+8)
+
+**提示词正文：**
+
+> Note that the music is very hit or miss rn with 720p
+>
+> "catchy japanese uplifting pop music, initial style color and lighting perfectly preserved, ultra stylish Upbeat anime opening, eight quick cuts, bouncy full-cast lean-in, overanimated slice-of-life, playful dancing, cute expressions, brief combat, rotating character subsets, colorful abstract environments, moving camera, extreme foreshortening, fisheye, STUDIO TRIGGER sakuga, dramatic backlighting, saturated colors, rainbow glints, crystal-c
+>
+> …（全文见 [archive/2026-12-02.md](archive/2026-12-02.md)）
+
+### 在 Gemini 里用 Veo 续拍《宋朝点茶》的示例提示词与流程
+
+- **模型 tags：** `veo`
+- **来源：** [https://x.com/vincent_ddup/status/2127759118265962999](https://x.com/vincent_ddup/status/2127759118265962999)
+- **作者：** [@vincent_ddup](https://x.com/vincent_ddup)
+- **热度：** 23 likes · 0 reposts · 13 bookmarks
+- **发布时间：** 2026-12-01 21:38 CST (UTC+8)
+- **收集时间：** 2026-12-02 09:23 CST (UTC+8)
+
+**提示词正文：**
+
+> 简单总结一下在Gemini APP里用Veo制作视频的小经验：
+>
+> 1、单次视频生成长度10秒，超过的需要拼接。
+>
+> 2、拼接总时长约40秒，再长就需要手动去拼接。我做的几个超过1分钟的是拿到muse里拼接的。
+> 示例Prompt：不要延长上一段了，直接新开一条独立视频，用同样的 BBC 纪实风格、英文旁白、中英同步字幕和古琴配乐，生成《宋朝点茶》下半部的 Scene 4（茶百戏与宋代茶点）
+>
+> 3、视频制作之前，建议要写剧本、分镜、配乐指导、旁白要求与运镜脚本等，如果要看更细节，可以设计分镜图。他会按照最长10秒的时间轴出画面、景别、运镜方式和音效提示词
+>
+> 4、Gemini自带的BGM配乐很好用，不需要跨平台去制作，让他按照你的故事情节自动去制作就可以。
+>
+> 5、他会总结完整的prompt，并且分好了每一段的拍摄所有参数和内容。
+>
+> 6、给指令：开始拍摄第一段，然后：继续下一段。他就给你一个最长约40秒的完成视频
+>
+> 下面短片就是按照这个流程制作出来的，也是一次成片，如果你要求很高，可以改的更好。
+
+### 用 Claude 把歌词拆成 Grok Imagine 分镜提示词
+
+- **模型 tags：** `claude` `suno` `grok-imagine`
+- **来源：** [https://x.com/free_ai_guides/status/2127719411897565496](https://x.com/free_ai_guides/status/2127719411897565496)
+- **作者：** [@free_ai_guides](https://x.com/free_ai_guides)
+- **热度：** 18 likes · 2 reposts · 26 bookmarks
+- **发布时间：** 2026-12-01 19:00 CST (UTC+8)
+- **收集时间：** 2026-12-02 09:23 CST (UTC+8)
+
+**提示词正文：**
+
+> Elon shared a music video this weekend that was made start to finish with AI.
+>
+> The maker used Suno for the song, Claude as the director and Grok Imagine for the shots. You can copy the setup in 3 steps:
+>
+> Step 1: Make the song in Suno. Describe the mood and paste your lyrics, or let it write them.
+>
+> Step 2: Give Claude the lyrics with this prompt:
+>
+> …（全文见 [archive/2026-12-02.md](archive/2026-12-02.md)）
+
+### Grok Imagine《冰川决斗》图像与视频提示词
+
+- **模型 tags：** `grok-imagine`
+- **来源：** [https://x.com/DavidLi36143625/status/2127877373471396154](https://x.com/DavidLi36143625/status/2127877373471396154)
 - **作者：** [@DavidLi36143625](https://x.com/DavidLi36143625)
-- **热度：** 1 likes · 0 reposts · 1 bookmarks
-- **发布时间：** 2026-11-30 12:49 CST (UTC+8)
-- **收集时间：** 2026-12-01 09:23 CST (UTC+8)
-
-**提示词正文：**
-
-> Instruction for Grok Imagine Agent:
-> Do not stitch clips. Only create images and videos.
-> Each video is always 15 seconds.
-> Create each clip using the prompt pair: image prompt for seed image generation, video prompt to turn the image into a video.
->
-> Clip 1 - Porcelain Oasis Above Turquoise
-> IMAGE PROMPT
->
-> …（全文见 [archive/2026-12-01.md](archive/2026-12-01.md)）
-
-### Grok Imagine：柿色与柏色阅读沙龙
-
-- **模型 tags：** `grok-imagine`
-- **来源：** [https://x.com/DavidLi36143625/status/2127426442783027267](https://x.com/DavidLi36143625/status/2127426442783027267)
-- **作者：** [@DavidLi36143625](https://x.com/DavidLi36143625)
-- **热度：** 1 likes · 0 reposts · 1 bookmarks
-- **发布时间：** 2026-11-30 23:36 CST (UTC+8)
-- **收集时间：** 2026-12-01 09:23 CST (UTC+8)
+- **热度：** 2 likes · 0 reposts · 1 bookmarks
+- **发布时间：** 2026-12-02 05:27 CST (UTC+8)
+- **收集时间：** 2026-12-02 09:23 CST (UTC+8)
 
 **提示词正文：**
 
@@ -259,40 +296,12 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 > #GrokImaginePromptShare
 >
 > TITLE
-> Persimmon and Cypress Salon
->
-> COLOR THEME
-> Chalk Travertine (#E6DCD0), Spiced Persimmon (#C05A3B), Deep Cypress (#29423C)
->
-> IMAGE PROMPT (Theme)
-> 1:1 square overhead flat-lay studio photograph presenting a cohesive 3-color palette using Dyed Silk & Linen Swatches arranged artfully on a pale stone surface in soft diffused daylight
->
-> …（全文见 [archive/2026-12-01.md](archive/2026-12-01.md)）
-
-### Grok Imagine：峡谷沙龙的暮光唤醒
-
-- **模型 tags：** `grok-imagine`
-- **来源：** [https://x.com/DavidLi36143625/status/2127226490605670818](https://x.com/DavidLi36143625/status/2127226490605670818)
-- **作者：** [@DavidLi36143625](https://x.com/DavidLi36143625)
-- **热度：** 1 likes · 0 reposts · 1 bookmarks
-- **发布时间：** 2026-11-30 10:21 CST (UTC+8)
-- **收集时间：** 2026-12-01 09:23 CST (UTC+8)
-
-**提示词正文：**
-
-> Video created with @Grok @Imagine
-> #GrokImaginePromptShare
->
-> TITLE
-> Twilight Awakening in the Canyon Salon
->
-> COLOR THEME
-> Copper, Umber & Pearl
+> Duel on the Glacier
 >
 > IMAGE PROMPT
-> An architectural editorial photograph in a balanced square 1:1 composition of an uninhabited luxury desert canyon resort salon, framed from a slightly elevated three-quarter perspective overlooking a sunken conversational lounge
+> A crisp dynamic shot in a 1:1 square composition inside a jagged frozen glacier canyon swept by blowing snow. A slender female warrior in a black bodysuit wields twin glowing orange energy blades, facing a bulky male warrior in heavy white fur and jagged pale-blue frost armor, gripping a long curved pale-blue ice blade
 >
-> …（全文见 [archive/2026-12-01.md](archive/2026-12-01.md)）
+> …（全文见 [archive/2026-12-02.md](archive/2026-12-02.md)）
 
 ## 收录标准 / Criteria
 
