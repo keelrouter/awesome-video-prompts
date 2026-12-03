@@ -8,21 +8,67 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 
 ## 今日热门模型 / Today's trending models
 
-统计仅来自 2026-12-02 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
+统计仅来自 2026-12-03 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
 
 | 模型 tag | 出现次数 |
 | --- | ---: |
-| [`grok-imagine`](#tag-grok-imagine) | 4 |
-| [`chatgpt`](#tag-chatgpt) | 1 |
-| [`claude`](#tag-claude) | 1 |
-| [`seedance`](#tag-seedance) | 1 |
-| [`suno`](#tag-suno) | 1 |
-| [`veo`](#tag-veo) | 1 |
+| [`kling`](#tag-kling) | 4 |
+| [`midjourney`](#tag-midjourney) | 4 |
+| [`runway`](#tag-runway) | 4 |
+| [`sora`](#tag-sora) | 4 |
+| [`grok-imagine`](#tag-grok-imagine) | 3 |
+| [`veo`](#tag-veo) | 3 |
 
 ## 按模型浏览 / Browse by tag
 
+### <a id="tag-kling"></a>`kling`
+
+- [竖屏短剧《The Dragon Girl of Monster Peak》分镜提示词](https://x.com/MrPromptStudio/status/2127945060255932609) — @MrPromptStudio · 10 likes · 0 reposts · 4 bookmarks
+- [《The Milkman of Sector 9》30 秒分镜与视频提示词](https://x.com/EasternDaylight/status/2127941577838297182) — @EasternDaylight · 0 likes · 0 reposts · 1 bookmarks
+- [竖屏短剧 The Mortal Luna Episode 1 分镜提示词](https://x.com/MrPromptStudio/status/2127939879220994174) — @MrPromptStudio · 1 likes · 0 reposts · 0 bookmarks
+- [竖屏短剧 The Mortal Luna Episode 2 分镜提示词](https://x.com/MrPromptStudio/status/2127942995769201144) — @MrPromptStudio · 1 likes · 0 reposts · 0 bookmarks
+- [竖屏仙侠短剧《破葫芦灵露》第一集分镜脚本](https://x.com/MrPromptStudio/status/2127383790901436471) — @MrPromptStudio · 5 likes · 0 reposts · 3 bookmarks
+- [竖屏无限流短剧《未登记副本》第一集分镜脚本](https://x.com/MrPromptStudio/status/2127401549160960469) — @MrPromptStudio · 4 likes · 1 reposts · 2 bookmarks
+- [Kling 4：15 秒直视镜头独白「Making Your Own Rules」](https://x.com/PrometheanAIX/status/2127041372548927927) — @PrometheanAIX · 28 likes · 2 reposts · 2 bookmarks
+- [Kling 4.0：赛博朋克超级英雄 15 秒预告](https://x.com/MeenakshiYACS/status/2126609548379324879) — @MeenakshiYACS · 59 likes · 3 reposts · 3 bookmarks
+- [历史故事频道：角色、选题、脚本与分镜提示词](https://x.com/daodao166888/status/2126647256128573583) — @daodao166888 · 8 likes · 0 reposts · 25 bookmarks
+- [Kling 4.0：午夜雨中的迷你花店](https://x.com/ArloVeyn/status/2126803672138940782) — @ArloVeyn · 2 likes · 0 reposts · 0 bookmarks
+- [30 秒告别短片工作流（含 Veo / Kling 示例提示词）](https://x.com/AIPulseNewsX/status/2126020754160689611) — @AIPulseNewsX · 10 likes · 2 reposts · 5 bookmarks
+
+### <a id="tag-midjourney"></a>`midjourney`
+
+- [竖屏短剧《The Dragon Girl of Monster Peak》分镜提示词](https://x.com/MrPromptStudio/status/2127945060255932609) — @MrPromptStudio · 10 likes · 0 reposts · 4 bookmarks
+- [《The Milkman of Sector 9》30 秒分镜与视频提示词](https://x.com/EasternDaylight/status/2127941577838297182) — @EasternDaylight · 0 likes · 0 reposts · 1 bookmarks
+- [竖屏短剧 The Mortal Luna Episode 1 分镜提示词](https://x.com/MrPromptStudio/status/2127939879220994174) — @MrPromptStudio · 1 likes · 0 reposts · 0 bookmarks
+- [竖屏短剧 The Mortal Luna Episode 2 分镜提示词](https://x.com/MrPromptStudio/status/2127942995769201144) — @MrPromptStudio · 1 likes · 0 reposts · 0 bookmarks
+- [历史故事频道：角色、选题、脚本与分镜提示词](https://x.com/daodao166888/status/2126647256128573583) — @daodao166888 · 8 likes · 0 reposts · 25 bookmarks
+- [Magi-2 + Midjourney：蒸汽朋克 30 秒无缝循环](https://x.com/minuitIA/status/2126392473895272572) — @minuitIA · 3 likes · 0 reposts · 0 bookmarks
+- [AI 视频角色一致性系统（含可复制提示词）](https://x.com/CanKilincYT/status/2126365523407499674) — @CanKilincYT · 9 likes · 2 reposts · 20 bookmarks
+- [30 秒告别短片工作流（含 Veo / Kling 示例提示词）](https://x.com/AIPulseNewsX/status/2126020754160689611) — @AIPulseNewsX · 10 likes · 2 reposts · 5 bookmarks
+
+### <a id="tag-runway"></a>`runway`
+
+- [竖屏短剧《The Dragon Girl of Monster Peak》分镜提示词](https://x.com/MrPromptStudio/status/2127945060255932609) — @MrPromptStudio · 10 likes · 0 reposts · 4 bookmarks
+- [《The Milkman of Sector 9》30 秒分镜与视频提示词](https://x.com/EasternDaylight/status/2127941577838297182) — @EasternDaylight · 0 likes · 0 reposts · 1 bookmarks
+- [竖屏短剧 The Mortal Luna Episode 1 分镜提示词](https://x.com/MrPromptStudio/status/2127939879220994174) — @MrPromptStudio · 1 likes · 0 reposts · 0 bookmarks
+- [竖屏短剧 The Mortal Luna Episode 2 分镜提示词](https://x.com/MrPromptStudio/status/2127942995769201144) — @MrPromptStudio · 1 likes · 0 reposts · 0 bookmarks
+- [竖屏仙侠短剧《破葫芦灵露》第一集分镜脚本](https://x.com/MrPromptStudio/status/2127383790901436471) — @MrPromptStudio · 5 likes · 0 reposts · 3 bookmarks
+- [竖屏无限流短剧《未登记副本》第一集分镜脚本](https://x.com/MrPromptStudio/status/2127401549160960469) — @MrPromptStudio · 4 likes · 1 reposts · 2 bookmarks
+
+### <a id="tag-sora"></a>`sora`
+
+- [竖屏短剧《The Dragon Girl of Monster Peak》分镜提示词](https://x.com/MrPromptStudio/status/2127945060255932609) — @MrPromptStudio · 10 likes · 0 reposts · 4 bookmarks
+- [《The Milkman of Sector 9》30 秒分镜与视频提示词](https://x.com/EasternDaylight/status/2127941577838297182) — @EasternDaylight · 0 likes · 0 reposts · 1 bookmarks
+- [竖屏短剧 The Mortal Luna Episode 1 分镜提示词](https://x.com/MrPromptStudio/status/2127939879220994174) — @MrPromptStudio · 1 likes · 0 reposts · 0 bookmarks
+- [竖屏短剧 The Mortal Luna Episode 2 分镜提示词](https://x.com/MrPromptStudio/status/2127942995769201144) — @MrPromptStudio · 1 likes · 0 reposts · 0 bookmarks
+- [竖屏仙侠短剧《破葫芦灵露》第一集分镜脚本](https://x.com/MrPromptStudio/status/2127383790901436471) — @MrPromptStudio · 5 likes · 0 reposts · 3 bookmarks
+- [竖屏无限流短剧《未登记副本》第一集分镜脚本](https://x.com/MrPromptStudio/status/2127401549160960469) — @MrPromptStudio · 4 likes · 1 reposts · 2 bookmarks
+
 ### <a id="tag-grok-imagine"></a>`grok-imagine`
 
+- [Grok Imagine：黑曜石展馆概念跑车 15 秒镜头](https://x.com/DavidLi36143625/status/2128044104772911301) — @DavidLi36143625 · 1 likes · 0 reposts · 1 bookmarks
+- [Grok Imagine：午夜香港街市空手对打](https://x.com/DavidLi36143625/status/2127951992593235971) — @DavidLi36143625 · 1 likes · 0 reposts · 1 bookmarks
+- [Grok Imagine：雨夜东京街头四机位电影感分镜](https://x.com/ByronXiao252982/status/2127973516993769934) — @ByronXiao252982 · 0 likes · 0 reposts · 0 bookmarks
 - [Grok Imagine：雨夜东京拉面店外的四镜头真人电影感短片](https://x.com/minchoi/status/2127624472048050384) — @minchoi · 193 likes · 15 reposts · 112 bookmarks
 - [Grok 上快节奏日式动画 OP 视觉提示词](https://x.com/Skyebrows/status/2127885748904853529) — @Skyebrows · 45 likes · 2 reposts · 2 bookmarks
 - [用 Claude 把歌词拆成 Grok Imagine 分镜提示词](https://x.com/free_ai_guides/status/2127719411897565496) — @free_ai_guides · 18 likes · 2 reposts · 26 bookmarks
@@ -36,6 +82,17 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 - [Grok Imagine Agent：多镜头完整提示词组](https://x.com/DavidLi36143625/status/2126209376415559815) — @DavidLi36143625 · 1 likes · 0 reposts · 1 bookmarks
 - [Grok Imagine：山地度假村温室 editorial 图转视频](https://x.com/DavidLi36143625/status/2126308345472852463) — @DavidLi36143625 · 1 likes · 0 reposts · 1 bookmarks
 - [Grok Imagine Agent：Little Ember Wings 多镜头完整提示词组](https://x.com/DavidLi36143625/status/2125919161398485262) — @DavidLi36143625 · 1 likes · 0 reposts · 1 bookmarks
+
+### <a id="tag-veo"></a>`veo`
+
+- [竖屏短剧《The Dragon Girl of Monster Peak》分镜提示词](https://x.com/MrPromptStudio/status/2127945060255932609) — @MrPromptStudio · 10 likes · 0 reposts · 4 bookmarks
+- [竖屏短剧 The Mortal Luna Episode 1 分镜提示词](https://x.com/MrPromptStudio/status/2127939879220994174) — @MrPromptStudio · 1 likes · 0 reposts · 0 bookmarks
+- [竖屏短剧 The Mortal Luna Episode 2 分镜提示词](https://x.com/MrPromptStudio/status/2127942995769201144) — @MrPromptStudio · 1 likes · 0 reposts · 0 bookmarks
+- [在 Gemini 里用 Veo 续拍《宋朝点茶》的示例提示词与流程](https://x.com/vincent_ddup/status/2127759118265962999) — @vincent_ddup · 23 likes · 0 reposts · 13 bookmarks
+- [竖屏仙侠短剧《破葫芦灵露》第一集分镜脚本](https://x.com/MrPromptStudio/status/2127383790901436471) — @MrPromptStudio · 5 likes · 0 reposts · 3 bookmarks
+- [竖屏无限流短剧《未登记副本》第一集分镜脚本](https://x.com/MrPromptStudio/status/2127401549160960469) — @MrPromptStudio · 4 likes · 1 reposts · 2 bookmarks
+- [AI 视频角色一致性系统（含可复制提示词）](https://x.com/CanKilincYT/status/2126365523407499674) — @CanKilincYT · 9 likes · 2 reposts · 20 bookmarks
+- [30 秒告别短片工作流（含 Veo / Kling 示例提示词）](https://x.com/AIPulseNewsX/status/2126020754160689611) — @AIPulseNewsX · 10 likes · 2 reposts · 5 bookmarks
 
 ### <a id="tag-chatgpt"></a>`chatgpt`
 
@@ -65,34 +122,6 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 - [30 秒告别短片工作流（含 Veo / Kling 示例提示词）](https://x.com/AIPulseNewsX/status/2126020754160689611) — @AIPulseNewsX · 10 likes · 2 reposts · 5 bookmarks
 - [Grok Imagine Agent：Little Ember Wings 多镜头完整提示词组](https://x.com/DavidLi36143625/status/2125919161398485262) — @DavidLi36143625 · 1 likes · 0 reposts · 1 bookmarks
 
-### <a id="tag-veo"></a>`veo`
-
-- [在 Gemini 里用 Veo 续拍《宋朝点茶》的示例提示词与流程](https://x.com/vincent_ddup/status/2127759118265962999) — @vincent_ddup · 23 likes · 0 reposts · 13 bookmarks
-- [竖屏仙侠短剧《破葫芦灵露》第一集分镜脚本](https://x.com/MrPromptStudio/status/2127383790901436471) — @MrPromptStudio · 5 likes · 0 reposts · 3 bookmarks
-- [竖屏无限流短剧《未登记副本》第一集分镜脚本](https://x.com/MrPromptStudio/status/2127401549160960469) — @MrPromptStudio · 4 likes · 1 reposts · 2 bookmarks
-- [AI 视频角色一致性系统（含可复制提示词）](https://x.com/CanKilincYT/status/2126365523407499674) — @CanKilincYT · 9 likes · 2 reposts · 20 bookmarks
-- [30 秒告别短片工作流（含 Veo / Kling 示例提示词）](https://x.com/AIPulseNewsX/status/2126020754160689611) — @AIPulseNewsX · 10 likes · 2 reposts · 5 bookmarks
-
-### <a id="tag-kling"></a>`kling`
-
-- [竖屏仙侠短剧《破葫芦灵露》第一集分镜脚本](https://x.com/MrPromptStudio/status/2127383790901436471) — @MrPromptStudio · 5 likes · 0 reposts · 3 bookmarks
-- [竖屏无限流短剧《未登记副本》第一集分镜脚本](https://x.com/MrPromptStudio/status/2127401549160960469) — @MrPromptStudio · 4 likes · 1 reposts · 2 bookmarks
-- [Kling 4：15 秒直视镜头独白「Making Your Own Rules」](https://x.com/PrometheanAIX/status/2127041372548927927) — @PrometheanAIX · 28 likes · 2 reposts · 2 bookmarks
-- [Kling 4.0：赛博朋克超级英雄 15 秒预告](https://x.com/MeenakshiYACS/status/2126609548379324879) — @MeenakshiYACS · 59 likes · 3 reposts · 3 bookmarks
-- [历史故事频道：角色、选题、脚本与分镜提示词](https://x.com/daodao166888/status/2126647256128573583) — @daodao166888 · 8 likes · 0 reposts · 25 bookmarks
-- [Kling 4.0：午夜雨中的迷你花店](https://x.com/ArloVeyn/status/2126803672138940782) — @ArloVeyn · 2 likes · 0 reposts · 0 bookmarks
-- [30 秒告别短片工作流（含 Veo / Kling 示例提示词）](https://x.com/AIPulseNewsX/status/2126020754160689611) — @AIPulseNewsX · 10 likes · 2 reposts · 5 bookmarks
-
-### <a id="tag-runway"></a>`runway`
-
-- [竖屏仙侠短剧《破葫芦灵露》第一集分镜脚本](https://x.com/MrPromptStudio/status/2127383790901436471) — @MrPromptStudio · 5 likes · 0 reposts · 3 bookmarks
-- [竖屏无限流短剧《未登记副本》第一集分镜脚本](https://x.com/MrPromptStudio/status/2127401549160960469) — @MrPromptStudio · 4 likes · 1 reposts · 2 bookmarks
-
-### <a id="tag-sora"></a>`sora`
-
-- [竖屏仙侠短剧《破葫芦灵露》第一集分镜脚本](https://x.com/MrPromptStudio/status/2127383790901436471) — @MrPromptStudio · 5 likes · 0 reposts · 3 bookmarks
-- [竖屏无限流短剧《未登记副本》第一集分镜脚本](https://x.com/MrPromptStudio/status/2127401549160960469) — @MrPromptStudio · 4 likes · 1 reposts · 2 bookmarks
-
 ### <a id="tag-gemini"></a>`gemini`
 
 - [把爆款视频拆成图生视频分镜](https://x.com/TawohAwa/status/2127036383407530368) — @TawohAwa · 2 likes · 0 reposts · 1 bookmarks
@@ -110,13 +139,6 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 ### <a id="tag-wan"></a>`wan`
 
 - [反推爆款视频：逐帧分析提示词 + 角色定妆](https://x.com/simonecanciello/status/2127077071276982544) — @simonecanciello · 221 likes · 10 reposts · 394 bookmarks
-
-### <a id="tag-midjourney"></a>`midjourney`
-
-- [历史故事频道：角色、选题、脚本与分镜提示词](https://x.com/daodao166888/status/2126647256128573583) — @daodao166888 · 8 likes · 0 reposts · 25 bookmarks
-- [Magi-2 + Midjourney：蒸汽朋克 30 秒无缝循环](https://x.com/minuitIA/status/2126392473895272572) — @minuitIA · 3 likes · 0 reposts · 0 bookmarks
-- [AI 视频角色一致性系统（含可复制提示词）](https://x.com/CanKilincYT/status/2126365523407499674) — @CanKilincYT · 9 likes · 2 reposts · 20 bookmarks
-- [30 秒告别短片工作流（含 Veo / Kling 示例提示词）](https://x.com/AIPulseNewsX/status/2126020754160689611) — @AIPulseNewsX · 10 likes · 2 reposts · 5 bookmarks
 
 ### <a id="tag-nano-banana"></a>`nano-banana`
 
@@ -152,6 +174,7 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 
 ## 最新收集 / Latest collection
 
+- **[2026-12-03](archive/2026-12-03.md)** — 7 条
 - **[2026-12-02](archive/2026-12-02.md)** — 6 条
 - **[2026-12-01](archive/2026-12-01.md)** — 7 条
 - **[2026-11-30](archive/2026-11-30.md)** — 6 条
@@ -159,20 +182,136 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 - **[2026-11-28](archive/2026-11-28.md)** — 10 条
 - **[2026-11-27](archive/2026-11-27.md)** — 2 条
 
-### 2026-12-02 精选
+### 2026-12-03 精选
 
-完整正文、热度数字与原帖链接见 [archive/2026-12-02.md](archive/2026-12-02.md)。下方长提示词只展示节选。
+完整正文、热度数字与原帖链接见 [archive/2026-12-03.md](archive/2026-12-03.md)。下方长提示词只展示节选。
 
-### Grok Imagine：雨夜东京拉面店外的四镜头真人电影感短片
+### 竖屏短剧《The Dragon Girl of Monster Peak》分镜提示词
+
+- **模型 tags：** `kling` `sora` `runway` `veo` `midjourney`
+- **来源：** [https://x.com/MrPromptStudio/status/2127945060255932609](https://x.com/MrPromptStudio/status/2127945060255932609)
+- **作者：** [@MrPromptStudio](https://x.com/MrPromptStudio)
+- **热度：** 10 likes · 0 reposts · 4 bookmarks
+- **发布时间：** 2026-12-02 09:56 CST (UTC+8)
+- **收集时间：** 2026-12-03 09:23 CST (UTC+8)
+
+**提示词正文：**
+
+> 《The Dragon Girl of Monster Peak》   
+>
+> 🔥 Trending Now | China's Hottest Vertical Web Drama Style   Full downloads are available to subscribers!
+>
+> ✨ 100% Original Creation by MR.PROMPT Studio —— THE DRAGON GIRL OF MONSTER PEAK: "They Warned Every Child Never to Climb the Monster Mountain. Then a Filthy Feral Girl Tumbled Into Town—Carrying Ancient Dragon Gold in Her Blood."
+>
+> …（全文见 [archive/2026-12-03.md](archive/2026-12-03.md)）
+
+### Grok Imagine：黑曜石展馆概念跑车 15 秒镜头
 
 - **模型 tags：** `grok-imagine`
-- **来源：** [https://x.com/minchoi/status/2127624472048050384](https://x.com/minchoi/status/2127624472048050384)
-- **作者：** [@minchoi](https://x.com/minchoi)
-- 所属讨论串：https://x.com/minchoi/status/2127624472048050384
-- 同组回复：https://x.com/minchoi/status/2127624598543888541
-- **热度：** 193 likes · 15 reposts · 112 bookmarks
-- **发布时间：** 2026-12-01 12:42 CST (UTC+8)
-- **收集时间：** 2026-12-02 09:23 CST (UTC+8)
+- **来源：** [https://x.com/DavidLi36143625/status/2128044104772911301](https://x.com/DavidLi36143625/status/2128044104772911301)
+- **作者：** [@DavidLi36143625](https://x.com/DavidLi36143625)
+- **热度：** 1 likes · 0 reposts · 1 bookmarks
+- **发布时间：** 2026-12-02 16:30 CST (UTC+8)
+- **收集时间：** 2026-12-03 09:23 CST (UTC+8)
+
+**提示词正文：**
+
+> Video created with @Grok @Imagine
+> #GrokImaginePromptShare
+>
+> TITLE
+> Obsidian Pavilion Concept Coupe
+>
+> COLOR THEME
+> Titanium Slate (#6E7B85), Basalt Obsidian (#1D2024), Kinetic Amber (#E87A24)
+>
+> COLOR THEORY
+> Cool metallic Titanium Slate and deep neutral Basalt Obsidian establish a sleek, low-key foundation that intensifies the warm complementary tension of Kinetic Amber. This sharp temperature and saturation contrast draws the eye directly to the sculpted edges and luminous architectural reflections.
+>
+> …（全文见 [archive/2026-12-03.md](archive/2026-12-03.md)）
+
+### Grok Imagine：午夜香港街市空手对打
+
+- **模型 tags：** `grok-imagine`
+- **来源：** [https://x.com/DavidLi36143625/status/2127951992593235971](https://x.com/DavidLi36143625/status/2127951992593235971)
+- **作者：** [@DavidLi36143625](https://x.com/DavidLi36143625)
+- **热度：** 1 likes · 0 reposts · 1 bookmarks
+- **发布时间：** 2026-12-02 10:24 CST (UTC+8)
+- **收集时间：** 2026-12-03 09:23 CST (UTC+8)
+
+**提示词正文：**
+
+> Video created with @Grok @Imagine
+> #GrokImaginePromptShare
+>
+> TITLE
+> Fight at the Wet Market
+>
+> IMAGE PROMPT
+> A square 1:1 cinematic still frame in a cramped, glistening Hong Kong wet market aisle at midnight, two fighters squared off in empty-handed martial arts stances. On the left, a wiry Wing Chun practitioner in a rolled-up white dress shirt holds open-palm centerline guard; on the right, a tattooed street fighter in a dark sleeveless tank top raises tense, taped fists in a brawler's stance
+>
+> …（全文见 [archive/2026-12-03.md](archive/2026-12-03.md)）
+
+### 《The Milkman of Sector 9》30 秒分镜与视频提示词
+
+- **模型 tags：** `midjourney` `runway` `kling` `sora`
+- **来源：** [https://x.com/EasternDaylight/status/2127941577838297182](https://x.com/EasternDaylight/status/2127941577838297182)
+- **作者：** [@EasternDaylight](https://x.com/EasternDaylight)
+- **热度：** 0 likes · 0 reposts · 1 bookmarks
+- **发布时间：** 2026-12-02 09:43 CST (UTC+8)
+- **收集时间：** 2026-12-03 09:23 CST (UTC+8)
+
+**提示词正文：**
+
+> Scene Breakdown: "The Milkman of Sector 9" (0:00–0:30)
+>
+> 0:00–0:07 | The Suburb That LoopsVisual: A bright mint-green suburban street under a hot magenta sky. Every picket fence leads to the same white house. A smiling milkman walks in place while the pavement scrolls backward.
+> Audio: Cheerful 1950s brass stings with a subtle tape-warble and a rhythmic clink-clink of glass bottles.
+>
+> …（全文见 [archive/2026-12-03.md](archive/2026-12-03.md)）
+
+### 竖屏短剧 The Mortal Luna Episode 1 分镜提示词
+
+- **模型 tags：** `kling` `sora` `runway` `veo` `midjourney`
+- **来源：** [https://x.com/MrPromptStudio/status/2127939879220994174](https://x.com/MrPromptStudio/status/2127939879220994174)
+- **作者：** [@MrPromptStudio](https://x.com/MrPromptStudio)
+- **热度：** 1 likes · 0 reposts · 0 bookmarks
+- **发布时间：** 2026-12-02 09:36 CST (UTC+8)
+- **收集时间：** 2026-12-03 09:23 CST (UTC+8)
+
+**提示词正文：**
+
+> 【Logline】
+> Mocked by every werewolf clan as a weak human mate, a pregnant woman steps into the lethal Moon Goddess Trial—and with the silent resolve of her telepathic unborn daughter, earns the sacred moonlight blessing to become the sole Luna. Enraged after the Alpha King severs their century-old alliance, a jealous rival heiress sends an imposter healer into the castle with a rare bloodline-corrupting tonic, triggering an emergency premature birth and an all-out werewolf war.
+>
+> …（全文见 [archive/2026-12-03.md](archive/2026-12-03.md)）
+
+### 竖屏短剧 The Mortal Luna Episode 2 分镜提示词
+
+- **模型 tags：** `kling` `sora` `runway` `veo` `midjourney`
+- **来源：** [https://x.com/MrPromptStudio/status/2127942995769201144](https://x.com/MrPromptStudio/status/2127942995769201144)
+- **作者：** [@MrPromptStudio](https://x.com/MrPromptStudio)
+- **热度：** 1 likes · 0 reposts · 0 bookmarks
+- **发布时间：** 2026-12-02 09:48 CST (UTC+8)
+- **收集时间：** 2026-12-03 09:23 CST (UTC+8)
+
+**提示词正文：**
+
+> 【Logline】
+> After crushing a scheming rival Alpha and exposing his infant-kidnapping conspiracy before his own elders, the Alpha King learns a staggering secret from his Human Luna: their feverish premature baby has been warning her telepathically all along—and the banished rival heiress has masked her exile brand with forbidden magic to unseal the ancient Dark Moon Spirit at the northern altar
+>
+> …（全文见 [archive/2026-12-03.md](archive/2026-12-03.md)）
+
+### Grok Imagine：雨夜东京街头四机位电影感分镜
+
+- **模型 tags：** `grok-imagine`
+- **来源：** [https://x.com/ByronXiao252982/status/2127973516993769934](https://x.com/ByronXiao252982/status/2127973516993769934)
+- **作者：** [@ByronXiao252982](https://x.com/ByronXiao252982)
+- 所属讨论串：https://x.com/ByronXiao252982/status/2127973516993769934
+- 同组回复：https://x.com/ByronXiao252982/status/2127973529283170774
+- **热度：** 0 likes · 0 reposts · 0 bookmarks
+- **发布时间：** 2026-12-02 11:49 CST (UTC+8)
+- **收集时间：** 2026-12-03 09:23 CST (UTC+8)
 
 **提示词正文：**
 
@@ -183,125 +322,7 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 >
 > A continuous nighttime sequence on a rainy Tokyo street. Heavy rain. Wet asphalt with strong neon and traffic reflections. Taxis and a city bus passing, stacked vertical Japanese signage glowing red and white, traffic lights, a crosswalk, and other pedestrians with umbrellas in the background.
 >
-> …（全文见 [archive/2026-12-02.md](archive/2026-12-02.md)）
-
-### ChatGPT 分镜板 + Seedance：短片《The Last Biscuit》
-
-- **模型 tags：** `chatgpt` `seedance`
-- **来源：** [https://x.com/HeyAbhishek/status/2127738749702565963](https://x.com/HeyAbhishek/status/2127738749702565963)
-- **作者：** [@HeyAbhishek](https://x.com/HeyAbhishek)
-- 所属讨论串：https://x.com/HeyAbhishek/status/2127738749702565963
-- 同组回复：https://x.com/HeyAbhishek/status/2127738778391564677
-- 同组回复：https://x.com/HeyAbhishek/status/2127738825803956382
-- **热度：** 88 likes · 7 reposts · 96 bookmarks
-- **发布时间：** 2026-12-01 20:17 CST (UTC+8)
-- **收集时间：** 2026-12-02 09:23 CST (UTC+8)
-
-**提示词正文：**
-
-> Step 1: Create your storyboard
->
-> Start by mapping out your entire scene in a single image using ChatGPT.
->
-> Prompt to use:
->
-> "Create a single vertical animation pre-production board for an original emotional 3D animated short film titled “The Last Biscuit”.
->
-> The output must be one image only and combine:
-> 1. a character design sheet
-> 2. a hand-drawn storyboard page
->
-> …（全文见 [archive/2026-12-02.md](archive/2026-12-02.md)）
-
-### Grok 上快节奏日式动画 OP 视觉提示词
-
-- **模型 tags：** `grok-imagine`
-- **来源：** [https://x.com/Skyebrows/status/2127885748904853529](https://x.com/Skyebrows/status/2127885748904853529)
-- **作者：** [@Skyebrows](https://x.com/Skyebrows)
-- 所属讨论串：https://x.com/Skyebrows/status/2127885748904853529
-- 同组回复：https://x.com/Skyebrows/status/2127886048696885614
-- **热度：** 45 likes · 2 reposts · 2 bookmarks
-- **发布时间：** 2026-12-02 06:01 CST (UTC+8)
-- **收集时间：** 2026-12-02 09:23 CST (UTC+8)
-
-**提示词正文：**
-
-> Note that the music is very hit or miss rn with 720p
->
-> "catchy japanese uplifting pop music, initial style color and lighting perfectly preserved, ultra stylish Upbeat anime opening, eight quick cuts, bouncy full-cast lean-in, overanimated slice-of-life, playful dancing, cute expressions, brief combat, rotating character subsets, colorful abstract environments, moving camera, extreme foreshortening, fisheye, STUDIO TRIGGER sakuga, dramatic backlighting, saturated colors, rainbow glints, crystal-c
->
-> …（全文见 [archive/2026-12-02.md](archive/2026-12-02.md)）
-
-### 在 Gemini 里用 Veo 续拍《宋朝点茶》的示例提示词与流程
-
-- **模型 tags：** `veo`
-- **来源：** [https://x.com/vincent_ddup/status/2127759118265962999](https://x.com/vincent_ddup/status/2127759118265962999)
-- **作者：** [@vincent_ddup](https://x.com/vincent_ddup)
-- **热度：** 23 likes · 0 reposts · 13 bookmarks
-- **发布时间：** 2026-12-01 21:38 CST (UTC+8)
-- **收集时间：** 2026-12-02 09:23 CST (UTC+8)
-
-**提示词正文：**
-
-> 简单总结一下在Gemini APP里用Veo制作视频的小经验：
->
-> 1、单次视频生成长度10秒，超过的需要拼接。
->
-> 2、拼接总时长约40秒，再长就需要手动去拼接。我做的几个超过1分钟的是拿到muse里拼接的。
-> 示例Prompt：不要延长上一段了，直接新开一条独立视频，用同样的 BBC 纪实风格、英文旁白、中英同步字幕和古琴配乐，生成《宋朝点茶》下半部的 Scene 4（茶百戏与宋代茶点）
->
-> 3、视频制作之前，建议要写剧本、分镜、配乐指导、旁白要求与运镜脚本等，如果要看更细节，可以设计分镜图。他会按照最长10秒的时间轴出画面、景别、运镜方式和音效提示词
->
-> 4、Gemini自带的BGM配乐很好用，不需要跨平台去制作，让他按照你的故事情节自动去制作就可以。
->
-> 5、他会总结完整的prompt，并且分好了每一段的拍摄所有参数和内容。
->
-> 6、给指令：开始拍摄第一段，然后：继续下一段。他就给你一个最长约40秒的完成视频
->
-> 下面短片就是按照这个流程制作出来的，也是一次成片，如果你要求很高，可以改的更好。
-
-### 用 Claude 把歌词拆成 Grok Imagine 分镜提示词
-
-- **模型 tags：** `claude` `suno` `grok-imagine`
-- **来源：** [https://x.com/free_ai_guides/status/2127719411897565496](https://x.com/free_ai_guides/status/2127719411897565496)
-- **作者：** [@free_ai_guides](https://x.com/free_ai_guides)
-- **热度：** 18 likes · 2 reposts · 26 bookmarks
-- **发布时间：** 2026-12-01 19:00 CST (UTC+8)
-- **收集时间：** 2026-12-02 09:23 CST (UTC+8)
-
-**提示词正文：**
-
-> Elon shared a music video this weekend that was made start to finish with AI.
->
-> The maker used Suno for the song, Claude as the director and Grok Imagine for the shots. You can copy the setup in 3 steps:
->
-> Step 1: Make the song in Suno. Describe the mood and paste your lyrics, or let it write them.
->
-> Step 2: Give Claude the lyrics with this prompt:
->
-> …（全文见 [archive/2026-12-02.md](archive/2026-12-02.md)）
-
-### Grok Imagine《冰川决斗》图像与视频提示词
-
-- **模型 tags：** `grok-imagine`
-- **来源：** [https://x.com/DavidLi36143625/status/2127877373471396154](https://x.com/DavidLi36143625/status/2127877373471396154)
-- **作者：** [@DavidLi36143625](https://x.com/DavidLi36143625)
-- **热度：** 2 likes · 0 reposts · 1 bookmarks
-- **发布时间：** 2026-12-02 05:27 CST (UTC+8)
-- **收集时间：** 2026-12-02 09:23 CST (UTC+8)
-
-**提示词正文：**
-
-> Video created with @Grok @Imagine
-> #GrokImaginePromptShare
->
-> TITLE
-> Duel on the Glacier
->
-> IMAGE PROMPT
-> A crisp dynamic shot in a 1:1 square composition inside a jagged frozen glacier canyon swept by blowing snow. A slender female warrior in a black bodysuit wields twin glowing orange energy blades, facing a bulky male warrior in heavy white fur and jagged pale-blue frost armor, gripping a long curved pale-blue ice blade
->
-> …（全文见 [archive/2026-12-02.md](archive/2026-12-02.md)）
+> …（全文见 [archive/2026-12-03.md](archive/2026-12-03.md)）
 
 ## 收录标准 / Criteria
 
