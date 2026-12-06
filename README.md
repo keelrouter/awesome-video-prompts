@@ -8,14 +8,12 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 
 ## 今日热门模型 / Today's trending models
 
-统计仅来自 2026-12-05 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
+统计仅来自 2026-12-06 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
 
 | 模型 tag | 出现次数 |
 | --- | ---: |
-| [`kling`](#tag-kling) | 4 |
 | [`grok-imagine`](#tag-grok-imagine) | 2 |
-| [`seedance`](#tag-seedance) | 2 |
-| [`veo`](#tag-veo) | 1 |
+
 
 ## 按模型浏览 / Browse by tag
 
@@ -39,6 +37,8 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 
 ### <a id="tag-grok-imagine"></a>`grok-imagine`
 
+- [Grok Imagine：霜面玻璃 Calabi-Yau 雕塑（图、视频与配乐）](https://x.com/carolletta/status/2129199132229419506) — @carolletta · 9 likes · 0 reposts · 0 bookmarks
+- [Grok Imagine：《Guardian of the Turning Day》九镜动画短片](https://x.com/DavidLi36143625/status/2129359778103341372) — @DavidLi36143625 · 2 likes · 0 reposts · 1 bookmarks
 - [Grok Imagine：沙石屋顶对决（The Sandstone Showdown）](https://x.com/DavidLi36143625/status/2128734182998458474) — @DavidLi36143625 · 1 likes · 0 reposts · 1 bookmarks
 - [Grok Imagine：熔金液态人从隧道走出（Silvered Steel Through Cinder Amber）](https://x.com/DavidLi36143625/status/2128806150841774082) — @DavidLi36143625 · 1 likes · 0 reposts · 1 bookmarks
 - [Grok Imagine：铜线洛伦兹吸引子的光点轨迹循环](https://x.com/carolletta/status/2128474368787496961) — @carolletta · 18 likes · 1 reposts · 1 bookmarks
@@ -195,6 +195,7 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 
 ## 最新收集 / Latest collection
 
+- **[2026-12-06](archive/2026-12-06.md)** — 2 条
 - **[2026-12-05](archive/2026-12-05.md)** — 6 条
 - **[2026-12-04](archive/2026-12-04.md)** — 8 条
 - **[2026-12-03](archive/2026-12-03.md)** — 7 条
@@ -205,132 +206,60 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 - **[2026-11-28](archive/2026-11-28.md)** — 10 条
 - **[2026-11-27](archive/2026-11-27.md)** — 2 条
 
-### 2026-12-05 精选
+### 2026-12-06 精选
 
-完整正文、热度数字与原帖链接见 [archive/2026-12-05.md](archive/2026-12-05.md)。下方长提示词只展示节选。
+完整正文、热度数字与原帖链接见 [archive/2026-12-06.md](archive/2026-12-06.md)。下方长提示词只展示节选。
 
-### Kling 4.0：四辆参考车、四个场景的 30 秒 HDR 汽车短片
+当日大量热门视频帖是工具盘点、外链礼包，或写着「prompt below」但作者自回不完整、提示词只在图里，最终只收录 2 条可复制正文。
 
-- **模型 tags：** `kling`
-- **来源：** [https://x.com/WolfRiccardo/status/2128813401610875228](https://x.com/WolfRiccardo/status/2128813401610875228)
-- **作者：** [@WolfRiccardo](https://x.com/WolfRiccardo)
-- 所属讨论串：完整提示词见作者自回 https://x.com/WolfRiccardo/status/2128813754468945950
-- 同组回复：https://x.com/WolfRiccardo/status/2128813754468945950
-- **热度：** 9 likes · 1 reposts · 6 bookmarks
-- **发布时间：** 2026-12-04 19:27 CST (UTC+8)
-- **收集时间：** 2026-12-05 09:25 CST (UTC+8)
-
-**提示词正文：**
-
-> BRIEF: 30-second ultra-photoreal Japanese automotive film. Four reference cars, four locations, four 7.5-second master shots joined by three hard cuts on the beat.
->
-> LOCK: Match each car to its reference (Image1-4): exact body, paint, wheels, lights and mods. Remove every badge, logo, plate and inscription.
->
-> MOTION: Cars stay completely still. No rolling wheels, no steering, no suspension movement. Only the camera moves.
->
-> …（全文见 [archive/2026-12-05.md](archive/2026-12-05.md)）
-
-### Seedance 2.5 与 Kling 3.0 同题：博物馆盗贼躲激光
-
-- **模型 tags：** `seedance` `kling`
-- **来源：** [https://x.com/0xNayran/status/2128910888929534036](https://x.com/0xNayran/status/2128910888929534036)
-- **作者：** [@0xNayran](https://x.com/0xNayran)
-- **热度：** 8 likes · 0 reposts · 7 bookmarks
-- **发布时间：** 2026-12-05 01:54 CST (UTC+8)
-- **收集时间：** 2026-12-05 09:25 CST (UTC+8)
-
-**提示词正文：**
-
-> a thief in a black hoodie tiptoes down a red-lit museum hallway with a golden crown in one hand and a glowing red diamond in the other. hard cut, a laser snaps on at chest height, he bends back in a limbo lean and the beam passes inches above his face
-
-### Kling Image × Seedance：冰霜巨龙与女武神战斗分镜
-
-- **模型 tags：** `kling` `seedance`
-- **来源：** [https://x.com/HitPawofficial/status/2128739333788324335](https://x.com/HitPawofficial/status/2128739333788324335)
-- **作者：** [@HitPawofficial](https://x.com/HitPawofficial)
-- 所属讨论串：完整提示词见作者自回 https://x.com/HitPawofficial/status/2128739410284003431
-- 同组回复：https://x.com/HitPawofficial/status/2128739410284003431
-- **热度：** 3 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-04 14:33 CST (UTC+8)
-- **收集时间：** 2026-12-05 09:25 CST (UTC+8)
-
-**提示词正文：**
-
-> A battle-hardened Valkyrie with braided platinum-blonde hair, war paint, winged runic plate armor, and a lightning-infused broadsword, rendered in cinematic dark-fantasy anime style, fluid high-frame-rate sakuga choreography, expressive hand-drawn line art, intense cold-tone cel shading, and atmospheric blizzard lighting
->
-> …（全文见 [archive/2026-12-05.md](archive/2026-12-05.md)）
-
-### Grok Imagine：沙石屋顶对决（The Sandstone Showdown）
+### Grok Imagine：霜面玻璃 Calabi-Yau 雕塑（图、视频与配乐）
 
 - **模型 tags：** `grok-imagine`
-- **来源：** [https://x.com/DavidLi36143625/status/2128734182998458474](https://x.com/DavidLi36143625/status/2128734182998458474)
-- **作者：** [@DavidLi36143625](https://x.com/DavidLi36143625)
-- **热度：** 1 likes · 0 reposts · 1 bookmarks
-- **发布时间：** 2026-12-04 14:12 CST (UTC+8)
-- **收集时间：** 2026-12-05 09:25 CST (UTC+8)
+- **来源：** [https://x.com/carolletta/status/2129199132229419506](https://x.com/carolletta/status/2129199132229419506)
+- **作者：** [@carolletta](https://x.com/carolletta)
+- **热度：** 9 likes · 0 reposts · 0 bookmarks
+- **发布时间：** 2026-12-05 21:00 CST (UTC+8)
+- **收集时间：** 2026-12-06 09:30 CST (UTC+8)
 
 **提示词正文：**
 
-> TITLE
-> The Sandstone Showdown
+> Image prompt:
+> calabi yau manifold sculpture cast in frosted glass, intersecting translucent tubes, soft caustics on a dark floor, cold side light, heavy film texture with hasselblad type of shot
 >
+> Video prompt:
+> the frosted glass sculpture rotates slowly while caustic light slides through its tubes, seamless loop, static camera, faint glass chime ambience, no music
+>
+> Music prompt:
+> cinematic ambient drift, melodic electronic, instrumental, slow beatless synth pads and soft drones, gentle counterpoint melody, spacious, contemplative, cosmic, seamless loop, no vocals
+
+### Grok Imagine：《Guardian of the Turning Day》九镜动画短片
+
+- **模型 tags：** `grok-imagine`
+- **来源：** [https://x.com/DavidLi36143625/status/2129359778103341372](https://x.com/DavidLi36143625/status/2129359778103341372)
+- **作者：** [@DavidLi36143625](https://x.com/DavidLi36143625)
+- 所属讨论串：完整提示词见作者自回 https://x.com/DavidLi36143625/status/2129360814608138606
+- 同组回复：https://x.com/DavidLi36143625/status/2129360814608138606
+- **热度：** 2 likes · 0 reposts · 1 bookmarks
+- **发布时间：** 2026-12-06 07:38 CST (UTC+8)
+- **收集时间：** 2026-12-06 09:30 CST (UTC+8)
+
+**提示词正文：**
+
+> Video created with @Grok @Imagine
+> #GrokImaginePromptShare
+>
+> --
+>
+> Instruction for Grok Imagine Agent:
+> Do not stitch clips. Only create images and videos.
+> Each video is always 15 seconds.
+>
+> CLIP 1
 > IMAGE PROMPT
-> A square 1:1 cinematic still frame on a sun-scorched Moroccan sandstone rooftop overlooking terraced mudbrick roofs, two desert warriors standing ready for battle. On the left, an agile assassin in flowing slate-indigo robes grips twin curved jambiya daggers; on the right, a seasoned desert guard in sun-bleached linen and brass pauldrons holds a gleaming curved shamshir scimitar
+> Cel-Shaded 3D still image in 1:1 aspect ratio, featuring 3D forms with flat toon shading, clean outlined silhouettes, flat shadow planes, and a vibrant blue-themed palette. A calm, gentle, quietly determined young male guardian stands on a floating crystal observatory platform, wearing a blue tunic jacket, darker blue trousers, and simple boots. Behind him, a painterly deep-blue sky reveals a vast swirling sapphire nebula and distant glowing stars. Soft celestial light illuminates his figur
 >
-> …（全文见 [archive/2026-12-05.md](archive/2026-12-05.md)）
-
-### Grok Imagine：熔金液态人从隧道走出（Silvered Steel Through Cinder Amber）
-
-- **模型 tags：** `grok-imagine`
-- **来源：** [https://x.com/DavidLi36143625/status/2128806150841774082](https://x.com/DavidLi36143625/status/2128806150841774082)
-- **作者：** [@DavidLi36143625](https://x.com/DavidLi36143625)
-- **热度：** 1 likes · 0 reposts · 1 bookmarks
-- **发布时间：** 2026-12-04 18:58 CST (UTC+8)
-- **收集时间：** 2026-12-05 09:25 CST (UTC+8)
-
-**提示词正文：**
-
-> TITLE
-> Silvered Steel Through Cinder Amber
 >
-> COLOR THEME
-> Obsidian Asphalt (#1A1E24), Cinder Amber (#E85D22), Steel Teal (#2E5A6B)
->
-> COLOR THEORY
-> Cinder Amber and Steel Teal create a high-impact complementary tension between fiery warmth and cool industrial atmosphere. Anchored by deep Obsidian Asphalt, this palette maximizes value contrast so highlights burst forward with kinetic energy.
->
-> …（全文见 [archive/2026-12-05.md](archive/2026-12-05.md)）
-
-### 黑圆纸洞短片：7 分镜可复制提示词（Veo / Kling）
-
-- **模型 tags：** `veo` `kling`
-- **来源：** [https://x.com/octopusaia/status/2128992121579520128](https://x.com/octopusaia/status/2128992121579520128)
-- **作者：** [@octopusaia](https://x.com/octopusaia)
-- **热度：** 0 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-05 07:17 CST (UTC+8)
-- **收集时间：** 2026-12-05 09:25 CST (UTC+8)
-
-**提示词正文：**
-
-> 总设定：电影感黑色幽默惊悚片，9:16，照片级真实感，青绿色调，浅景深，手持摄影。
->
-> 人物：一位年轻韩国女性，长直黑发，红白条纹运动夹克，小金色耳环。场景是深夜空无一人的娃娃机店，青绿色墙面，发光的玻璃柜子。
->
-> 镜头 1：她蹲下，坏笑着把一张印着大黑圆的白纸贴在娃娃机玻璃上。俯视特写，她的手把纸按平。
->
-> 镜头 2：广角，她伸手穿过画上去的「洞」，像真洞一样，掏出一只粉色毛绒兔子。她抱住兔子，闭着眼睛开心地笑。
->
-> 镜头 3：特写，她对着镜头狡黠一笑，然后踮着脚穿过游戏厅，推开一扇棕色木门。
->
-> 镜头 4：昏暗的混凝土储物间，小窗户透进橙色路灯光，地上是装满毛绒玩具的袋子，一个灰色钢保险柜。她把同一张纸贴在保险柜上，手伸进黑圆。
->
-> 镜头 5：鱼眼偷窥视角，她掏出一捆捆厚厚的现金，瞪大眼睛震惊。她把一摞摞钱堆在地板上，捂住嘴保持安静。
->
-> 镜头 6：脚步声响起，她僵住，抓起纸，黑洞消失了。她举着纸贴在一面空白墙上，被困住了。安静。
->
-> 镜头 7：结尾一转：她从纸里爬进后室，黄色墙纸，嗡嗡响的荧光灯，潮湿的地毯。她抱着兔子，跑进无尽的走廊。
->
-> …（全文见 [archive/2026-12-05.md](archive/2026-12-05.md)）
+> …（全文见 [archive/2026-12-06.md](archive/2026-12-06.md)）
 
 ## 收录标准 / Criteria
 
