@@ -8,23 +8,25 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 
 ## 今日热门模型 / Today's trending models
 
-统计仅来自 2026-12-07 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
+统计仅来自 2026-12-08 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
 
 | 模型 tag | 出现次数 |
 | --- | ---: |
+| [`seedance`](#tag-seedance) | 4 |
 | [`grok-imagine`](#tag-grok-imagine) | 3 |
-| [`kling`](#tag-kling) | 2 |
-| [`midjourney`](#tag-midjourney) | 2 |
-| [`elevenlabs`](#tag-elevenlabs) | 1 |
-| [`gpt-image`](#tag-gpt-image) | 1 |
-| [`seedance`](#tag-seedance) | 1 |
+| [`gemini`](#tag-gemini) | 2 |
+| [`veo`](#tag-veo) | 2 |
+| [`grok`](#tag-grok) | 1 |
+| [`kling`](#tag-kling) | 1 |
+| [`midjourney`](#tag-midjourney) | 1 |
+| [`minimax`](#tag-minimax) | 1 |
 | [`wan`](#tag-wan) | 1 |
-
 
 ## 按模型浏览 / Browse by tag
 
 ### <a id="tag-kling"></a>`kling`
 
+- [通用 AI 电影制作总提示词：从一句话创意到完整制片方案](https://x.com/meAsifAi/status/2129819912398860703) — @meAsifAi · 6 likes · 0 reposts · 10 bookmarks
 - [Kling 4.0 / Wan 3.0 同题：丝带化作金色草原上的玫瑰](https://x.com/nicravesh/status/2129555105649242426) — @nicravesh · 24 likes · 1 reposts · 3 bookmarks
 - [Midjourney 首帧 + Kling 推进：40 秒雾中沼泽长镜头工作流](https://x.com/Unnato_0x/status/2129671458997543222) — @Unnato_0x · 3 likes · 1 reposts · 0 bookmarks
 - [Kling 4.0：四辆参考车、四个场景的 30 秒 HDR 汽车短片](https://x.com/WolfRiccardo/status/2128813401610875228) — @WolfRiccardo · 9 likes · 1 reposts · 6 bookmarks
@@ -45,6 +47,9 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 
 ### <a id="tag-grok-imagine"></a>`grok-imagine`
 
+- [Grok Imagine：雨夜城市摩托追逐七连切](https://x.com/STFUnion/status/2129932222597661108) — @STFUnion · 95 likes · 7 reposts · 29 bookmarks
+- [多镜头分镜：武士一剑切开酒杯](https://x.com/indystryfilms/status/2129959825689682327) — @indystryfilms · 4 likes · 1 reposts · 1 bookmarks
+- [Grok Imagine：角斗场女战士缴械对手（静帧与 15 秒对打）](https://x.com/DavidLi36143625/status/2129975076145803681) — @DavidLi36143625 · 3 likes · 0 reposts · 2 bookmarks
 - [Grok Imagine：新东京雨夜剑士 15 秒动画](https://x.com/minchoi/status/2129440088258118035) — @minchoi · 180 likes · 13 reposts · 91 bookmarks
 - [Grok Imagine：黄金时刻庭院（色板、场景与 15 秒运镜）](https://x.com/DavidLi36143625/status/2129499969115869378) — @DavidLi36143625 · 1 likes · 0 reposts · 1 bookmarks
 - [Grok Imagine：寺台气功对打（静帧与对打视频提示词）](https://x.com/DavidLi36143625/status/2129457567122465267) — @DavidLi36143625 · 1 likes · 0 reposts · 1 bookmarks
@@ -76,6 +81,10 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 
 ### <a id="tag-seedance"></a>`seedance`
 
+- [Seedance 2.5：韩国高中走廊 30 秒动作戏](https://x.com/aiwithleo1/status/2129946534368223536) — @aiwithleo1 · 199 likes · 40 reposts · 145 bookmarks
+- [通用 AI 电影制作总提示词：从一句话创意到完整制片方案](https://x.com/meAsifAi/status/2129819912398860703) — @meAsifAi · 6 likes · 0 reposts · 10 bookmarks
+- [Seedance 2.5：韩国夜市街头动作喜剧](https://x.com/NoorAli317/status/2129794147574022201) — @NoorAli317 · 9 likes · 0 reposts · 1 bookmarks
+- [多镜头分镜：武士一剑切开酒杯](https://x.com/indystryfilms/status/2129959825689682327) — @indystryfilms · 4 likes · 1 reposts · 1 bookmarks
 - [Midjourney + GPT Image + Seedance：雪地里两个孩子和一只狗的 30 秒分镜](https://x.com/minuitIA/status/2129599432794447991) — @minuitIA · 33 likes · 2 reposts · 0 bookmarks
 - [Seedance 2.5 与 Kling 3.0 同题：博物馆盗贼躲激光](https://x.com/0xNayran/status/2128910888929534036) — @0xNayran · 8 likes · 0 reposts · 7 bookmarks
 - [Kling Image × Seedance：冰霜巨龙与女武神战斗分镜](https://x.com/HitPawofficial/status/2128739333788324335) — @HitPawofficial · 3 likes · 0 reposts · 0 bookmarks
@@ -85,6 +94,8 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 
 ### <a id="tag-veo"></a>`veo`
 
+- [Google Flow（Veo 3.1）：食品饮料商业片逐帧拆解与微距提示词公式](https://x.com/noahduck283/status/2129909889636114584) — @noahduck283 · 64 likes · 10 reposts · 87 bookmarks
+- [通用 AI 电影制作总提示词：从一句话创意到完整制片方案](https://x.com/meAsifAi/status/2129819912398860703) — @meAsifAi · 6 likes · 0 reposts · 10 bookmarks
 - [黑圆纸洞短片：7 分镜可复制提示词（Veo / Kling）](https://x.com/octopusaia/status/2128992121579520128) — @octopusaia · 0 likes · 0 reposts · 0 bookmarks
 - [竖屏短剧《The Dragon Girl of Monster Peak》分镜提示词](https://x.com/MrPromptStudio/status/2127945060255932609) — @MrPromptStudio · 10 likes · 0 reposts · 4 bookmarks
 - [竖屏短剧 The Mortal Luna Episode 1 分镜提示词](https://x.com/MrPromptStudio/status/2127939879220994174) — @MrPromptStudio · 1 likes · 0 reposts · 0 bookmarks
@@ -97,6 +108,8 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 
 ### <a id="tag-gemini"></a>`gemini`
 
+- [Google Flow（Veo 3.1）：食品饮料商业片逐帧拆解与微距提示词公式](https://x.com/noahduck283/status/2129909889636114584) — @noahduck283 · 64 likes · 10 reposts · 87 bookmarks
+- [Grok Imagine：角斗场女战士缴械对手（静帧与 15 秒对打）](https://x.com/DavidLi36143625/status/2129975076145803681) — @DavidLi36143625 · 3 likes · 0 reposts · 2 bookmarks
 - [GPT Image 2.6 + Gemini：青蛙反杀老鹰的 20 秒三维喜剧](https://x.com/AaqibVx/status/2128375712298176724) — @AaqibVx · 21 likes · 1 reposts · 2 bookmarks
 - [Grok Imagine：月光阳台快游并随手除掉闯入恶魔](https://x.com/DavidLi36143625/status/2128446573374062731) — @DavidLi36143625 · 1 likes · 0 reposts · 1 bookmarks
 - [把爆款视频拆成图生视频分镜](https://x.com/TawohAwa/status/2127036383407530368) — @TawohAwa · 2 likes · 0 reposts · 1 bookmarks
@@ -126,6 +139,7 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 
 ### <a id="tag-midjourney"></a>`midjourney`
 
+- [Midjourney Niji 8 首帧 + MiniMax H3：暴雨天屋顶泳池里的精灵](https://x.com/aimikoda/status/2129931165813379425) — @aimikoda · 256 likes · 12 reposts · 130 bookmarks
 - [Midjourney + GPT Image + Seedance：雪地里两个孩子和一只狗的 30 秒分镜](https://x.com/minuitIA/status/2129599432794447991) — @minuitIA · 33 likes · 2 reposts · 0 bookmarks
 - [Midjourney 首帧 + Kling 推进：40 秒雾中沼泽长镜头工作流](https://x.com/Unnato_0x/status/2129671458997543222) — @Unnato_0x · 3 likes · 1 reposts · 0 bookmarks
 - [竖屏短剧《The Dragon Girl of Monster Peak》分镜提示词](https://x.com/MrPromptStudio/status/2127945060255932609) — @MrPromptStudio · 10 likes · 0 reposts · 4 bookmarks
@@ -179,6 +193,7 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 
 ### <a id="tag-wan"></a>`wan`
 
+- [Grok 六角色广告制作分工：分镜、角色一致、动画、配音、配乐与剪辑提示词](https://x.com/biscuitweb/status/2129940814033752080) — @biscuitweb · 164 likes · 2 reposts · 5 bookmarks
 - [Kling 4.0 / Wan 3.0 同题：丝带化作金色草原上的玫瑰](https://x.com/nicravesh/status/2129555105649242426) — @nicravesh · 24 likes · 1 reposts · 3 bookmarks
 - [反推爆款视频：逐帧分析提示词 + 角色定妆](https://x.com/simonecanciello/status/2127077071276982544) — @simonecanciello · 221 likes · 10 reposts · 394 bookmarks
 
@@ -190,7 +205,11 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 
 ### <a id="tag-magi"></a>`magi`
 
-- [Magi-2 + Midjourney：蒸汽朋克 30 秒无缝循环](https://x.com/minuitIA/status/2126392473895272572) — @minuitIA · 3 likes · 0 reposts · 0 bookmarks
+- [Magi-2 + Midjourney：蒸汽朋克 30 秒无缝循环](https:/### <a id="tag-grok"></a>`grok`
+
+- [Grok 六角色广告制作分工：分镜、角色一致、动画、配音、配乐与剪辑提示词](https://x.com/biscuitweb/status/2129940814033752080) — @biscuitweb · 164 likes · 2 reposts · 5 bookmarks
+
+/x.com/minuitIA/status/2126392473895272572) — @minuitIA · 3 likes · 0 reposts · 0 bookmarks
 - [Magi-2：火焰与闪电对决的动画与分镜提示词](https://x.com/Aygramm_/status/2126282387264798834) — @Aygramm_ · 0 likes · 0 reposts · 0 bookmarks
 
 ### <a id="tag-grok"></a>`grok`
@@ -203,7 +222,11 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 
 ### <a id="tag-elevenlabs"></a>`elevenlabs`
 
-- [Midjourney 首帧 + Kling 推进：40 秒雾中沼泽长镜头工作流](https://x.com/Unnato_0x/status/2129671458997543222) — @Unnato_0x · 3 likes · 1 reposts · 0 bookmarks
+- ### <a id="tag-minimax"></a>`minimax`
+
+- [Midjourney Niji 8 首帧 + MiniMax H3：暴雨天屋顶泳池里的精灵](https://x.com/aimikoda/status/2129931165813379425) — @aimikoda · 256 likes · 12 reposts · 130 bookmarks
+
+[Midjourney 首帧 + Kling 推进：40 秒雾中沼泽长镜头工作流](https://x.com/Unnato_0x/status/2129671458997543222) — @Unnato_0x · 3 likes · 1 reposts · 0 bookmarks
 - [30 秒告别短片工作流（含 Veo / Kling 示例提示词）](https://x.com/AIPulseNewsX/status/2126020754160689611) — @AIPulseNewsX · 10 likes · 2 reposts · 5 bookmarks
 
 ### 未标注模型
@@ -214,6 +237,7 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 
 ## 最新收集 / Latest collection
 
+- **[2026-12-08](archive/2026-12-08.md)** — 9 条
 - **[2026-12-07](archive/2026-12-07.md)** — 8 条
 - **[2026-12-06](archive/2026-12-06.md)** — 2 条
 - **[2026-12-05](archive/2026-12-05.md)** — 6 条
@@ -226,178 +250,248 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 - **[2026-11-28](archive/2026-11-28.md)** — 10 条
 - **[2026-11-27](archive/2026-11-27.md)** — 2 条
 
-### 2026-12-07 精选
+### 2026-12-08 精选
 
-完整正文、热度数字与原帖链接见 [archive/2026-12-07.md](archive/2026-12-07.md)。下方长提示词只展示节选。
+完整正文、热度数字与原帖链接见 [archive/2026-12-08.md](archive/2026-12-08.md)。下方长提示词只展示节选。
 
-当日不少热门视频帖是工具盘点、或写着「prompt in comment」但作者自回不完整、提示词只在图里，已排除；最终收录 8 条可复制正文。
+当日多条高互动视频帖写着「prompt below / full prompt」，已逐一检查讨论串：作者自回中有完整可复制正文的予以收录并标注回复链接；只有外链或图片的排除。最终收录 9 条。
 
-### Grok Imagine：新东京雨夜剑士 15 秒动画
+### Seedance 2.5：韩国高中走廊 30 秒动作戏
+
+- **模型 tags：** `seedance`
+- **来源：** [https://x.com/aiwithleo1/status/2129946534368223536](https://x.com/aiwithleo1/status/2129946534368223536)
+- **作者：** [@aiwithleo1](https://x.com/aiwithleo1)
+- **热度：** 199 likes · 40 reposts · 145 bookmarks
+- **发布时间：** 2026-12-07 22:30 CST (UTC+8)
+- **收集时间：** 2026-12-08 09:45 CST (UTC+8)
+
+**提示词正文：**
+
+> Create a 30-second ultra-realistic Korean high-school action movie scene.
+>
+> 1. SUBJECT
+>
+> An 18-year-old Korean male transfer student with natural black hair, realistic facial features, and an athletic build, wearing a dark navy Korean school uniform. Three aggressive students surround a frightened classmate. Maintain consistent faces, hairstyles, and clothing throughout.
+>
+> 2. ACTION OR EVENT
+>
+> Three bullies intimidate a weaker student and steal his money. The transfer student rushes toward them, grabs the leader's wrist, and demands that they leave the student alone.
+
+
+…（全文见 [archive/2026-12-08.md](archive/2026-12-08.md)）
+
+### Midjourney Niji 8 首帧 + MiniMax H3：暴雨天屋顶泳池里的精灵
+
+- **模型 tags：** `midjourney` `minimax`
+- **来源：** [https://x.com/aimikoda/status/2129931165813379425](https://x.com/aimikoda/status/2129931165813379425)
+- **作者：** [@aimikoda](https://x.com/aimikoda)
+- **热度：** 256 likes · 12 reposts · 130 bookmarks
+- **发布时间：** 2026-12-07 21:28 CST (UTC+8)
+- **收集时间：** 2026-12-08 09:45 CST (UTC+8)
+
+**提示词正文：**
+
+> Midjourney Niji v8:
+> Distant wide shot of a female elf relaxing inside an inflatable swimming pool on the rooftop of a modern apartment building during a torrential rainstorm. Wearing sunglasses and holding a tropical drink, she rests both arms along the edge of the pool. Thunderclouds, heavy rainfall, distant lightning and an expansive metropolitan skyline. --ar 16:9 --sref 4021666397 --stylize 1000 --niji 8
+>
+> MiniMax H3:
+
+
+…（全文见 [archive/2026-12-08.md](archive/2026-12-08.md)）
+
+### Google Flow（Veo 3.1）：食品饮料商业片逐帧拆解与微距提示词公式
+
+- **模型 tags：** `gemini` `veo`
+- **来源：** [https://x.com/noahduck283/status/2129909889636114584](https://x.com/noahduck283/status/2129909889636114584)
+- **作者：** [@noahduck283](https://x.com/noahduck283)
+- **热度：** 64 likes · 10 reposts · 87 bookmarks
+- **发布时间：** 2026-12-07 20:04 CST (UTC+8)
+- **收集时间：** 2026-12-08 09:45 CST (UTC+8)
+
+**提示词正文：**
+
+> 1.帮我下载XXXX【对标视频链接】
+> 2.用gemini请帮我做一次完整的逐帧拆解：
+>
+> 1. 抽帧拼出「全片分镜总览图」和「关键转场逐帧放大图」，标出每一幕的起止时间。
+> 2. 拆解全片一共分几幕、每幕在干什么、用了什么转场（硬切/擦除/换杯/模糊）以及原片制作方式。
+> 3. 明确分工：哪些镜头用 Google Flow（Veo 3.1）拍高速流体/微距，哪些镜头用 4K 静帧抠图 + 代码合成来保住 Logo 和排版零变形。
+> 4. 如果我想套用这套结构，给「[你的目标品牌 + 产品名]」做一支质感更高的商业片，请给我对应的分镜替换表。
+>
+> 3.按刚才拆解的 8 幕结构，给「[品牌名] + [SKU 1 × SKU 2]」做一支 9:16 商业大片（不用 AE，用 4K 静帧 + Google Flow Veo 3.1 + 代码合片）。
+> 进 Google Flow 烧视频积分前，请先做完这 3 件事给我确认：
+> 1. 查官网核实两款产品的真实配料、形态（饮品/固体甜品/烘焙）和官方海报色盘，严禁照搬原片颜色。
+> 2. 用本次产品标题生成一张 6–8 款字体的对比样张图；生成双杯静帧与俯拍桌面，并把抠图铺在深暗底上给我验白边。
+> 3. 列出 8 幕文案和 5 段 Veo 提示词草案，确认没跑偏再开拍。
+>
+> 4.使用gflow-cli，也就是https://t.co/mOl4bFZ2Uk，如果需要配置则尽可能完成配置，走我gemini的那个账户，如果实在需要我再叫我辅助完成，由项目来驱动，google flow的自动产出及后续涉及的工作
+>
+> Google Flow 省分技巧：
+
+
+…（全文见 [archive/2026-12-08.md](archive/2026-12-08.md)）
+
+### Grok 六角色广告制作分工：分镜、角色一致、动画、配音、配乐与剪辑提示词
+
+- **模型 tags：** `grok` `wan`
+- **来源：** [https://x.com/biscuitweb/status/2129940814033752080](https://x.com/biscuitweb/status/2129940814033752080)
+- **作者：** [@biscuitweb](https://x.com/biscuitweb)
+- **热度：** 164 likes · 2 reposts · 5 bookmarks
+- **发布时间：** 2026-12-07 22:07 CST (UTC+8)
+- **收集时间：** 2026-12-08 09:45 CST (UTC+8)
+
+**提示词正文：**
+
+> an ad crew is six jobs and grok is $30/month
+>
+> if you make ai video you know the work behind one 30 second ad
+> the shot list, the same face in every shot, the animation, the voice, the music and the final cut
+>
+> here's how i'd split that across 6 grok bots
+> 8 github repos, plus the exact prompt i'd give each bot
+> grok writes the plan, the settings and the commands, the repos do the rendering on your own computer
+> i still decide what goes live
+>
+> [ THE DIRECTOR · TURN A BRIEF INTO A SHOT LIST ]
+>
+> no repo needed, this bot only plans
+
+
+…（全文见 [archive/2026-12-08.md](archive/2026-12-08.md)）
+
+### Grok Imagine：雨夜城市摩托追逐七连切
 
 - **模型 tags：** `grok-imagine`
-- **来源：** [https://x.com/minchoi/status/2129440088258118035](https://x.com/minchoi/status/2129440088258118035)
-- **作者：** [@minchoi](https://x.com/minchoi)
-- 所属讨论串：完整提示词见作者自回 https://x.com/minchoi/status/2129440314985255295
-- 同组回复：https://x.com/minchoi/status/2129440314985255295
-- **热度：** 180 likes · 13 reposts · 91 bookmarks
-- **发布时间：** 2026-12-06 12:57 CST (UTC+8)
-- **收集时间：** 2026-12-07 09:35 CST (UTC+8)
+- **来源：** [https://x.com/STFUnion/status/2129932222597661108](https://x.com/STFUnion/status/2129932222597661108)
+- **作者：** [@STFUnion](https://x.com/STFUnion)
+- 所属讨论串：完整提示词见作者自回 https://x.com/STFUnion/status/2129932225319751768
+- 同组回复：https://x.com/STFUnion/status/2129932225319751768
+- **热度：** 95 likes · 7 reposts · 29 bookmarks
+- **发布时间：** 2026-12-07 21:33 CST (UTC+8)
+- **收集时间：** 2026-12-08 09:45 CST (UTC+8)
 
 **提示词正文：**
 
-> Exactly 15 seconds, 16:9, 24fps. High-end Japanese anime, cel-shaded with painterly backgrounds, dramatic lighting, hand-drawn impact frames and speed lines. Fast-paced, relentless action. No on-screen text, no logos, no watermark.
+> [Generation Goal]
+> Generate a live-action extreme high-speed motorcycle chase video with no talking. The core subject is a lone motorcyclist fleeing police through a wet city, executing flashy tricks across seven hard cuts tied to action, ending with continued escape.
 >
-> SETTING: Neo-Tokyo at night in heavy rain. Rooftops packed with glowing billboards, holographic koi swimming through the air, power lines, water towers, a skyline of neon towers in electric blue and magenta.
->
->
-> …（全文见 [archive/2026-12-07.md](archive/2026-12-07.md)）
+> [Event Script]
+> At the start: rain-slicked urban streets at night, neon reflections on wet asphalt, motorcyclist already accelerating hard away from pursuing police cars and motorcycles with flashing lights and sirens.
+> Principal event: seven hard cuts locked to key action beats.
+> Cut 1: motorcyclist launches into a high-speed straight-line sprint, rear tire kicking up water spray as police close in.
 
-### 第一人称骑龙飞向空岛宫殿（总提示词与分镜）
 
-- **模型 tags：** （未提及模型，未标注）
-- **来源：** [https://x.com/JohnSmith5912/status/2129419437791183292](https://x.com/JohnSmith5912/status/2129419437791183292)
-- **作者：** [@JohnSmith5912](https://x.com/JohnSmith5912)
-- **说明：** 原帖结尾询问是否要按 Veo / Kling / Runway 改写，并未说明本片用了这些模型，故不标注模型 tag。
-- **热度：** 39 likes · 4 reposts · 11 bookmarks
-- **发布时间：** 2026-12-06 11:35 CST (UTC+8)
-- **收集时间：** 2026-12-07 09:35 CST (UTC+8)
+…（全文见 [archive/2026-12-08.md](archive/2026-12-08.md)）
+
+### 通用 AI 电影制作总提示词：从一句话创意到完整制片方案
+
+- **模型 tags：** `veo` `seedance` `kling`
+- **来源：** [https://x.com/meAsifAi/status/2129819912398860703](https://x.com/meAsifAi/status/2129819912398860703)
+- **作者：** [@meAsifAi](https://x.com/meAsifAi)
+- **热度：** 6 likes · 0 reposts · 10 bookmarks
+- **发布时间：** 2026-12-07 14:06 CST (UTC+8)
+- **收集时间：** 2026-12-08 09:45 CST (UTC+8)
 
 **提示词正文：**
 
-> Here are prompts you can use to recreate a video in this style and sequence—whether as a single comprehensive prompt or broken down into scene-by-scene shots for an AI video generator.
-> Master Generation Prompt
-> > Vertical 9:16 photorealistic first-person POV fantasy video riding a dark, moss-covered dragon with glowing amber eyes and horned ridges, wearing white and silver elven-style gauntlets and an ornate white saddle. Starting on the dragon's back under stormy grey skies, the rider places hands on the saddle horn as the dragon swoops low over dark evergreen forests and snow-capped mountains, climbs steeply through thick mist and a shaft of golden sunlight, and bursts above a sea of clouds
+> prompt :
+> 🎬 UNIVERSAL AI FILM PRODUCTION MASTER PROMPT
 >
+> YOUR FILM IDEA
 >
-> …（全文见 [archive/2026-12-07.md](archive/2026-12-07.md)）
+> Write your short film idea below:
+>
+> [ WRITE YOUR IDEA HERE ]
+>
+> You can write just one or two sentences. Even a simple concept, a character, an interesting situation, or a small story idea is enough.
+>
+> Example:
+> A young boy discovers an old camera that allows him to see memories of people who have disappeared.
+> YOUR ROLE
+>
+> Act as an entire professional Hollywood film production team, including:
+>
+> Film Director
+>
+> Screenwriter
+>
+> Cinematographer
+> Producer
+> Casting Director
+> Storyboard Artist
+> Production Designer
+> Camera Operator
+> Sound Designer
+> Music Director
+> Film Editor
+> Visual Effects Supervisor
 
-### Midjourney + GPT Image + Seedance：雪地里两个孩子和一只狗的 30 秒分镜
 
-- **模型 tags：** `midjourney` `gpt-image` `seedance`
-- **来源：** [https://x.com/minuitIA/status/2129599432794447991](https://x.com/minuitIA/status/2129599432794447991)
-- **作者：** [@minuitIA](https://x.com/minuitIA)
-- 所属讨论串：完整提示词见作者自回 https://x.com/minuitIA/status/2129599758578618679
-- 同组回复：https://x.com/minuitIA/status/2129599758578618679
-- **说明：** 主帖写明 Made with Midjourney + GPT Image + Seedance + Capcut；CapCut 不在模型 tag 表中，未标注。完整提示词在作者自回。
-- **热度：** 33 likes · 2 reposts · 0 bookmarks
-- **发布时间：** 2026-12-06 23:30 CST (UTC+8)
-- **收集时间：** 2026-12-07 09:35 CST (UTC+8)
+…（全文见 [archive/2026-12-08.md](archive/2026-12-08.md)）
+
+### Seedance 2.5：韩国夜市街头动作喜剧
+
+- **模型 tags：** `seedance`
+- **来源：** [https://x.com/NoorAli317/status/2129794147574022201](https://x.com/NoorAli317/status/2129794147574022201)
+- **作者：** [@NoorAli317](https://x.com/NoorAli317)
+- **热度：** 9 likes · 0 reposts · 1 bookmarks
+- **发布时间：** 2026-12-07 12:24 CST (UTC+8)
+- **收集时间：** 2026-12-08 09:45 CST (UTC+8)
 
 **提示词正文：**
 
-> 30-second spectacular cinematic multishot sequence, 16:9 widescreen, hyperrealistic live-action winter adventure comedy. Infectious energy, exhilarating movement, spontaneous childhood happiness, spectacular cinematography and viral comedic storytelling.
+> Cinematic Korean Street Food Market Action Scene | 9:16 | 4K | Ultra Realistic
 >
-> STRICT CHARACTER LOCK
-> Exactly TWO human characters and ONE dog throughout the entire video:
-> @Image1: ONE young girl with curled brown hair, blue eyes, powder-blue coat, blue dress, white tights and brown leather boots.
-> @Image2: ONE young blond boy with blue eyes, beige wool coat, trousers and brown leather boots.
-> @Image3: ONE shaggy white dog with pointed ears and amber eyes.
+> Create a realistic cinematic action-comedy video set in a busy Korean street food market at night. Colorful Korean signs, glowing hanging lights, steaming food stalls, and people walking in the background.
 >
+> A beautiful young woman wearing a fitted black outfit suddenly performs a playful martial arts move toward a muscular man wearing a maroon bomber jacket and black pants. The man reacts with surprise, quickly turns around, and tries to dodge her unexpected move. The woman maintains her balance and continues with a fast, dramatic action movement.
 >
-> …（全文见 [archive/2026-12-07.md](archive/2026-12-07.md)）
+> Camera & Motion:
 
-### Kling 4.0 / Wan 3.0 同题：丝带化作金色草原上的玫瑰
 
-- **模型 tags：** `kling` `wan`
-- **来源：** [https://x.com/nicravesh/status/2129555105649242426](https://x.com/nicravesh/status/2129555105649242426)
-- **作者：** [@nicravesh](https://x.com/nicravesh)
-- **热度：** 24 likes · 1 reposts · 3 bookmarks
-- **发布时间：** 2026-12-06 20:34 CST (UTC+8)
-- **收集时间：** 2026-12-07 09:35 CST (UTC+8)
+…（全文见 [archive/2026-12-08.md](archive/2026-12-08.md)）
+
+### 多镜头分镜：武士一剑切开酒杯
+
+- **模型 tags：** `seedance` `grok-imagine`
+- **来源：** [https://x.com/indystryfilms/status/2129959825689682327](https://x.com/indystryfilms/status/2129959825689682327)
+- **作者：** [@indystryfilms](https://x.com/indystryfilms)
+- 所属讨论串：完整提示词见作者自回 https://x.com/indystryfilms/status/2129959835542106345
+- 同组回复：https://x.com/indystryfilms/status/2129959835542106345
+- **热度：** 4 likes · 1 reposts · 1 bookmarks
+- **发布时间：** 2026-12-07 23:22 CST (UTC+8)
+- **收集时间：** 2026-12-08 09:45 CST (UTC+8)
 
 **提示词正文：**
 
-> A silk ribbon turns into a giant glowing rose in a golden-hour meadow.
+> Multi shot edit.
+> Shot 01 (5 seconds) : use @image1  as the starting frame. Camera slowly pushes in as a warrior on the left with the sword takes two steps closer to the man sitting by the table on the right. The man on the table picks up a wine glass and offers it to the warrior, extending his hand out towards the warrior. The warrior casually swings his sword in front of him slicing the wine glass diagonally.
+> Shot 02 (2 seconds) : extreme closeup slow motion shot of the wine glass getting sliced as the wine spills to the floor.
 
-### 皮克斯微缩印度村庄：巨手帮忙修路的一分镜提示词
 
-- **模型 tags：** （未提及模型，未标注）
-- **来源：** [https://x.com/JohnSmith5912/status/2129396964194427220](https://x.com/JohnSmith5912/status/2129396964194427220)
-- **作者：** [@JohnSmith5912](https://x.com/JohnSmith5912)
-- **说明：** 原帖结尾询问是否要按 Veo / Kling / Runway 改写，并未说明本片用了这些模型，故不标注模型 tag。
-- **热度：** 23 likes · 4 reposts · 9 bookmarks
-- **发布时间：** 2026-12-06 10:06 CST (UTC+8)
-- **收集时间：** 2026-12-07 09:35 CST (UTC+8)
+…（全文见 [archive/2026-12-08.md](archive/2026-12-08.md)）
 
-**提示词正文：**
+### Grok Imagine：角斗场女战士缴械对手（静帧与 15 秒对打）
 
-> Master Generation Prompt
-> Vertical 9:16 3D Pixar-inspired miniature world animation set in a charming Indian village with thatched huts, lush greenery, and expressive tiny villagers in traditional clothing (dhotis, turbans, kurtas, and colorful saris). A giant, gentle human hand enters each scene from above like a helpful guardian to solve everyday village problems: pouring golden sand into a shallow stream to form a walkway so villagers can cross; placing flat stepping stones up a steep grassy hillside to make stairs; covering an open stone well with a wooden lid; stacking stones and sandbags across a rain-swollen stream; pouring gravel onto a muddy lane to create a solid path; and building
->
->
-> …（全文见 [archive/2026-12-07.md](archive/2026-12-07.md)）
-
-### Midjourney 首帧 + Kling 推进：40 秒雾中沼泽长镜头工作流
-
-- **模型 tags：** `midjourney` `kling` `elevenlabs`
-- **来源：** [https://x.com/Unnato_0x/status/2129671458997543222](https://x.com/Unnato_0x/status/2129671458997543222)
-- **作者：** [@Unnato_0x](https://x.com/Unnato_0x)
-- **说明：** 主体是视频工作流，故收入 video 仓库；其中也包含可独立使用的 Midjourney 首帧、Kling 运镜与 ElevenLabs 环境音提示词。
-- **热度：** 3 likes · 1 reposts · 0 bookmarks
-- **发布时间：** 2026-12-07 04:16 CST (UTC+8)
-- **收集时间：** 2026-12-07 09:35 CST (UTC+8)
-
-**提示词正文：**
-
-> You can make this 40-second cinematic shot with AI in about an hour.
->
-> No camera, no 3D software. Here's the exact workflow 👇
->
-> - step 1: Midjourney: generates the first frame. Prompt: "cinematic wide shot of a misty swamp at sunrise, cattails and tall reeds in the foreground, bald cypress trees, golden backlight through fog, still water with lily pads, shot on ARRI Alexa, 35mm, low angle --ar 16:9 --style raw". Pick the version with the most depth.
->
-> - step 2: Kling: animates the frame (image-to-video). The prompt describes only the camera move: "slow dolly forward through the reeds at ground level, fog drifting, subtle wind, steady cinematic movement"
->
->
-> …（全文见 [archive/2026-12-07.md](archive/2026-12-07.md)）
-
-### Grok Imagine：黄金时刻庭院（色板、场景与 15 秒运镜）
-
-- **模型 tags：** `grok-imagine`
-- **来源：** [https://x.com/DavidLi36143625/status/2129499969115869378](https://x.com/DavidLi36143625/status/2129499969115869378)
+- **模型 tags：** `grok-imagine` `gemini`
+- **来源：** [https://x.com/DavidLi36143625/status/2129975076145803681](https://x.com/DavidLi36143625/status/2129975076145803681)
 - **作者：** [@DavidLi36143625](https://x.com/DavidLi36143625)
-- **热度：** 1 likes · 0 reposts · 1 bookmarks
-- **发布时间：** 2026-12-06 16:55 CST (UTC+8)
-- **收集时间：** 2026-12-07 09:35 CST (UTC+8)
+- 所属讨论串：完整提示词见作者自回 https://x.com/DavidLi36143625/status/2129975914675253744
+- 同组回复：https://x.com/DavidLi36143625/status/2129975914675253744
+- **热度：** 3 likes · 0 reposts · 2 bookmarks
+- **发布时间：** 2026-12-08 00:23 CST (UTC+8)
+- **收集时间：** 2026-12-08 09:45 CST (UTC+8)
 
 **提示词正文：**
 
-> Video created with @Grok @Imagine
-> #GrokImaginePromptShare
->
 > TITLE
-> Golden Hour Courtyard
->
-> COLOR THEME
-> Terracotta · Warm Sand · Sage Green · Dusty Rose · Cream
->
-> IMAGE PROMPT (Theme)
-> A flat-lay artistic composition on a soft neutral background, five paint swatch cards arranged in a gentle fan, each card a different color from the palette: deep terracotta, warm sand, muted sage green, dusty rose, and soft cream. Each swatch is a rounded rectangle with the color name printed in elegant serif typography beneath it. A few dried eucalyptus leaves, a small ceramic dish, and a linen ribbon subtly weave between the cards. Soft natural window light, gentle shadows, minimal styling, editorial design aesth
->
->
-> …（全文见 [archive/2026-12-07.md](archive/2026-12-07.md)）
-
-### Grok Imagine：寺台气功对打（静帧与对打视频提示词）
-
-- **模型 tags：** `grok-imagine`
-- **来源：** [https://x.com/DavidLi36143625/status/2129457567122465267](https://x.com/DavidLi36143625/status/2129457567122465267)
-- **作者：** [@DavidLi36143625](https://x.com/DavidLi36143625)
-- **热度：** 1 likes · 0 reposts · 1 bookmarks
-- **发布时间：** 2026-12-06 14:07 CST (UTC+8)
-- **收集时间：** 2026-12-07 09:35 CST (UTC+8)
-
-**提示词正文：**
-
-> Video created with @Grok @Imagine
-> #GrokImaginePromptShare
->
-> TITLE
-> Kung Fu Fight - The Qi Style
+> At the Mercy of Her Blade
 >
 > IMAGE PROMPT
-> Cinematic live-action still frame composed in a 1:1 square aspect ratio on 35mm anamorphic prime lens, capturing a grounded pre-fight standoff on a cantilevered sandstone monastery terrace suspended high over a sheer desert gorge. Massive rusted iron anchor chains bolted into the cliffside masonry stretch across the upper frame, while thick verdigris valley mist churns far below the crumbling edge. Stacked terracotta incense braziers filled with pale ash, loose weathered sandstone floor tiles, and suspended bronze resonance chimes under a carved stone colonnade populate the arena. Hard
->
->
-> …（全文见 [archive/2026-12-07.md](archive/2026-12-07.md)）
+> In a tightly balanced 1:1 square composition captured with crisp 85mm lens optics, a fiercely focused female gladiator stands poised in a dynamic, action-ready combat stance, gripping a battle-scarred steel gladius short sword with a distressed leather-wrapped hilt and frosted nickel pommel in her right hand. Her sun-bronzed skin shows natural pores, fine sweat, and faint arena dust, framed by dark, tightly braided hair with loose windswept strands catching the light, her determined expression locked onto her opponent. She wears an asymmetric arena ensemble anchored by a sculpted shoulder pauldron of deep Japanese indigo leather and brushed frost
+
+
+…（全文见 [archive/2026-12-08.md](archive/2026-12-08.md)）
 
 ## 收录标准 / Criteria
 
