@@ -8,24 +8,28 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 
 ## 今日热门模型 / Today's trending models
 
-统计仅来自 2026-12-09 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
+统计仅来自 2026-12-10 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
 
 | 模型 tag | 出现次数 |
 | --- | ---: |
-| [`grok`](#tag-grok) | 2 |
-| [`gemini`](#tag-gemini) | 2 |
+| [`kling`](#tag-kling) | 5 |
+| [`grok-imagine`](#tag-grok-imagine) | 3 |
+| [`runway`](#tag-runway) | 3 |
 | [`seedance`](#tag-seedance) | 2 |
-| [`gpt-image`](#tag-gpt-image) | 1 |
-| [`magnific`](#tag-magnific) | 1 |
-| [`grok-imagine`](#tag-grok-imagine) | 1 |
+| [`luma`](#tag-luma) | 2 |
+| [`sora`](#tag-sora) | 1 |
 | [`veo`](#tag-veo) | 1 |
-| [`kling`](#tag-kling) | 1 |
-| [`runway`](#tag-runway) | 1 |
+| [`midjourney`](#tag-midjourney) | 1 |
 
 ## 按模型浏览 / Browse by tag
 
 ### <a id="tag-kling"></a>`kling`
 
+- [Pixar 风短片：烧焦面包脸男人撕下面具变草莓蛋糕头的爱情故事](https://x.com/scarfta_/status/2130731565236003063) — @scarfta_ · 13 likes · 2 reposts · 9 bookmarks
+- [GITEX 展会纪实风：人被压路机「打印」成等身海报并挥手](https://x.com/scarfta_/status/2130724854450332065) — @scarfta_ · 3 likes · 2 reposts · 1 bookmarks
+- [竖屏国运求生修仙短剧：百岁老翁禁地修仙的分镜提示词表](https://x.com/MrPromptStudio/status/2130572719985238177) — @MrPromptStudio · 1 likes · 0 reposts · 0 bookmarks
+- [Runway / Kling：仓库传送带锁死侧拍的图生视频动作提示](https://x.com/successfaceless/status/2130781533799895182) — @successfaceless · 0 likes · 0 reposts · 1 bookmarks
+- [让 GPT 根据商品图写泰语 Kling/Runway 仓库带货短视频提示词](https://x.com/Lopburi9999/status/2130769191125012542) — @Lopburi9999 · 2 likes · 0 reposts · 2 bookmarks
 - [参考视频反推生成提示词：逐段拆解场景、主体、动作、镜头与光线](https://x.com/real0312y/status/2130151021465027029) — @real0312y · 0 likes · 0 reposts · 0 bookmarks
 - [通用 AI 电影制作总提示词：从一句话创意到完整制片方案](https://x.com/meAsifAi/status/2129819912398860703) — @meAsifAi · 6 likes · 0 reposts · 10 bookmarks
 - [Kling 4.0 / Wan 3.0 同题：丝带化作金色草原上的玫瑰](https://x.com/nicravesh/status/2129555105649242426) — @nicravesh · 24 likes · 1 reposts · 3 bookmarks
@@ -48,6 +52,9 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 
 ### <a id="tag-grok-imagine"></a>`grok-imagine`
 
+- [Grok Imagine：Neon Fight 红熊猫 vs 雪豹 15 秒对战（图像 + 视频提示词）](https://x.com/DavidLi36143625/status/2130473915088802289) — @DavidLi36143625 · 1 likes · 0 reposts · 1 bookmarks
+- [Grok Imagine：Art Deco 彩色玻璃风保镖斗牛犬与蓝蝴蝶](https://x.com/DavidLi36143625/status/2130703547377578134) — @DavidLi36143625 · 2 likes · 0 reposts · 1 bookmarks
+- [Grok Imagine：Art Deco 彩色玻璃风保镖斗牛犬轻松击败大猩猩](https://x.com/DavidLi36143625/status/2130735617961275883) — @DavidLi36143625 · 2 likes · 0 reposts · 1 bookmarks
 - [Grok Imagine：Neon Leap 红熊猫霓空滑翔（图像提示词 + 15 秒视频提示词）](https://x.com/DavidLi36143625/status/2130267734076424245) — @DavidLi36143625 · 1 likes · 0 reposts · 1 bookmarks
 - [Grok Imagine：雨夜城市摩托追逐七连切](https://x.com/STFUnion/status/2129932222597661108) — @STFUnion · 95 likes · 7 reposts · 29 bookmarks
 - [多镜头分镜：武士一剑切开酒杯](https://x.com/indystryfilms/status/2129959825689682327) — @indystryfilms · 4 likes · 1 reposts · 1 bookmarks
@@ -83,6 +90,8 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 
 ### <a id="tag-seedance"></a>`seedance`
 
+- [Pixar 风短片：烧焦面包脸男人撕下面具变草莓蛋糕头的爱情故事](https://x.com/scarfta_/status/2130731565236003063) — @scarfta_ · 13 likes · 2 reposts · 9 bookmarks
+- [GITEX 展会纪实风：人被压路机「打印」成等身海报并挥手](https://x.com/scarfta_/status/2130724854450332065) — @scarfta_ · 3 likes · 2 reposts · 1 bookmarks
 - [Seedance 2.5：水彩笔绘制的狐狸雪橇冒险 25 秒短片](https://x.com/AIwithJessica/status/2130128858242482665) — @AIwithJessica · 4 likes · 0 reposts · 0 bookmarks
 - [参考视频反推生成提示词：逐段拆解场景、主体、动作、镜头与光线](https://x.com/real0312y/status/2130151021465027029) — @real0312y · 0 likes · 0 reposts · 0 bookmarks
 - [Seedance 2.5：韩国高中走廊 30 秒动作戏](https://x.com/aiwithleo1/status/2129946534368223536) — @aiwithleo1 · 199 likes · 40 reposts · 145 bookmarks
@@ -98,6 +107,7 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 
 ### <a id="tag-veo"></a>`veo`
 
+- [竖屏国运求生修仙短剧：百岁老翁禁地修仙的分镜提示词表](https://x.com/MrPromptStudio/status/2130572719985238177) — @MrPromptStudio · 1 likes · 0 reposts · 0 bookmarks
 - [参考视频反推生成提示词：逐段拆解场景、主体、动作、镜头与光线](https://x.com/real0312y/status/2130151021465027029) — @real0312y · 0 likes · 0 reposts · 0 bookmarks
 - [Google Flow（Veo 3.1）：食品饮料商业片逐帧拆解与微距提示词公式](https://x.com/noahduck283/status/2129909889636114584) — @noahduck283 · 64 likes · 10 reposts · 87 bookmarks
 - [通用 AI 电影制作总提示词：从一句话创意到完整制片方案](https://x.com/meAsifAi/status/2129819912398860703) — @meAsifAi · 6 likes · 0 reposts · 10 bookmarks
@@ -147,6 +157,7 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 
 ### <a id="tag-midjourney"></a>`midjourney`
 
+- [竖屏国运求生修仙短剧：百岁老翁禁地修仙的分镜提示词表](https://x.com/MrPromptStudio/status/2130572719985238177) — @MrPromptStudio · 1 likes · 0 reposts · 0 bookmarks
 - [Midjourney Niji 8 首帧 + MiniMax H3：暴雨天屋顶泳池里的精灵](https://x.com/aimikoda/status/2129931165813379425) — @aimikoda · 256 likes · 12 reposts · 130 bookmarks
 - [Midjourney + GPT Image + Seedance：雪地里两个孩子和一只狗的 30 秒分镜](https://x.com/minuitIA/status/2129599432794447991) — @minuitIA · 33 likes · 2 reposts · 0 bookmarks
 - [Midjourney 首帧 + Kling 推进：40 秒雾中沼泽长镜头工作流](https://x.com/Unnato_0x/status/2129671458997543222) — @Unnato_0x · 3 likes · 1 reposts · 0 bookmarks
@@ -161,6 +172,9 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 
 ### <a id="tag-runway"></a>`runway`
 
+- [竖屏国运求生修仙短剧：百岁老翁禁地修仙的分镜提示词表](https://x.com/MrPromptStudio/status/2130572719985238177) — @MrPromptStudio · 1 likes · 0 reposts · 0 bookmarks
+- [Runway / Kling：仓库传送带锁死侧拍的图生视频动作提示](https://x.com/successfaceless/status/2130781533799895182) — @successfaceless · 0 likes · 0 reposts · 1 bookmarks
+- [让 GPT 根据商品图写泰语 Kling/Runway 仓库带货短视频提示词](https://x.com/Lopburi9999/status/2130769191125012542) — @Lopburi9999 · 2 likes · 0 reposts · 2 bookmarks
 - [参考视频反推生成提示词：逐段拆解场景、主体、动作、镜头与光线](https://x.com/real0312y/status/2130151021465027029) — @real0312y · 0 likes · 0 reposts · 0 bookmarks
 - [竖屏短剧《The Dragon Girl of Monster Peak》分镜提示词](https://x.com/MrPromptStudio/status/2127945060255932609) — @MrPromptStudio · 10 likes · 0 reposts · 4 bookmarks
 - [《The Milkman of Sector 9》30 秒分镜与视频提示词](https://x.com/EasternDaylight/status/2127941577838297182) — @EasternDaylight · 0 likes · 0 reposts · 1 bookmarks
@@ -171,6 +185,7 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 
 ### <a id="tag-sora"></a>`sora`
 
+- [竖屏国运求生修仙短剧：百岁老翁禁地修仙的分镜提示词表](https://x.com/MrPromptStudio/status/2130572719985238177) — @MrPromptStudio · 1 likes · 0 reposts · 0 bookmarks
 - [竖屏短剧《The Dragon Girl of Monster Peak》分镜提示词](https://x.com/MrPromptStudio/status/2127945060255932609) — @MrPromptStudio · 10 likes · 0 reposts · 4 bookmarks
 - [《The Milkman of Sector 9》30 秒分镜与视频提示词](https://x.com/EasternDaylight/status/2127941577838297182) — @EasternDaylight · 0 likes · 0 reposts · 1 bookmarks
 - [竖屏短剧 The Mortal Luna Episode 1 分镜提示词](https://x.com/MrPromptStudio/status/2127939879220994174) — @MrPromptStudio · 1 likes · 0 reposts · 0 bookmarks
@@ -238,8 +253,13 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 
 - [Midjourney Niji 8 首帧 + MiniMax H3：暴雨天屋顶泳池里的精灵](https://x.com/aimikoda/status/2129931165813379425) — @aimikoda · 256 likes · 12 reposts · 130 bookmarks
 
+### <a id="tag-luma"></a>`luma`
+
+- [Pixar 风短片：烧焦面包脸男人撕下面具变草莓蛋糕头的爱情故事](https://x.com/scarfta_/status/2130731565236003063) — @scarfta_ · 13 likes · 2 reposts · 9 bookmarks
+- [GITEX 展会纪实风：人被压路机「打印」成等身海报并挥手](https://x.com/scarfta_/status/2130724854450332065) — @scarfta_ · 3 likes · 2 reposts · 1 bookmarks
 ### 未标注模型
 
+- [萌系 3D 奇幻动画频道：角色设定、选题、脚本与分镜提示词四件套](https://x.com/daodao166888/status/2130531194119110722) — @daodao166888 · 0 likes · 0 reposts · 4 bookmarks
 - [1930 年代好莱坞魅力风：参考图主体缓慢转身的复古影像提示词](https://x.com/RockGrokAI/status/2130442550628564992) — @RockGrokAI · 8 likes · 0 reposts · 1 bookmarks
 - [让 Agent 在 Renoise 视频工作台自动完成分镜、角色三视图与生成前确认的提示词](https://x.com/momoai_daily/status/2130235340711510454) — @momoai_daily · 4 likes · 0 reposts · 0 bookmarks
 - [45 秒竖屏极限城市跑酷：人物三视图 + 三张场景图 + 完整视频提示词](https://x.com/shitunote/status/2130132469949362341) — @shitunote · 2 likes · 0 reposts · 1 bookmarks
@@ -250,6 +270,7 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 
 ## 最新收集 / Latest collection
 
+- **[2026-12-10](archive/2026-12-10.md)** — 9 条
 - **[2026-12-09](archive/2026-12-09.md)** — 10 条
 - **[2026-12-08](archive/2026-12-08.md)** — 9 条
 - **[2026-12-07](archive/2026-12-07.md)** — 8 条
@@ -264,201 +285,58 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 - **[2026-11-28](archive/2026-11-28.md)** — 10 条
 - **[2026-11-27](archive/2026-11-27.md)** — 2 条
 
-### 2026-12-09 精选
+### 2026-12-10 精选
 
-完整正文、热度数字与原帖链接见 [archive/2026-12-09.md](archive/2026-12-09.md)。下方长提示词只展示节选。
+完整正文、热度数字与原帖链接见 [archive/2026-12-10.md](archive/2026-12-10.md)。下方长提示词只展示节选。
 
-当日多条高互动视频帖写着「prompt below / full prompt」，已逐一检查讨论串：作者自回中有完整可复制正文的予以收录并标注回复链接；只有外链、图片或导流的排除。最终收录 10 条。
+当日多条「prompt below / 提示词在评论」高互动帖检查讨论串后，完整正文在图或外链中的未收录。最终收录 9 条：含完整 AI Video Prompt、Grok Imagine 图+视频提示词、竖屏短剧分镜表，以及可复用的图生视频动作提示与频道工作流提示词。
 
-### Grok 前置摄像头自拍风：女孩对镜互动的视频提示词
+### Pixar 风短片：烧焦面包脸男人撕下面具变草莓蛋糕头的爱情故事
 
-- **模型 tags：** `grok`
-- **来源：** [https://x.com/Aimi_kute/status/2130158355637489776](https://x.com/Aimi_kute/status/2130158355637489776)
-- **作者：** [@Aimi_kute](https://x.com/Aimi_kute)
-- 所属讨论串：完整提示词见作者自回 https://x.com/Aimi_kute/status/2130158657711251550
-- 同组回复：https://x.com/Aimi_kute/status/2130158657711251550
-- **热度：** 71 likes · 3 reposts · 44 bookmarks
-- **发布时间：** 2026-12-08 12:31 CST (UTC+8)
-- **收集时间：** 2026-12-09 09:28 CST (UTC+8)
+- **模型 tags：** `seedance` `kling` `luma`
+- **来源：** [https://x.com/scarfta_/status/2130731565236003063](https://x.com/scarfta_/status/2130731565236003063)
+- **作者：** [@scarfta_](https://x.com/scarfta_)
+- **热度：** 13 likes · 2 reposts · 9 bookmarks
+- **发布时间：** 2026-12-10 02:29 CST (UTC+8)
+- **收集时间：** 2026-12-10 09:25 CST (UTC+8)
 
 **提示词正文：**
 
-> Camera: Quay bằng camera trước iPhone, ống kính 24mm, góc nhìn từ trên hơi cúi xuống, khoảng cách 35–45cm, khung hình cận mặt và nửa thân trên. Camera cầm tay, rung nhẹ theo nhịp cổ tay, hơi nghiêng trái phải và tiến lùi vài centimet. Lúc đầu khung hình hơi lệch, người quay tự nhiên điều chỉnh lại để bắt trọn khuôn mặt. Lấy nét tự động bám theo đôi mắt, phơi sáng thay đổi nhẹ theo chuyển động. Không tripod, không chống rung quá mức.
+> HOLY SHIT! THE CAKE GUY TOOK OFF HIS BURNT FACE AND BECAME A STRAWBERRY CAKE TO STEAL THE COCONUT GIRL
 >
-> Chuyển động: Cô gái liên tục nhìn vào ống kính, chớp mắt, hơi nghiêng đầu, mỉm cười chúm chím rồi hé môi tự nhiên. Cô khẽ vén tóc, vuốt lọn tóc bên má, hơi nhướn mày và liếc mắt tinh nghịch. Đầu và vai chuyển động nhẹ theo nhịp thở, thỉnh thoảng hơi rướn người gần camera rồi tự nhiên lùi lại. Ánh mắt giao tiếp trực tiếp, lúc dịu dàng lúc tinh nghịch, biểu cảm thay đổi liên tục.
+> A man with a destroyed burnt-bread face sits at a table crying. Suddenly he rips the ugly face off and reveals a perfect pink strawberry cake head underneath. He starts a new life as “Julian,” wins over the coconut-headed girl, proposes, gets married, and she’s pregnant. Then the ending flips and gets dark as hell.
 >
-> Chuyển động nhanh vừa phải, liền mạch ở tốc độ thực, có những rung động và sai lệch nhỏ như video iPhone quay ngẫu nhiên. Phong cách đời thường, tự nhiên, đáng yêu và quyến rũ. Không slow motion, không chuyển cảnh, không đóng băng biểu cảm, không chuyển động máy móc.
+> AI Video Prompt:
 
-### 30 秒竖屏奢华护肤广告：都市漫步到产品特写
+…（全文见 [archive/2026-12-10.md](archive/2026-12-10.md)）
 
-- **模型 tags：** `gemini` `grok` `gpt-image`
-- **来源：** [https://x.com/DuaFatimaAi/status/2130123485532053527](https://x.com/DuaFatimaAi/status/2130123485532053527)
-- **作者：** [@DuaFatimaAi](https://x.com/DuaFatimaAi)
-- 所属讨论串：完整提示词见作者自回 https://x.com/DuaFatimaAi/status/2130123490435166656
-- 同组回复：https://x.com/DuaFatimaAi/status/2130123490435166656
-- **热度：** 68 likes · 9 reposts · 74 bookmarks
-- **发布时间：** 2026-12-08 10:13 CST (UTC+8)
-- **收集时间：** 2026-12-09 09:28 CST (UTC+8)
+### GITEX 展会纪实风：人被压路机「打印」成等身海报并挥手
 
-**提示词正文：**
-
-> Prompt 
->
-> Create a 30-second ultra-realistic luxury skincare commercial in 4K, vertical 9:16 format.
->
-> A beautiful young Asian woman with natural glowing skin, long dark brown hair, and elegant features walks confidently through a modern luxury city walkway. She wears a soft pink sleeveless top and elegant white trousers. The camera smoothly tracks her movements as she smiles naturally and gently applies skincare cream to her arm.
->
-> Transition into a premium beauty product advertisement. She holds a white-and-pink skincare tube close to the camera, smiling warmly. Show a cinematic macro product shot with the packaging clearly visible, followed by an elegant close-up of the cream being squeezed onto a glossy white surface. Capture the smooth, rich cream texture in slow motion.
-
-…（全文见 [archive/2026-12-09.md](archive/2026-12-09.md)）
-
-### HappyWan 单次生成 45 秒：雷暴云海中天鳐被蛇形捕食者追逐的 12 镜头
-
-- **模型 tags：** `magnific`
-- **来源：** [https://x.com/MayorKingAI/status/2130317687293382823](https://x.com/MayorKingAI/status/2130317687293382823)
-- **作者：** [@MayorKingAI](https://x.com/MayorKingAI)
-- 所属讨论串：完整提示词见作者自回 https://x.com/MayorKingAI/status/2130317700618719646
-- 同组回复：https://x.com/MayorKingAI/status/2130317700618719646
-- **热度：** 24 likes · 2 reposts · 6 bookmarks
-- **发布时间：** 2026-12-08 23:04 CST (UTC+8)
-- **收集时间：** 2026-12-09 09:28 CST (UTC+8)
+- **模型 tags：** `seedance` `kling` `luma`
+- **来源：** [https://x.com/scarfta_/status/2130724854450332065](https://x.com/scarfta_/status/2130724854450332065)
+- **作者：** [@scarfta_](https://x.com/scarfta_)
+- **热度：** 3 likes · 2 reposts · 1 bookmarks
+- **发布时间：** 2026-12-10 02:02 CST (UTC+8)
+- **收集时间：** 2026-12-10 09:25 CST (UTC+8)
 
 **提示词正文：**
 
-> Prompt:
-> 45-second photorealistic live-action aerial chase sequence in 4:3, shot in the style of IMAX full-height 1.43:1 large-format film. Real-time speed, fast aggressive pacing, 12 numbered shots, hard cuts only at the specified points. The chase never slows down until Shot 12. Compositions use the full height of the frame: towering vertical cloud columns, deep drops below, sky above.
+> HOLY SHIT! THEY JUST PRINTED A FULL HUMAN AT GITEX AND HE CAME OUT WAVING
 >
-> LOOK: IMAX 65mm large-format film look with immense clarity and scale. Organic fine film grain, soft halation around bright highlights, oval bokeh, horizontal blue-white lens flares streaking across the frame on every lightning flash. Deep inky blacks with gentle highlight roll-off. Color grade: cold steel-teal storm shadows, desaturated skin tones, white-violet lightning; the only warm color in the film is the golden sunlight of Shot 12. Heavy atmospheric depth: rain and mist layered in foreground, midground and background. Volumetric light shafts cut through the clouds on every lightning flash. Camer
+> A guy in a teal jumpsuit casually lies down on the platform at GITEX Dubai. The giant metal roller starts moving. He disappears underneath it like he’s about to get flattened.
+>
+>  AI Video Prompt: A man in a teal jumpsuit lying on a white platform, slowly sliding under a giant industrial metal roller at a tech exhibition. Camera is handheld, realistic, documentary style. The roller spins heavily. Then from the other side, a life-size printed poster of the exact same man starts coming out. An operator pulls the full-body print and holds it upright. The printed version is standing, smiling, and waving at the camera. Crowd is filming with phones. Cinematic lighting, sharp details, photorealistic, 4K, smooth motion.
 
-…（全文见 [archive/2026-12-09.md](archive/2026-12-09.md)）
+…（全文见 [archive/2026-12-10.md](archive/2026-12-10.md)）
 
-### 1930 年代好莱坞魅力风：参考图主体缓慢转身的复古影像提示词
-
-- **模型 tags：** （未提及模型，未标注）
-- **来源：** [https://x.com/RockGrokAI/status/2130442550628564992](https://x.com/RockGrokAI/status/2130442550628564992)
-- **作者：** [@RockGrokAI](https://x.com/RockGrokAI)
-- **热度：** 8 likes · 0 reposts · 1 bookmarks
-- **发布时间：** 2026-12-09 07:21 CST (UTC+8)
-- **收集时间：** 2026-12-09 09:28 CST (UTC+8)
-
-**提示词正文：**
-
-> 1930s Hollywood Glamour Vibe
->
-> Use your own image
->
-> Prompt: Using reference image as the subject, classic 1930s Hollywood glamour in a flowing satin evening gown, precise finger-wave hairstyle, dramatic studio key light creating soft shadows, elegant slow turn toward camera with poised expression, luxurious set and filmic atmosphere, high-fashion vintage photography style.
-
-### Seedance 2.5：水彩笔绘制的狐狸雪橇冒险 25 秒短片
-
-- **模型 tags：** `seedance`
-- **来源：** [https://x.com/AIwithJessica/status/2130128858242482665](https://x.com/AIwithJessica/status/2130128858242482665)
-- **作者：** [@AIwithJessica](https://x.com/AIwithJessica)
-- **热度：** 4 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-08 10:34 CST (UTC+8)
-- **收集时间：** 2026-12-09 09:28 CST (UTC+8)
-
-**提示词正文：**
-
-> Generate the Video
->
-> Upload your storyboard to @fishcreative, select Seedance 2.5, and use the following video prompt.
->
-> Video Prompt:
->
-> Create a 25-second, 16:9 cinematic short film at 24 FPS, strictly following all nine storyboard panels in @image1.
->
-> Combine photorealistic live-action footage with handcrafted 2D ink-and-watercolor animation. A real human hand holding a fine wooden watercolor brush must visibly paint every object before it comes alive.
->
-> Maintain identical character appearance, facial features, teal scarf and brown backpack throughout.
->
-> 0–3s: The brush paints the fox's tail. The fox comes alive, blinks and playfully reaches toward the brush.
->
-> 3–6s: Paint snowy mountains, falling snowflakes and a red sled. The fox shivers and wraps its scarf.
->
-> 6–9s: The fox rides the sled down a winding snowy slope while the real brush paints the path ahead.
->
-> 9–12s: Paint a turquoise ocean. The sled transforms into a yellow sailboat, creating realistic watercolor splashes.
-
-…（全文见 [archive/2026-12-09.md](archive/2026-12-09.md)）
-
-### 让 Agent 在 Renoise 视频工作台自动完成分镜、角色三视图与生成前确认的提示词
-
-- **模型 tags：** （未提及模型，未标注）
-- **来源：** [https://x.com/momoai_daily/status/2130235340711510454](https://x.com/momoai_daily/status/2130235340711510454)
-- **作者：** [@momoai_daily](https://x.com/momoai_daily)
-- **热度：** 4 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-08 17:37 CST (UTC+8)
-- **收集时间：** 2026-12-09 09:28 CST (UTC+8)
-
-**提示词正文：**
-
-> 看到有人问能否让 agent 直接在视频工作台操作，完全可以！只要把你的想法和下面这段提示词发给你的 agent，他就能自动完成「提示词撰写-角色卡生成-工作台使用-生成前确认」的全流程，提示词自取👇
->
-> "请自主完成以下 AI 视频制作工作流：
->
-> 1. 生成视频提示词
-> 根据我的创意完善故事和分镜，按照 Renoise 的提示词规范编写：素材分工、故事概述、按秒分镜（动作、运镜、转场、台词）、全片要求（画风、光线、配乐及一致性）。主动补充必要的创意细节。
->
-> 2. 生成角色三视图
-> 提取所有出场角色，使用图片生成工具为每个角色分别生成一张正面、侧面、背面三视图，统一画风，独立保存，禁止将多个角色合并在一张图中。已有参考图直接复用，必要时补充场景和道具参考图。
->
-> 3. 实际操作 Renoise
-> 使用已登录的浏览器进入 Renoise，选择 【模型名称】 多镜头模式，逐张上传参考图并填写完整提示词。每次在分镜正文中提到角色或需要参考素材的地方，都必须通过编辑器的 @ 功能插入对应的真实素材引用。同一角色重复出现时重复引用，禁止仅填写纯文字 @名称，禁止只在开头集中引用。
->
-> 4. 生成前确认
-> 核对所有素材引用、分镜、模型、时长、比例、分辨率、音频设置及积分消耗，提供实际草稿截图，停在生成按钮之前，等待我明确确认后再提交。
->
-> 除非遇到无法自行解决的问题，否则自主连续完成以上步骤，不要中途让我手动操作，也不要只给我提示词或操作教程。"
-
-### 45 秒竖屏极限城市跑酷：人物三视图 + 三张场景图 + 完整视频提示词
-
-- **模型 tags：** （未提及模型，未标注）
-- **来源：** [https://x.com/shitunote/status/2130132469949362341](https://x.com/shitunote/status/2130132469949362341)
-- **作者：** [@shitunote](https://x.com/shitunote)
-- **热度：** 2 likes · 0 reposts · 1 bookmarks
-- **发布时间：** 2026-12-08 10:48 CST (UTC+8)
-- **收集时间：** 2026-12-09 09:28 CST (UTC+8)
-
-**提示词正文：**
-
-> 相关提示词：
->
-> 1. 人物三视图提示词
-> 正面、侧面、背面三视图，同一位东亚年轻女性跑酷选手，黑色高马尾，清晰五官，深炭灰亮面紧身外套（银色前拉链开到胸口位置，露出一定胸部曲线与锁骨，外套修身贴身），黑色束腰机能裤，亮橙色专业跑鞋，黑色半指手套与腕带，18%灰底棚拍平光，全身完整入镜，三视图分栏清晰。
->
-> 2. 三张场景图提示词（纯环境，无人物）
-> 场景A（屋顶起点）
-> 超高玻璃摩天楼无护栏屋顶边缘，脚下数百米深渊，远处城市楼群与云海，暖金黄昏斜阳强烈，强风感，玻璃反光清晰，纯环境无人物，写实电影感。
-> 场景B（脚手架塔吊中段）
-> 高层建筑外墙悬空多层钢筋脚手架与塔吊臂，钢筋网格密布，极高空轻微晃动感，暖金光线穿透粉尘，危险写实电影感，纯环境无人物。
->
-> 场景C（观景塔终点）
-> 城市最高观景塔开放平台最前端无护栏边缘，全景日落楼群，暖金斜阳，深渊感强烈，玻璃护栏与金属地面清晰，纯环境无人物，写实电影感。
->
-> 3. 完整视频提示词（直接复制使用）
->
-> 生成一条完整的45秒竖屏9:16极限城市跑酷动作大片。
-> 角色卡与场景参考图一起使用。人物三视图锁定同一位东亚年轻女跑酷选手（黑色高马尾、深炭灰亮面紧身外套银色前拉链开到胸口露出胸部曲线与锁骨、黑色束腰机能裤、亮橙色专业跑鞋、黑色半指手套与腕带）；三张场景图按顺序连成同一条从超高玻璃摩天楼屋顶经脚手架塔吊最终到达观景塔平台的连续垂直极限跑酷路线。完全忽略参考图的分栏、分隔线与棚拍平光，按真实城市黄昏暖金斜阳与冷蓝玻璃幕墙反光彻底重打光。
->
-> 【场景A 屋顶】锁定超高玻璃摩天楼无护栏屋顶边缘、脚下数百米深渊与远处楼群。
-> 【场景B 脚手架塔吊】锁定高层建筑悬空多层钢筋脚手架与塔吊臂，极高空晃动感。
-> 【场景C 观景塔】锁定城市最高观景塔开放平台最前端无护栏边缘，全景日落楼群。
-> 00.0–02.5s｜场景A屋顶逆光近景开场。女跑酷选手站在无护栏玻璃边缘，脚下是数百米深渊，强风吹得高马尾和外套猎猎作响，她微微前倾锁定路线。
-> 02.5–04.2s｜她全力蹬离边缘，身体在空中完全舒展，亮橙色跑鞋划出锐利弧线。
-> 04.2–07.0s｜硬切侧低仰拍。她凌空跃过巨大空隙，稳稳落在场景B脚手架最外层钢筋上，立即抓住横梁稳住。
-> 07.0–11.5s｜切脚手架内部高速跟拍。她在多层悬空钢筋网格间连续跳跃攀爬，脚手架轻微晃动，双手交替抓握，粉尘与暖金光线掠过身侧。
-
-…（全文见 [archive/2026-12-09.md](archive/2026-12-09.md)）
-
-### Grok Imagine：Neon Leap 红熊猫霓空滑翔（图像提示词 + 15 秒视频提示词）
+### Grok Imagine：Neon Fight 红熊猫 vs 雪豹 15 秒对战（图像 + 视频提示词）
 
 - **模型 tags：** `grok-imagine`
-- **来源：** [https://x.com/DavidLi36143625/status/2130267734076424245](https://x.com/DavidLi36143625/status/2130267734076424245)
+- **来源：** [https://x.com/DavidLi36143625/status/2130473915088802289](https://x.com/DavidLi36143625/status/2130473915088802289)
 - **作者：** [@DavidLi36143625](https://x.com/DavidLi36143625)
 - **热度：** 1 likes · 0 reposts · 1 bookmarks
-- **发布时间：** 2026-12-08 19:46 CST (UTC+8)
-- **收集时间：** 2026-12-09 09:28 CST (UTC+8)
+- **发布时间：** 2026-12-09 09:25 CST (UTC+8)
+- **收集时间：** 2026-12-10 09:25 CST (UTC+8)
 
 **提示词正文：**
 
@@ -466,106 +344,229 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 > #GrokImaginePromptShare
 >
 > ## Title
-> Neon Leap
+> Neon Fight - Red Panda vs. Snow Leopard
 >
 > ## Image Prompt
-> Cyberpunk Cel-Shaded 2.5D dynamic low-angle shot of Kiko, an upright-standing red panda in a cropped cyber-courier jacket, utility belt, boots, and brass-rimmed goggles, mid-stride sprinting across the rain-slicked Neon Sky-Market Landing Pad. His boots splash through neon magenta and electric cyan puddles against a deep indigo night skyline.
+> Cyberpunk Cel-Shaded 2.5D medium shot of Kiko, an upright-standing red panda in a cropped cyber-courier jacket, utility belt, and brass-rimmed goggles, dropped into a low ready fighting stance with both articulated paws raised in tight fists, elbows in, shoulders squared, weight balanced on his boots. He stands on the Spire Rooftop Relay Station, brow furrowed and eyes locked forward, lit by neon magenta rim lighting and deep indigo night shadows, with electric cyan sparks flickering in the background.
 >
 > ## Video Prompt
-> [00:00-00:05] Kiko sprints forward across the wet, neon-lit Neon Sky-Market Landing Pad, his boots splashing through glowing puddles as upbeat electronic adventure music swells. [00:05-00:10] Reaching the towering platform edge, he leaps boldly off into the deep indigo abyss. [00:10-00:15] Mid-air, Kiko unfurls his glowing neon magenta glider wingsuit, catches the first rushing gust of wind, and lets out a thrilled "Wow!".
+> [00:00-00:03] Kiko holds his low ready fighting stance on the Spire Rooftop Relay Station as a lean, upright-standing snow leopard in a bright pearl-white high-collared combat coat with vivid tangerine-orange circuit-lines, dark alloy-plated boots, and a smoked-glass half-visor glowing tangerine drops onto the deck opposite him — Vex.
 
-### 圣诞氛围三段硬切：手持手机实拍风小姐姐小视频提示词
+…（全文见 [archive/2026-12-10.md](archive/2026-12-10.md)）
+
+### Grok Imagine：Art Deco 彩色玻璃风保镖斗牛犬与蓝蝴蝶
+
+- **模型 tags：** `grok-imagine`
+- **来源：** [https://x.com/DavidLi36143625/status/2130703547377578134](https://x.com/DavidLi36143625/status/2130703547377578134)
+- **作者：** [@DavidLi36143625](https://x.com/DavidLi36143625)
+- **热度：** 2 likes · 0 reposts · 1 bookmarks
+- **发布时间：** 2026-12-10 00:38 CST (UTC+8)
+- **收集时间：** 2026-12-10 09:25 CST (UTC+8)
+
+**提示词正文：**
+
+> Video created with @Grok @Imagine
+> #GrokImaginePromptShare
+>
+> ## Title
+> The Bouncer's Little Visitor
+>
+> ## Image Prompt
+> Art Deco Stained Glass 2D illustration, bold geometric lead lines and faceted translucent glass textures in deep emerald green, burnished gold, ruby red, and midnight cobalt. Inside an arched brass-trimmed speakeasy entrance alcove in a 1920s Art Deco alleyway, a stocky Speakeasy-Bouncer Bulldog stands upright on two legs like a human, wearing a sharp tailored pinstripe suit, crisp white collared shirt, and ruby red bow tie. His articulated upper paws are crossed firmly over his chest as he scowls sternly toward the empty alley. Glowing stained-glass lanterns hang overhead, casting warm faceted light across the brass trim and velvet-draped doorway.
+>
+> ## Video Prompt
+
+…（全文见 [archive/2026-12-10.md](archive/2026-12-10.md)）
+
+### Grok Imagine：Art Deco 彩色玻璃风保镖斗牛犬轻松击败大猩猩
+
+- **模型 tags：** `grok-imagine`
+- **来源：** [https://x.com/DavidLi36143625/status/2130735617961275883](https://x.com/DavidLi36143625/status/2130735617961275883)
+- **作者：** [@DavidLi36143625](https://x.com/DavidLi36143625)
+- **热度：** 2 likes · 0 reposts · 1 bookmarks
+- **发布时间：** 2026-12-10 02:45 CST (UTC+8)
+- **收集时间：** 2026-12-10 09:25 CST (UTC+8)
+
+**提示词正文：**
+
+> Video created with @Grok @Imagine
+> #GrokImaginePromptShare
+>
+> ## Title
+> The Bouncer's Easy Fight
+>
+> ## Image Prompt
+> Art Deco Stained Glass 2D illustration, bold geometric lead lines and faceted translucent glass textures in deep emerald green, burnished gold, ruby red, and midnight cobalt. Inside an arched brass-trimmed speakeasy entrance alcove in a 1920s Art Deco alleyway, a stocky Speakeasy-Bouncer Bulldog stands upright on two legs like a human, wearing a sharp tailored pinstripe suit, crisp white collared shirt, and ruby red bow tie. His articulated upper paws are crossed firmly over his chest as he scowls sternly toward the empty alley. Glowing stained-glass lanterns hang overhead, casting warm faceted light across the brass trim and velvet-draped doorway.
+>
+> ## Video Prompt
+
+…（全文见 [archive/2026-12-10.md](archive/2026-12-10.md)）
+
+### 竖屏国运求生修仙短剧：百岁老翁禁地修仙的分镜提示词表
+
+- **模型 tags：** `kling` `sora` `runway` `veo` `midjourney`
+- **来源：** [https://x.com/MrPromptStudio/status/2130572719985238177](https://x.com/MrPromptStudio/status/2130572719985238177)
+- **作者：** [@MrPromptStudio](https://x.com/MrPromptStudio)
+- **热度：** 1 likes · 0 reposts · 0 bookmarks
+- **发布时间：** 2026-12-09 15:58 CST (UTC+8)
+- **收集时间：** 2026-12-10 09:25 CST (UTC+8)
+
+**提示词正文：**
+
+> 《國運求生：百歲老翁禁地修仙》
+>
+> 【中文簡介】
+> 高維文明封鎖藍星資源，國運求生遊戲降臨並開啟全球直播。第十輪選拔中，大夏百歲老人被隨機投放到死亡率最高的黑暗禁區。就在全球嘲諷大夏氣數已盡時，老人綁定八十年、因地球無靈氣而一直故障的修仙系統突然激活——別人在禁區掙扎求死，他卻把絕境當成了修仙福地。
+>
+> ---
+>
+> 🔥 Trending Now | China's Hottest Vertical Web Drama Style   Full downloads are available to subscribers!
+>
+> ✨ 100% Original Creation by MR.PROMPT Studio —— NATIONAL SURVIVAL: THE CENTENARIAN CULTIVATOR IN THE DARK FORBIDDEN ZONE
+> 🎬 Ready-to-Render AI Video Prompt Sheet (Kling / Sora / Runway / Veo / MJ) — Copy & paste directly into your workflow 👇
+>
+> 【Logline】
+> When a high civilization blocks Blue Star's resources, the global live-streamed National Survival Game assigns a 100-year-old Daxia elder to the lethal Dark Forbidden Area. While rival nations mock Daxia's meager day-one haul, the centenarian's 80-year malfunctioning Immortal Cultivation System finally awakens in the spirit-rich abyss—turning a death zone into his personal cultivation paradise.
+>
+> 【Global Prompt Settings】
+
+…（全文见 [archive/2026-12-10.md](archive/2026-12-10.md)）
+
+### Runway / Kling：仓库传送带锁死侧拍的图生视频动作提示
+
+- **模型 tags：** `runway` `kling`
+- **来源：** [https://x.com/successfaceless/status/2130781533799895182](https://x.com/successfaceless/status/2130781533799895182)
+- **作者：** [@successfaceless](https://x.com/successfaceless)
+- **热度：** 0 likes · 0 reposts · 1 bookmarks
+- **发布时间：** 2026-12-10 05:48 CST (UTC+8)
+- **收集时间：** 2026-12-10 09:25 CST (UTC+8)
+
+**提示词正文：**
+
+> THE IMAGE TO VIDEO PROMPT I’D ACTUALLY PUT INTO RUNWAY OR KLING
+>
+> once you have a good still, the motion prompt has a smaller job than the image prompt did
+>
+> try this on a warehouse conveyor shot
+>
+> “locked side view
+>
+> the brown package travels from left to right at a steady speed
+>
+> it stops under the fixed scanner
+>
+> the camera, belt housing and background stay in place
+>
+> no text appears”
+>
+> then generate a short test and watch the last second before you look at anything else
+>
+> does the box still have the same size and shape?
+>
+> does the scanner stay anchored?
+>
+> did the generator move the camera instead of the package?
+>
+> if it fails, reduce the shot to one event
+>
+> “the package slides left to right”
+>
+> then cut to the scan as a second shot
+>
+> in the edit you can use a still and add one timed scan line with Remotion or another editor
+>
+> the viewer will read those as a sequence even if the shot that joins them only lasts half a second
+>
+> save the source still and the approved clip together
+>
+> if the voiceover changes next week, you can lengthen the still or shift the cut without asking a video model to redraw the entire action
+
+### 让 GPT 根据商品图写泰语 Kling/Runway 仓库带货短视频提示词
+
+- **模型 tags：** `kling` `runway`
+- **来源：** [https://x.com/Lopburi9999/status/2130769191125012542](https://x.com/Lopburi9999/status/2130769191125012542)
+- **作者：** [@Lopburi9999](https://x.com/Lopburi9999)
+- **热度：** 2 likes · 0 reposts · 2 bookmarks
+- **发布时间：** 2026-12-10 04:58 CST (UTC+8)
+- **收集时间：** 2026-12-10 09:25 CST (UTC+8)
+
+**提示词正文：**
+
+> 1/2
+>  วิธีเขียน  กอ็ปได้เลย ผมใช้คำสั่งนี้เหมือนกันทุกสินค้า 
+>   นี่คือข้อความที่ผมเขียนสั่ง gpt  และส่งรูป ให้มันเขียนพรอมต์ให้ 
+>
+>      ช่วยเขียน Prompt ภาษาไทยสำหรับนำไปสั่ง AI สร้างวิดีโอ (เช่น Meta AI, Kling, หรือ Runway) เพื่อทำคลิปขายสินค้าแนวโกดัง จากรูปภาพสินค้า [ระบุชื่อสินค้า เช่น กระเป๋าเดินทาง / เครื่องปั่น]
+> เงื่อนไขบังคับใน Prompt:
+>
+> 1. ภาพและท่าทาง: บรรยากาศในโกดังสินค้าจริง แสงธรรมชาติ คนถือสินค้าด้วยท่าทางเป็นธรรมชาติ และ ห้ามคนขยับปากพูด
+> 2. เสียง: มีเสียงพากย์ไทย 1 เสียง (ให้ช่วยคิดบทพูดสั้นๆ กระชับ 5 วินาที ที่ดึงดูดใจให้คนรีบซื้อ) และ ไม่มีเพลงประกอบ
+> 3. ข้อความบนจอ: ไม่มีซับไตเติลคำพูด แต่ให้แสดงป้ายโปรโมชันเด่นๆ และมีข้อความเงื่อนไขตัวเล็กด้านล่างตลอดคลิปว่า 'ราคานี้เฉพาะโปรบางช่วง และอาจไม่ได้สิทธิ์ทุกคน'
+> 4. การจัดวาง: ระบุย้ำให้ตัวหนังสืออ่านชัด อยู่ในพื้นที่ปลอดภัย (Safe Zone) ไม่ตกขอบและไม่บังสินค้า
+
+### 萌系 3D 奇幻动画频道：角色设定、选题、脚本与分镜提示词四件套
 
 - **模型 tags：** （未提及模型，未标注）
-- **来源：** [https://x.com/titidk2or/status/2130335751258963983](https://x.com/titidk2or/status/2130335751258963983)
-- **作者：** [@titidk2or](https://x.com/titidk2or)
-- 所属讨论串：完整提示词见作者自回 https://x.com/titidk2or/status/2130335986555179112
-- 同组回复：https://x.com/titidk2or/status/2130335986555179112
-- **热度：** 0 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-09 00:16 CST (UTC+8)
-- **收集时间：** 2026-12-09 09:28 CST (UTC+8)
+- **来源：** [https://x.com/daodao166888/status/2130531194119110722](https://x.com/daodao166888/status/2130531194119110722)
+- **作者：** [@daodao166888](https://x.com/daodao166888)
+- **热度：** 0 likes · 0 reposts · 4 bookmarks
+- **发布时间：** 2026-12-09 13:13 CST (UTC+8)
+- **收集时间：** 2026-12-10 09:25 CST (UTC+8)
 
 **提示词正文：**
 
-> 提示词:
+> 1️⃣ 角色设定提示词
+> 你是一位专业3D动画角色设计师、原创IP策划专家和动画电影美术总监。请为一个不露脸、面向全球受众的AI萌系3D奇幻剧情动画频道，建立一套可长期复用的原创角色设计系统。
 >
-> 竖屏9:16，真实生活感手持手机实拍，10秒三段式硬切剪辑，全程保持自然的手持轻微摇晃感与呼吸感，画面色调清透柔亮、奶油粉白圣诞氛围。
+> 频道方向：萌娃冒险、动物伙伴、奇幻生物、搞笑恶作剧、超能力、亲情守护和治愈故事。
 >
-> 【人物与场景锁定】
-> 同一位年轻东亚美女，白皙肌肤，清甜韩系妆容，黑色微卷长发披肩；身穿白色毛绒一字肩紧身短裙，胸前系有大号红色格纹蝴蝶结，手腕佩戴白色毛绒发圈，脚穿白色中筒袜。室内奶油风房间，柔和自然光，背景为挂满粉色圣诞球、银粉丝带和蝴蝶结的落雪圣诞树，树下堆放粉色和银色礼盒与白色毛绒雪人摆件；白色欧式装饰壁炉上摆满毛绒小兔玩偶与粉色花艺，墙面挂着粉白圣诞花环，地面铺着米白色短绒地毯。
+> 要求：
+> ① 设计一名可爱、勇敢、好奇且具有品牌辨识度的原创萌系主角。
+> ② 设计巨龙、魔法巨兽等守护者角色，以及不同性格的动物配角。
+> ③ 固定人物脸型、发型、服装配色、身体比例和标志性视觉元素。
+> ④ 采用电影级3D卡通动画风格，具有细腻材质、自然光影和丰富表情。
+> ⑤ 建立统一的角色、奇幻场景及道具素材库，保持原创性和跨集角色一致性。
 >
-> 【0s-3.5s 镜头一：对镜自拍撩发】
-> 中全景，对镜自拍视角，圣诞树位于画面右侧。美女双膝跪坐在米白色地毯上，左手举着手机对着镜子拍摄，嘴角带着甜美微笑看着镜头，随后轻微歪头，右手自然抬起轻撩一侧长发，神态灵动俏皮。镜头带有明显的手持轻微晃动与自然呼吸感。
+> 输出：人物档案、固定外观、服装配色、角色关系、四视图、6种常用表情、英文生图提示词及负向提示词。
 >
-> 【3.5s-6.8s 镜头二：干脆硬切，抱兔坐姿】
-> 画面干脆硬切切换机位，第三人称手持平拍视角，圣诞树位于画面左侧，地毯前方放着一部手机。美女伸腿坐在地毯上，背靠壁炉方向，怀里抱着一只戴红色迷你圣诞帽的灰色毛绒邦尼兔。她先温柔看向镜头，随后微微低头轻抚怀里的毛绒小兔，再抬眼望向镜头露出羞涩甜笑。镜头保持轻微手持摇晃感并伴随极缓慢的自然微晃。
+> ———————————————
+> 2️⃣ 爆款选题提示词
+> 你是一位专业Instagram Reels和YouTube Shorts爆款动画短视频选题策划，擅长萌系动画、奇幻冒险、动物剧情和情绪反转。
 >
-> 【6.8s-10s 镜头三：干脆硬切，侧身轻抚蝴蝶结】
-> 画面干脆硬切回对镜自拍中全景，圣诞树位于画面右侧。美女略微侧身跪坐在地毯上，左手举起手机对镜拍摄，右手轻搭在胸前的红色格纹大蝴蝶结上微微整理，肩颈线条舒展，头部微倾，透过屏幕与镜头进行温柔眼神互动。镜头维持真实手持微晃与轻微构图偏移，自然收尾。
+> 请为我的频道设计20个原创选题。
 >
-> 写实人像质感，皮肤纹理自然，毛绒材质清晰，无过度磨皮，无平滑转场特效，三段之间采用干脆利落的硬切（Hard Cut）。
+> 参考以下选题公式：
+> - 萌系角色＋巨大生物＋搞笑冲突
+> - 弱小主角＋强大守护者＋意外反转
+> - 日常行为＋奇幻能力＋失控后果
+> - 动物救助＋善意帮助＋意外回报
+> - 神秘物品＋好奇探索＋惊喜发现
+> 要求：
+> ① 一句话就能看懂，具有强烈的好奇心和视觉吸引力。
+> ② 前3秒具有明显的视觉钩子。
+> ③ 融合可爱、搞笑、紧张、惊喜、感动等情绪。
+> ④ 每个故事至少包含一次合理的剧情反转。
+> ⑤ 降低语言依赖，适合全球受众观看。
+> ⑥ 适合15—35秒的竖屏动画短视频。
+>
+> 输出：英文标题、中文标题、一句话剧情、开场钩子、核心冲突、结尾反转及爆款潜力评分。
+>
+> ———————————————
+> 3️⃣ 脚本撰写提示词
+> 你是一位专业3D动画短片编剧、影视导演和全球短视频内容策划专家。
+>
+> 请根据我提供的选题，创作一条25—30秒的原创萌系3D奇幻剧情动画脚本。
+>
+> 采用以下叙事结构：
+> - 0—3秒：视觉钩子，快速吸引注意力。
+> - 3—7秒：剧情铺垫，建立观众期待。
+> - 7—15秒：意外发生，冲突不断升级。
+> - 15—23秒：剧情反转，情绪达到高潮。
+> - 23—30秒：搞笑、惊喜或治愈式结局。
+> 要求：
+> ① 优先通过角色动作、表情和音效推动剧情。
 
-### 参考视频反推生成提示词：逐段拆解场景、主体、动作、镜头与光线
-
-- **模型 tags：** `veo` `kling` `seedance` `runway` `gemini`
-- **来源：** [https://x.com/real0312y/status/2130151021465027029](https://x.com/real0312y/status/2130151021465027029)
-- **作者：** [@real0312y](https://x.com/real0312y)
-- **热度：** 0 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-08 12:02 CST (UTC+8)
-- **收集时间：** 2026-12-09 09:28 CST (UTC+8)
-
-**提示词正文：**
-
-> 看到好看的创意视频你也想复刻？
-> 看完才发现为什么
-> 自己复刻出的画面很假！
->
-> 这是 @abs_crea8or 的一条英文提示词：丢一段参考视频给 AI，让它反推出能复刻这段视频的生成提示词。精简改写成中文版，整段复制就能用：
->
-> 你是摄影指导兼 AI 视频提示词工程师。请逐段分析我上传的参考视频，把它反推成可以直接用于视频生成模型的提示词。
->
-> 先按时间顺序拆解：
->
-> 1. 场景：地点、背景、道具、氛围；
->
-> 2. 主体：外形、服装、姿态、在画面中的位置；
->
-> 3. 动作：每个动作和互动，按发生顺序；
->
-> 4. 镜头：景别、机位角度、运镜（推拉摇移跟、变焦）、视角；
->
-> 5. 光线：光源方向、软硬、阴影、色温、情绪；
->
-> 6. 风格：写实程度、调色、对比度、景深；
->
-> 7. 节奏：每个镜头或动作大约几秒；
->
-> 8. 运动细节：速度、方向、是否符合物理；
->
-> 9. 剪辑和特效：硬切、淡入淡出、慢动作、变速、粒子、动态模糊；
->
-> 10. 声音：对白,音效,环境,声配乐
->
-> 11. 技术参数：画幅比例、大概帧率。然后输出四部分：
-> A. 按时间线的完整拆解；
-> B. 一段总提示词，尽量还原画面、运镜、光线和顺序；
-> C. 分镜提示词，多镜头时按时间码拆开；
-> D. 负面提示词，防止肢体变形、动作不自然、角色前后不一致、闪烁、穿帮物体、违反物理。
->
-> 规则：
-> 只写视频里真的看得到、听得到的东西，不要脑补；看到的事实和你估计的参数分开写，估计的标"推测"；不要为了简洁省略细节；
->
-> 提示词要兼容 Veo、Kling、Seedance、Runway 这类模型。
-> （这里你自己判断）
->
-> 使用说明：
-> 1.要用能直接看视频的模型。Gemini能上传视频、也能听到声音，节奏和卡点判断更准。
->
-> 参考视频控制在 10–30 秒、单场景效果最好。长视频先剪成片段，一段一段喂。
->
-> 拿到 B 段先原样生成一次。之后只改主体或场景来做二创，镜头和光线那几行别动。
->
-> 最好用的是"推测"标记：哪些是看到的、哪些是猜的，一眼就能分清。改提示词时先改猜的部分。
+…（全文见 [archive/2026-12-10.md](archive/2026-12-10.md)）
 
 ## 收录标准 / Criteria
 
