@@ -8,25 +8,30 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 
 ## 今日热门模型 / Today's trending models
 
-统计仅来自 2026-12-11 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
+统计仅来自 2026-12-12 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
 
 | 模型 tag | 出现次数 |
 | --- | ---: |
-| [`seedance`](#tag-seedance) | 10 |
-| [`kling`](#tag-kling) | 7 |
+| [`kling`](#tag-kling) | 5 |
 | [`veo`](#tag-veo) | 4 |
+| [`seedance`](#tag-seedance) | 4 |
 | [`sora`](#tag-sora) | 3 |
 | [`runway`](#tag-runway) | 3 |
 | [`midjourney`](#tag-midjourney) | 3 |
-| [`grok-imagine`](#tag-grok-imagine) | 2 |
-| [`nano-banana`](#tag-nano-banana) | 2 |
-| [`jimeng`](#tag-jimeng) | 1 |
-| [`suno`](#tag-suno) | 1 |
+| [`nano-banana`](#tag-nano-banana) | 3 |
+| [`grok-imagine`](#tag-grok-imagine) | 1 |
+| [`elevenlabs`](#tag-elevenlabs) | 1 |
+| [`muse`](#tag-muse) | 1 |
 
 ## 按模型浏览 / Browse by tag
 
 ### <a id="tag-kling"></a>`kling`
 
+- [竖屏短剧《未知世界的同行者：末世異獸搶著當我媽！》可直接渲染的分镜提示词表](https://x.com/MrPromptStudio/status/2131365445383180728) — @MrPromptStudio · 20 likes · 4 reposts · 10 bookmarks
+- [竖屏短剧《去相親：我的黃河水神師父曝光了！》可直接渲染的分镜提示词表](https://x.com/MrPromptStudio/status/2131242034468167888) — @MrPromptStudio · 0 likes · 0 reposts · 1 bookmarks
+- [竖屏短剧《師承家學，困厄自消：真千金竟是玄門天師！》可直接渲染的分镜提示词表](https://x.com/MrPromptStudio/status/2131287193172013188) — @MrPromptStudio · 0 likes · 0 reposts · 1 bookmarks
+- [10 秒竖屏运动服饰广告：Nano Banana 3 定妆图 + Kling 3 Pro 三镜头（作者自回）](https://x.com/MayAIUniverse/status/2131518875846230463) — @MayAIUniverse · 1 likes · 1 reposts · 0 bookmarks
+- [历史穿越旅行 Vlog 分镜：按剧本与角色参考图生成逐镜头生图/视频提示词的元提示词](https://x.com/daodao166888/status/2131403213811179641) — @daodao166888 · 0 likes · 0 reposts · 0 bookmarks
 - [竖屏短剧《七零大院：漂亮小媳婦不追了！》可直接渲染的分镜提示词表](https://x.com/MrPromptStudio/status/2131025528723550690) — @MrPromptStudio · 55 likes · 5 reposts · 28 bookmarks
 - [HappyWan 35 秒《死神上门遇到大BOSS》导演级分段视频提示词](https://x.com/nima2qisi2/status/2130921945541882361) — @nima2qisi2 · 10 likes · 0 reposts · 6 bookmarks
 - [竖屏短剧《鬼域新序：釋放十八層地獄》分镜提示词表](https://x.com/MrPromptStudio/status/2130890604024623290) — @MrPromptStudio · 3 likes · 1 reposts · 1 bookmarks
@@ -61,6 +66,7 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 
 ### <a id="tag-grok-imagine"></a>`grok-imagine`
 
+- [Grok Imagine：训练场对决《Down, Then Respect》（图像提示词 + 视频提示词）](https://x.com/DavidLi36143625/status/2131388730670010595) — @DavidLi36143625 · 1 likes · 0 reposts · 1 bookmarks
 - [Grok Imagine：阳光蕨类林间的红狐（图像 + 视频 + 音频提示词）](https://x.com/DavidLi36143625/status/2130861487824814082) — @DavidLi36143625 · 3 likes · 0 reposts · 1 bookmarks
 - [Grok Imagine：Art Deco 彩色玻璃风保镖斗牛犬的轻松一战](https://x.com/DavidLi36143625/status/2130921695259263382) — @DavidLi36143625 · 1 likes · 0 reposts · 1 bookmarks
 - [Grok Imagine：Neon Fight 红熊猫 vs 雪豹 15 秒对战（图像 + 视频提示词）](https://x.com/DavidLi36143625/status/2130473915088802289) — @DavidLi36143625 · 1 likes · 0 reposts · 1 bookmarks
@@ -101,6 +107,10 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 
 ### <a id="tag-seedance"></a>`seedance`
 
+- [Seedance 2.0 圣诞短片：Mr. & Mrs. Claus 壁炉前共舞（作者自回完整提示词）](https://x.com/amynys/status/2131388550855737686) — @amynys · 32 likes · 4 reposts · 0 bookmarks
+- [复刻蓝幕水箱淹没微缩迈阿密：Seedance 2.5 幕后花絮风视频提示词](https://x.com/ferroblob/status/2131403215564386577) — @ferroblob · 0 likes · 0 reposts · 0 bookmarks
+- [复刻湖中水下躲避美洲狮：Seedance 2.5 水上水下分割镜头提示词](https://x.com/ferroblob/status/2131478713066029314) — @ferroblob · 0 likes · 0 reposts · 0 bookmarks
+- [历史穿越旅行 Vlog 分镜：按剧本与角色参考图生成逐镜头生图/视频提示词的元提示词](https://x.com/daodao166888/status/2131403213811179641) — @daodao166888 · 0 likes · 0 reposts · 0 bookmarks
 - [HappyWan 35 秒《死神上门遇到大BOSS》导演级分段视频提示词](https://x.com/nima2qisi2/status/2130921945541882361) — @nima2qisi2 · 10 likes · 0 reposts · 6 bookmarks
 - [Seedance 2.5 皮克斯风 10 秒：妈妈冲进婴儿房查看宝宝](https://x.com/Zarnab_with_Ai/status/2130854668410696181) — @Zarnab_with_Ai · 81 likes · 13 reposts · 40 bookmarks
 - [Seedance 2.5 末日废墟城市幸存者小队动作片（作者自回完整提示词）](https://x.com/AiWithSania/status/2130857275724329396) — @AiWithSania · 114 likes · 30 reposts · 26 bookmarks
@@ -128,6 +138,10 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 
 ### <a id="tag-veo"></a>`veo`
 
+- [竖屏短剧《未知世界的同行者：末世異獸搶著當我媽！》可直接渲染的分镜提示词表](https://x.com/MrPromptStudio/status/2131365445383180728) — @MrPromptStudio · 20 likes · 4 reposts · 10 bookmarks
+- [竖屏短剧《去相親：我的黃河水神師父曝光了！》可直接渲染的分镜提示词表](https://x.com/MrPromptStudio/status/2131242034468167888) — @MrPromptStudio · 0 likes · 0 reposts · 1 bookmarks
+- [竖屏短剧《師承家學，困厄自消：真千金竟是玄門天師！》可直接渲染的分镜提示词表](https://x.com/MrPromptStudio/status/2131287193172013188) — @MrPromptStudio · 0 likes · 0 reposts · 1 bookmarks
+- [历史穿越旅行 Vlog 分镜：按剧本与角色参考图生成逐镜头生图/视频提示词的元提示词](https://x.com/daodao166888/status/2131403213811179641) — @daodao166888 · 0 likes · 0 reposts · 0 bookmarks
 - [竖屏短剧《七零大院：漂亮小媳婦不追了！》可直接渲染的分镜提示词表](https://x.com/MrPromptStudio/status/2131025528723550690) — @MrPromptStudio · 55 likes · 5 reposts · 28 bookmarks
 - [竖屏短剧《鬼域新序：釋放十八層地獄》分镜提示词表](https://x.com/MrPromptStudio/status/2130890604024623290) — @MrPromptStudio · 3 likes · 1 reposts · 1 bookmarks
 - [竖屏短剧《Nova：新星》分镜提示词表](https://x.com/MrPromptStudio/status/2130990752994148755) — @MrPromptStudio · 4 likes · 1 reposts · 0 bookmarks
@@ -161,6 +175,7 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 
 ### <a id="tag-muse"></a>`muse`
 
+- [抖音自拍风 10 秒手机前置视频：怼脸、律动与美颜滤镜质感（作者自回提示词）](https://x.com/nini1959968/status/2131421855567548817) — @nini1959968 · 3 likes · 0 reposts · 2 bookmarks
 - [Muse：海崖白帽女子一镜到底拨发特写（4 秒写实人像）](https://x.com/bobolv235824/status/2128503108875768108) — @bobolv235824 · 12 likes · 1 reposts · 12 bookmarks
 - [Muse：海边复古花店约会 Vlog（10 秒一镜到底）](https://x.com/EeAkkzdtv/status/2128351285011529926) — @EeAkkzdtv · 13 likes · 0 reposts · 3 bookmarks
 - [Muse：单板滑雪四段 10 秒分镜提示词](https://x.com/shimis_88/status/2127045361202274637) — @shimis_88 · 18 likes · 0 reposts · 10 bookmarks
@@ -182,6 +197,9 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 
 ### <a id="tag-midjourney"></a>`midjourney`
 
+- [竖屏短剧《未知世界的同行者：末世異獸搶著當我媽！》可直接渲染的分镜提示词表](https://x.com/MrPromptStudio/status/2131365445383180728) — @MrPromptStudio · 20 likes · 4 reposts · 10 bookmarks
+- [竖屏短剧《去相親：我的黃河水神師父曝光了！》可直接渲染的分镜提示词表](https://x.com/MrPromptStudio/status/2131242034468167888) — @MrPromptStudio · 0 likes · 0 reposts · 1 bookmarks
+- [竖屏短剧《師承家學，困厄自消：真千金竟是玄門天師！》可直接渲染的分镜提示词表](https://x.com/MrPromptStudio/status/2131287193172013188) — @MrPromptStudio · 0 likes · 0 reposts · 1 bookmarks
 - [竖屏短剧《七零大院：漂亮小媳婦不追了！》可直接渲染的分镜提示词表](https://x.com/MrPromptStudio/status/2131025528723550690) — @MrPromptStudio · 55 likes · 5 reposts · 28 bookmarks
 - [竖屏短剧《鬼域新序：釋放十八層地獄》分镜提示词表](https://x.com/MrPromptStudio/status/2130890604024623290) — @MrPromptStudio · 3 likes · 1 reposts · 1 bookmarks
 - [竖屏短剧《Nova：新星》分镜提示词表](https://x.com/MrPromptStudio/status/2130990752994148755) — @MrPromptStudio · 4 likes · 1 reposts · 0 bookmarks
@@ -200,6 +218,9 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 
 ### <a id="tag-runway"></a>`runway`
 
+- [竖屏短剧《未知世界的同行者：末世異獸搶著當我媽！》可直接渲染的分镜提示词表](https://x.com/MrPromptStudio/status/2131365445383180728) — @MrPromptStudio · 20 likes · 4 reposts · 10 bookmarks
+- [竖屏短剧《去相親：我的黃河水神師父曝光了！》可直接渲染的分镜提示词表](https://x.com/MrPromptStudio/status/2131242034468167888) — @MrPromptStudio · 0 likes · 0 reposts · 1 bookmarks
+- [竖屏短剧《師承家學，困厄自消：真千金竟是玄門天師！》可直接渲染的分镜提示词表](https://x.com/MrPromptStudio/status/2131287193172013188) — @MrPromptStudio · 0 likes · 0 reposts · 1 bookmarks
 - [竖屏短剧《七零大院：漂亮小媳婦不追了！》可直接渲染的分镜提示词表](https://x.com/MrPromptStudio/status/2131025528723550690) — @MrPromptStudio · 55 likes · 5 reposts · 28 bookmarks
 - [竖屏短剧《鬼域新序：釋放十八層地獄》分镜提示词表](https://x.com/MrPromptStudio/status/2130890604024623290) — @MrPromptStudio · 3 likes · 1 reposts · 1 bookmarks
 - [竖屏短剧《Nova：新星》分镜提示词表](https://x.com/MrPromptStudio/status/2130990752994148755) — @MrPromptStudio · 4 likes · 1 reposts · 0 bookmarks
@@ -216,6 +237,9 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 
 ### <a id="tag-sora"></a>`sora`
 
+- [竖屏短剧《未知世界的同行者：末世異獸搶著當我媽！》可直接渲染的分镜提示词表](https://x.com/MrPromptStudio/status/2131365445383180728) — @MrPromptStudio · 20 likes · 4 reposts · 10 bookmarks
+- [竖屏短剧《去相親：我的黃河水神師父曝光了！》可直接渲染的分镜提示词表](https://x.com/MrPromptStudio/status/2131242034468167888) — @MrPromptStudio · 0 likes · 0 reposts · 1 bookmarks
+- [竖屏短剧《師承家學，困厄自消：真千金竟是玄門天師！》可直接渲染的分镜提示词表](https://x.com/MrPromptStudio/status/2131287193172013188) — @MrPromptStudio · 0 likes · 0 reposts · 1 bookmarks
 - [竖屏短剧《七零大院：漂亮小媳婦不追了！》可直接渲染的分镜提示词表](https://x.com/MrPromptStudio/status/2131025528723550690) — @MrPromptStudio · 55 likes · 5 reposts · 28 bookmarks
 - [竖屏短剧《鬼域新序：釋放十八層地獄》分镜提示词表](https://x.com/MrPromptStudio/status/2130890604024623290) — @MrPromptStudio · 3 likes · 1 reposts · 1 bookmarks
 - [竖屏短剧《Nova：新星》分镜提示词表](https://x.com/MrPromptStudio/status/2130990752994148755) — @MrPromptStudio · 4 likes · 1 reposts · 0 bookmarks
@@ -258,6 +282,9 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 
 ### <a id="tag-nano-banana"></a>`nano-banana`
 
+- [复刻蓝幕水箱淹没微缩迈阿密：Seedance 2.5 幕后花絮风视频提示词](https://x.com/ferroblob/status/2131403215564386577) — @ferroblob · 0 likes · 0 reposts · 0 bookmarks
+- [复刻湖中水下躲避美洲狮：Seedance 2.5 水上水下分割镜头提示词](https://x.com/ferroblob/status/2131478713066029314) — @ferroblob · 0 likes · 0 reposts · 0 bookmarks
+- [10 秒竖屏运动服饰广告：Nano Banana 3 定妆图 + Kling 3 Pro 三镜头（作者自回）](https://x.com/MayAIUniverse/status/2131518875846230463) — @MayAIUniverse · 1 likes · 1 reposts · 0 bookmarks
 - [复刻直升机后空翻特技：Kling 3.0 图生视频提示词](https://x.com/ferroblob/status/2130995537365041615) — @ferroblob · 2 likes · 0 reposts · 0 bookmarks
 - [复刻微缩片场庞贝火山爆发：Seedance 2.5 图生视频提示词](https://x.com/ferroblob/status/2131042437560746420) — @ferroblob · 2 likes · 0 reposts · 0 bookmarks
 - [历史故事频道：角色、选题、脚本与分镜提示词](https://x.com/daodao166888/status/2126647256128573583) — @daodao166888 · 8 likes · 0 reposts · 25 bookmarks
@@ -283,6 +310,7 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 
 ### <a id="tag-elevenlabs"></a>`elevenlabs`
 
+- [10 秒竖屏运动服饰广告：Nano Banana 3 定妆图 + Kling 3 Pro 三镜头（作者自回）](https://x.com/MayAIUniverse/status/2131518875846230463) — @MayAIUniverse · 1 likes · 1 reposts · 0 bookmarks
 - [Midjourney 首帧 + Kling 推进：40 秒雾中沼泽长镜头工作流](https://x.com/Unnato_0x/status/2129671458997543222) — @Unnato_0x · 3 likes · 1 reposts · 0 bookmarks
 - [30 秒告别短片工作流（含 Veo / Kling 示例提示词）](https://x.com/AIPulseNewsX/status/2126020754160689611) — @AIPulseNewsX · 10 likes · 2 reposts · 5 bookmarks
 
@@ -299,6 +327,7 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 - [HappyWan 35 秒《死神上门遇到大BOSS》导演级分段视频提示词](https://x.com/nima2qisi2/status/2130921945541882361) — @nima2qisi2 · 10 likes · 0 reposts · 6 bookmarks
 ### 未标注模型
 
+- [AI 电影级剧情频道四件套：角色设定、爆款选题、脚本撰写与分镜视频提示词](https://x.com/daodao166888/status/2131260241354563746) — @daodao166888 · 0 likes · 0 reposts · 0 bookmarks
 - [巨型坦克冲进市中心：20 秒手机纪实风视频提示词（作者自回）](https://x.com/CharaspowerAI/status/2131101783472664951) — @CharaspowerAI · 7 likes · 0 reposts · 3 bookmarks
 - [HappyWan 45 秒：雨夜小巷里的摄影师与灯笼小吃车](https://x.com/junwatu/status/2130867602142732323) — @junwatu · 0 likes · 0 reposts · 0 bookmarks
 - [Nollywood 电影感：拉各斯雨夜街头接到噩耗电话的女子](https://x.com/zaryanbliss/status/2130995952689320347) — @zaryanbliss · 3 likes · 1 reposts · 0 bookmarks
@@ -313,6 +342,7 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 
 ## 最新收集 / Latest collection
 
+- **[2026-12-12](archive/2026-12-12.md)** — 11 条
 - **[2026-12-11](archive/2026-12-11.md)** — 20 条
 - **[2026-12-10](archive/2026-12-10.md)** — 9 条
 - **[2026-12-09](archive/2026-12-09.md)** — 10 条
@@ -329,212 +359,64 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 - **[2026-11-28](archive/2026-11-28.md)** — 10 条
 - **[2026-11-27](archive/2026-11-27.md)** — 2 条
 
-### 2026-12-11 精选
+### 2026-12-12 精选
 
-完整正文、热度数字与原帖链接见 [archive/2026-12-11.md](archive/2026-12-11.md)。下方长提示词只展示节选。
+完整正文、热度数字与原帖链接见 [archive/2026-12-12.md](archive/2026-12-12.md)。下方长提示词只展示节选。
 
-当日大量视频帖是 HappyWan 与 Seedance 2.5 的同提示词对比或价格对比，未附提示词正文；部分「提示词在评论区」帖的作者自回只有片段，未收录。最终收录 20 条，含完整分段视频提示词、竖屏短剧分镜表、作者自回的完整提示词与 Grok Imagine 图+视频提示词。
+当日大量视频帖是 Seedance 2.5 与 Kling 4.0 / HappyWan 的同提示词对比、价格对比或开源提示词库推荐，未附提示词正文；一条 Muse 三模型舞蹈对比帖的作者自回只有视频链接，未收录；一条 Orbit 换机位帖写「Prompt below」但讨论串中没有作者给出的提示词，未收录。最终收录 11 条，含竖屏短剧分镜表、作者自回的完整视频提示词、Grok Imagine 图+视频提示词与分镜类元提示词。
 
-### 竖屏短剧《七零大院：漂亮小媳婦不追了！》可直接渲染的分镜提示词表
+### 竖屏短剧《未知世界的同行者：末世異獸搶著當我媽！》可直接渲染的分镜提示词表
 
 - **模型 tags：** `kling` `sora` `runway` `veo` `midjourney`
-- **来源：** [https://x.com/MrPromptStudio/status/2131025528723550690](https://x.com/MrPromptStudio/status/2131025528723550690)
+- **来源：** [https://x.com/MrPromptStudio/status/2131365445383180728](https://x.com/MrPromptStudio/status/2131365445383180728)
 - **作者：** [@MrPromptStudio](https://x.com/MrPromptStudio)
-- **热度：** 55 likes · 5 reposts · 28 bookmarks
-- **发布时间：** 2026-12-10 21:57 CST (UTC+8)
-- **收集时间：** 2026-12-11 09:26 CST (UTC+8)
+- **热度：** 20 likes · 4 reposts · 10 bookmarks
+- **发布时间：** 2026-12-11 20:28 CST (UTC+8)
+- **收集时间：** 2026-12-12 09:25 CST (UTC+8)
 
 **提示词正文：**
 
-> 《七零大院：漂亮小媳婦不追了！》
+> 《未知世界的同行者：末世異獸搶著當我媽！》
 >
 > 【中文簡介】
-> 七零年代軍區大院裡，人人都喊十九歲的沈知意是陸錚的小媳婦，她也滿心歡喜追了這位冷面隊長十年。直到端著雞湯站在陸家門外，她親耳聽見陸錚對母親說「我從未想過娶她」；訓練場上他冷臉斥責，文工團女同志何雪薇卻恰到好處遞上水壺；家宴之上，他更當眾否認婚約。沈知意徹底清醒——與其捂一塊捂不熱的冷石頭，不如縫衣賺錢照顧病母。當井邊長舌婦拿她救人犧牲的父親說嘴時，她不卑不亢護住父親尊嚴，轉身一句「陸同志，以後不會再讓人誤會了」，頭也不回地走進陽光裡，只留向來冷硬的陸隊長僵在原地慌了神。
+> 異獸入侵第七十年，大地荒蕪，人類覺醒異能苦苦求生。毫無異能的「廢柴少女」安歲歲，遭哥哥安北的「好友」于晨綁架當作人質，更在遭遇嗜血 S 級異獸幻影獸時，被無情推出去當餌。就在她閉眼赴死之際，那頭吃人不吐骨頭的恐怖異獸卻溫柔蹭了蹭她的臉頰，喚她「崽崽別怕」——她竟覺醒了逆天特殊異能「幼崽光環」！只要喊一聲媽，連毀滅城市的 SS+ 級植物異獸血藤都搶著給她編藤床、拔整棵桑葚樹投餵。當她帶著「藤媽」順手救下兩名 S 級異能者兄妹、急著打聽四十七號安全區裡的哥哥安北時，對方卻震驚說出一個晴天霹靂的真相：安北早在兩個月前就因勾結自由國叛軍，遭到全區通緝！
 >
 > ---
 >
 > 🔥 Trending Now | China's Hottest Vertical Web Drama Style   Full downloads are available to subscribers!
 >
-> ✨ 100% Original Creation by MR.PROMPT Studio —— THE 1970S COMPOUND: NO LONGER CHASING CAPTAIN LU
+> ✨ 100% Original Creation by MR.PROMPT Studio —— COMPANIONS OF THE UNKNOWN WORLD: MY MOMS ARE SS-CLASS MONSTERS
 > 🎬 Ready-to-Render AI Video Prompt Sheet (Kling / Sora / Runway / Veo / MJ) — Copy & paste directly into your workflow 👇
 >
 > 【Logline】
 
-…（全文见 [archive/2026-12-11.md](archive/2026-12-11.md)）
+…（全文见 [archive/2026-12-12.md](archive/2026-12-12.md)）
 
-### HappyWan 35 秒《死神上门遇到大BOSS》导演级分段视频提示词
-
-- **模型 tags：** `jimeng` `seedance` `kling`
-- **来源：** [https://x.com/nima2qisi2/status/2130921945541882361](https://x.com/nima2qisi2/status/2130921945541882361)
-- **作者：** [@nima2qisi2](https://x.com/nima2qisi2)
-- **热度：** 10 likes · 0 reposts · 6 bookmarks
-- **发布时间：** 2026-12-10 15:05 CST (UTC+8)
-- **收集时间：** 2026-12-11 09:26 CST (UTC+8)
-
-**提示词正文：**
-
-> 🐱👻Maybe next time baby...？
-> 视频时长: 35s
-> 视频模型: @renoiseai HappyWan
->
-> 完整同款提示词👇
->
-> 《死神上门遇到大BOSS》｜35 秒完整导演级 AI 视频提示词
->
-> ---------
->
-> ### 一、全局基础规格与视觉锚点锁定
->
-> * **基础规格**：总时长 **35.0 秒** ｜画幅 **16:9 电影宽屏** ｜帧率 **24fps** ｜风格 **100% 真人电影实拍质感（35mm 胶片颗粒、美式暗黑无厘头喜剧恐怖片）**，严禁 3D 卡通或二次元画风。
-> * **角色与道具视觉锁定（全片严格统一）**：
-> * **金渐层猫（核心主角）**：圆脸胖嘟嘟、毛发蓬松的金渐层/橘金虎斑猫，颈戴一条亮粉色细项圈与小银铃铛；全程保持极度冷静、面无表情的“冷面笑匠”神态，零夸张卡通表情。
-> * **死神（受击担当）**：高大阴森的骷髅死神，身穿破旧拖地的黑色连帽斗篷，露出逼真风化的白骨骷髅头与白骨双手，声音低沉沙哑。
-> * **金发女主**：年轻金发女性，穿浅灰宽松睡袍，站于室内门廊处。
-> * **纹身男友**：英俊黑发青年，颈部与手背有纹身，穿宽松深灰 T 恤与格子睡裤，坐在客厅米色沙发上全神贯注搓黑色游戏手柄，全程对门外战况毫不知情。
-> * **环境与冷暖光影**：室内为暖黄钨丝灯光的美式温馨客厅（米色沙发、地板上的米色毛绒猫窝、带黄铜链锁的白色大门）；室外为深蓝夜色下的美式郊区白色柱廊门廊与草坪，画面左侧立着一盏散发暖黄光晕的复古路灯，远处隐约可见亮灯的邻居房屋。
->
-> ---
->
-> ### 二、35 秒分段直出提示词（5 段无缝衔接｜中英双语）
->
-> > **投喂建议**：按顺序逐段生成 5 个 6–8 秒片段后直接硬切拼接，成片稳定性与动作精度最高。
->
-> #### Segment 1｜00:00–00:08（8s｜死神敲门与“Your cat.”）
->
-> * **中文提示词（适配即梦 Seedance / 可灵等）**：
->
-> ```text
-> 16:9电影宽屏真人实拍暗黑喜剧片，24fps，35mm胶片颗粒质感。室内温馨暖黄钨丝灯光与室外深蓝美式郊区夜色形成强烈冷暖对比。
-
-…（全文见 [archive/2026-12-11.md](archive/2026-12-11.md)）
-
-### Seedance 2.5 皮克斯风 10 秒：妈妈冲进婴儿房查看宝宝
+### Seedance 2.0 圣诞短片：Mr. & Mrs. Claus 壁炉前共舞（作者自回完整提示词）
 
 - **模型 tags：** `seedance`
-- **来源：** [https://x.com/Zarnab_with_Ai/status/2130854668410696181](https://x.com/Zarnab_with_Ai/status/2130854668410696181)
-- **作者：** [@Zarnab_with_Ai](https://x.com/Zarnab_with_Ai)
-- **热度：** 81 likes · 13 reposts · 40 bookmarks
-- **发布时间：** 2026-12-10 10:38 CST (UTC+8)
-- **收集时间：** 2026-12-11 09:26 CST (UTC+8)
+- **来源：** [https://x.com/amynys/status/2131388550855737686](https://x.com/amynys/status/2131388550855737686)
+- **作者：** [@amynys](https://x.com/amynys)
+- 所属讨论串：完整提示词见作者自回 https://x.com/amynys/status/2131388551614861522
+- **热度：** 32 likes · 4 reposts · 0 bookmarks
+- **发布时间：** 2026-12-11 22:00 CST (UTC+8)
+- **收集时间：** 2026-12-12 09:25 CST (UTC+8)
 
 **提示词正文：**
 
-> Made with seedance 2.5
->
-> Prompt 👇 
-> Create a beautiful cinematic 3D animated short film in a high-quality Pixar-inspired style, vertical 9:16 aspect ratio, approximately 10 seconds long.
->
-> Scene 1 – Cooking in the Kitchen (0–2 seconds):
-> A young mother with brown hair tied in a messy bun, wearing a beige cardigan, white shirt, and olive-green pants, is cooking food in a modern cozy kitchen. Warm sunlight streams through the window. She suddenly looks surprised and worried, as if remembering something important. Show a close-up of her expressive facial reaction.
->
-> Scene 2 – The Clock (2–3 seconds):
-> Cut to a close-up of a round wall clock showing the time around noon. Warm natural lighting, cinematic camera movement.
->
-> Scene 3 – Rushing to the Bedroom (3–5 seconds):
-> The mother quickly leaves the kitchen and walks into the baby's bedroom with a worried expression. Smooth tracking camera following her movement through the doorway.
->
-> Scene 4 – Checking the Baby (5–8 seconds):
+> Prompt:
+> Create a 20-second vertical 9:16 video (1080x1920) of Mr. and Mrs. Santa Claus using the attached photo as the start frame and character reference. Keep both faces, hair, outfits and the cozy living room (crackling fireplace, twinkling Christmas tree, beige sofa) exactly consistent with the photo. Photorealistic, warm cinematic lighting, playful and heartwarming tone, smooth natural motion. Shot 1 (0-5s): Slow push-in on the couple on the sofa. Santa leans in and whispers a joke; Mrs. Claus throws her head back laughing and playfully swats his arm. Fire flickers, tree lights twinkle. Shot 2 (5-10s): Santa pulls a small wrapped gift with a red bow from behind a pillow and hands it to her with a wink. She opens it and a burst of golden sparkles and tiny snowflakes swirls out around them; they both react with delighted surprise. Shot 3 (10-15s): Santa stands, offers his gloved hand, and twirls Mrs. Claus in front of the fireplace; her skirt and long dark hair swing as they do a ch
 
-…（全文见 [archive/2026-12-11.md](archive/2026-12-11.md)）
+…（全文见 [archive/2026-12-12.md](archive/2026-12-12.md)）
 
-### Seedance 2.5 末日废墟城市幸存者小队动作片（作者自回完整提示词）
-
-- **模型 tags：** `seedance`
-- **来源：** [https://x.com/AiWithSania/status/2130857275724329396](https://x.com/AiWithSania/status/2130857275724329396)
-- **作者：** [@AiWithSania](https://x.com/AiWithSania)
-- 所属讨论串：完整提示词见作者自回 https://x.com/AiWithSania/status/2130857305965236634
-- **热度：** 114 likes · 30 reposts · 26 bookmarks
-- **发布时间：** 2026-12-10 10:48 CST (UTC+8)
-- **收集时间：** 2026-12-11 09:26 CST (UTC+8)
-
-**提示词正文：**
-
-> Cinematic post-apocalyptic action film, 16:9, 24fps. A ruined, war-torn city at golden-hour sunset, with crumbling skyscrapers, thick smoke, small fires burning, rusted abandoned cars and collapsed concrete with exposed rebar. A squad of young Asian women survivors dressed in unusual, contrasting outfits mixed with tactical gear: a lace maid-style headpiece and puff-sleeve blouse under a military vest, a white tennis visor and pleated skirt with bandaged hands holding an SMG and grenades, a huge fluffy bear-hood fur costume with a shotgun and bullet bandolier, a sports bra with combat pants and hand axes. Hero shot: a dirty, freckled girl with a katana on her back aims a scoped rifle straight at the camera, her face intense and snarling. Wide shot: a girl leaps across a rusted car roof while tall, pale, hunched mutant creatures lunge from both sides. Slow push-in, handheld shaky cam, shallow depth of field, backlit sun flare, floating dust and ash particles. Gritty photorealistic look, warm orange-brown teal color grade, film grain, 4K, high detail, epic and tense mood.
->
-> Negative prompt: cartoon, anime, blurry, low quality, deformed hands, extra fingers, text, watermark, logo
-
-### 巨型坦克冲进市中心：20 秒手机纪实风视频提示词（作者自回）
-
-- **模型 tags：** （未提及模型，未标注）
-- **来源：** [https://x.com/CharaspowerAI/status/2131101783472664951](https://x.com/CharaspowerAI/status/2131101783472664951)
-- **作者：** [@CharaspowerAI](https://x.com/CharaspowerAI)
-- 所属讨论串：完整提示词见作者自回 https://x.com/CharaspowerAI/status/2131101806075785633
-- **热度：** 7 likes · 0 reposts · 3 bookmarks
-- **发布时间：** 2026-12-11 03:00 CST (UTC+8)
-- **收集时间：** 2026-12-11 09:26 CST (UTC+8)
-
-**提示词正文：**
-
-> Ultra-realistic amateur smartphone footage, 20 seconds, filmed in broad daylight in the middle of a modern city. The entire scene must feel like accidental viral footage captured by a terrified bystander. Strong handheld shake, abrupt reframing, digital zoom, autofocus hunting, blown highlights, compression artifacts, clipped audio, panic in the voice of the filmer, sirens in the distance, people screaming and running. No cinematic stabilization, no polished blockbuster camera movement, only chaotic amateur realism.
->
-> Main threat: one colossal giant tank, massively oversized, far bigger than a normal military tank, with brutal heavy tracks, huge armored body, giant turret, apocalyptic scale. It feels impossible and terrifying, like a war machine monster.
->
-> Supporting characters: fleeing civilians, shocked drivers, a few people filming with phones, one unseen filmer reacting in panic.
-
-…（全文见 [archive/2026-12-11.md](archive/2026-12-11.md)）
-
-### 竖屏短剧《鬼域新序：釋放十八層地獄》分镜提示词表
-
-- **模型 tags：** `kling` `sora` `runway` `veo` `midjourney`
-- **来源：** [https://x.com/MrPromptStudio/status/2130890604024623290](https://x.com/MrPromptStudio/status/2130890604024623290)
-- **作者：** [@MrPromptStudio](https://x.com/MrPromptStudio)
-- **热度：** 3 likes · 1 reposts · 1 bookmarks
-- **发布时间：** 2026-12-10 13:01 CST (UTC+8)
-- **收集时间：** 2026-12-11 09:26 CST (UTC+8)
-
-**提示词正文：**
-
-> 《鬼域新序：釋放十八層地獄，敲碎進化者神壇》
->
-> 【中文簡介】
-> 兩百年前，進化者是抵禦異獸入侵的英雄；兩百年後，屠龍者終成惡龍。進化者趙烈與孟雪當街激戰，餘波害死蘇兄年幼的妹妹婷婷，事後卻在鏡頭前傲慢宣稱「死幾個普通人算什麼」。向來堅守凡人底線、壓制體內十八層地獄的穿越者蘇兄徹底黑化——既然核彈殺不死高高在上的進化者，那就讓「無法被殺死、唯獨遵守必死殺人規律」的 A 級厲鬼敲門鬼降臨人間。一碗陽春麵，一通擴音電話，進化者分部十八層大樓瞬間墜入永恆鬼域。
->
-> ---
->
-> 🔥 Trending Now | China's Hottest Vertical Web Drama Style   Full downloads are available to subscribers!
->
-> ✨ 100% Original Creation by MR.PROMPT Studio —— GHOST DOMAIN: NEW ORDER OF THE EIGHTEENTH HELL
-> 🎬 Ready-to-Render AI Video Prompt Sheet (Kling / Sora / Runway / Veo / MJ) — Copy & paste directly into your workflow 👇
->
-> 【Logline】
-
-…（全文见 [archive/2026-12-11.md](archive/2026-12-11.md)）
-
-### 竖屏短剧《Nova：新星》分镜提示词表
-
-- **模型 tags：** `kling` `sora` `runway` `veo` `midjourney`
-- **来源：** [https://x.com/MrPromptStudio/status/2130990752994148755](https://x.com/MrPromptStudio/status/2130990752994148755)
-- **作者：** [@MrPromptStudio](https://x.com/MrPromptStudio)
-- **热度：** 4 likes · 1 reposts · 0 bookmarks
-- **发布时间：** 2026-12-10 19:39 CST (UTC+8)
-- **收集时间：** 2026-12-11 09:26 CST (UTC+8)
-
-**提示词正文：**
-
-> 《Nova：新星——重生後，我殺回自己寫的造星神壇》
->
-> 【中文簡介】
-> 天才音樂企劃周念親手將閨蜜林瑤捧上頂流神壇，換來的卻是對方一句「世上沒有周念，只有林瑤」的精心謀殺。蒼天有眼，周念重生在被親戚以八萬彩禮賣去相親的十九歲「傻女孩」沈吱身上，並意外發現這具身體擁有她苦尋十年的天籟嗓音。擺脫強買強賣、在車站結識帥氣女說唱手龍宇薇後，周念殺回永旭市「Nova 新星計劃」海選現場——那個本由她親手策劃、如今卻被林瑤一字不改照搬的造星舞台。面對二十四小時短影音數據淘汰賽，她找來隱藏舞神小滿，用一場破舊酒吧的逆襲劇本引爆全網；而此刻，鎂光燈下的林瑤正假惺惺為「平庸閨蜜」落淚，殊不知獵殺時刻已然降臨。
->
-> ---
->
-> 🔥 Trending Now | China's Hottest Vertical Web Drama Style   Full downloads are available to subscribers!
->
-> ✨ 100% Original Creation by MR.PROMPT Studio —— NOVA: RISING STAR — REBORN TO DETHRONE THE IDOL I MADE
-> 🎬 Ready-to-Render AI Video Prompt Sheet (Kling / Sora / Runway / Veo / MJ) — Copy & paste directly into your workflow 👇
->
-> 【Logline】
-
-…（全文见 [archive/2026-12-11.md](archive/2026-12-11.md)）
-
-### Grok Imagine：阳光蕨类林间的红狐（图像 + 视频 + 音频提示词）
+### Grok Imagine：训练场对决《Down, Then Respect》（图像提示词 + 视频提示词）
 
 - **模型 tags：** `grok-imagine`
-- **来源：** [https://x.com/DavidLi36143625/status/2130861487824814082](https://x.com/DavidLi36143625/status/2130861487824814082)
+- **来源：** [https://x.com/DavidLi36143625/status/2131388730670010595](https://x.com/DavidLi36143625/status/2131388730670010595)
 - **作者：** [@DavidLi36143625](https://x.com/DavidLi36143625)
-- **热度：** 3 likes · 0 reposts · 1 bookmarks
-- **发布时间：** 2026-12-10 11:05 CST (UTC+8)
-- **收集时间：** 2026-12-11 09:26 CST (UTC+8)
+- **热度：** 1 likes · 0 reposts · 1 bookmarks
+- **发布时间：** 2026-12-11 22:00 CST (UTC+8)
+- **收集时间：** 2026-12-12 09:25 CST (UTC+8)
 
 **提示词正文：**
 
@@ -542,321 +424,250 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 > #GrokImaginePromptShare
 >
 > TITLE
-> Red Fox in Sunlit Fern Glade
+> Down, Then Respect
 >
 > IMAGE PROMPT
-> A photorealistic outdoor editorial wildlife photograph in a balanced 1:1 square composition, capturing a wild red fox curled peacefully atop a weathered, moss-covered fallen oak log in a dense forest glade. Warm golden hour sunlight pierces the upper-left canopy in low-angle sunbeams, casting long directional shadows and illuminating tiny floating dust motes. Glowing rim light outlines the fox's rich russet fur, white-tipped tail, and perked ears against deep, shadowed emerald ferns. Razor-sharp focus highlights the fox's expressive amber eyes and damp black nose, while soft-focus, backlit fern fronds gently frame the lower foreground. Captured on a full-frame camera with a fast telephoto prime lens, featuring natural shallow depth of field, authentic fur and bark textures, and serene, unhurried organic warmth.
->
-> VIDEO PROMPT
+> 1:1 square cinematic photoreal film still, shallow depth of field with subtle golden-hour lens flare. In an empty outdoor training plaza behind a closed gym, two fighters face off in a starting stance across cracked slate-gray flagstones, bordered by a weathered stone fountain, wooden benches, flowerbeds, and old trees with deep green foliage. On the left, Dante Cruz, 34, tall and powerfully built with a thick neck and scarred knuckles, wears a worn leather jacket over a sweat-stained gray tee, dark jeans, and white hand wraps; calm and focused, he holds a low boxer's guard with his weight settled on his back foot and fists raised. Across from him, Kira Vance, 27, lean and wiry with her hair tied back, wears a dark athletic bodysuit, lightweight running shoes, and taped hand wraps; fiercely intense, she stands in a bladed Muay Thai stance with her lead hand extended and heels lifted. Warm
 
-…（全文见 [archive/2026-12-11.md](archive/2026-12-11.md)）
+…（全文见 [archive/2026-12-12.md](archive/2026-12-12.md)）
 
-### Grok Imagine：Art Deco 彩色玻璃风保镖斗牛犬的轻松一战
+### 竖屏短剧《去相親：我的黃河水神師父曝光了！》可直接渲染的分镜提示词表
 
-- **模型 tags：** `grok-imagine`
-- **来源：** [https://x.com/DavidLi36143625/status/2130921695259263382](https://x.com/DavidLi36143625/status/2130921695259263382)
-- **作者：** [@DavidLi36143625](https://x.com/DavidLi36143625)
-- **热度：** 1 likes · 0 reposts · 1 bookmarks
-- **发布时间：** 2026-12-10 15:04 CST (UTC+8)
-- **收集时间：** 2026-12-11 09:26 CST (UTC+8)
+- **模型 tags：** `kling` `sora` `runway` `veo` `midjourney`
+- **来源：** [https://x.com/MrPromptStudio/status/2131242034468167888](https://x.com/MrPromptStudio/status/2131242034468167888)
+- **作者：** [@MrPromptStudio](https://x.com/MrPromptStudio)
+- **热度：** 0 likes · 0 reposts · 1 bookmarks
+- **发布时间：** 2026-12-11 12:17 CST (UTC+8)
+- **收集时间：** 2026-12-12 09:25 CST (UTC+8)
 
 **提示词正文：**
 
-> Video created with @Grok @Imagine
-> #GrokImaginePromptShare
+> 《去相親：我的黃河水神師父曝光了！》
 >
-> ## Title
-> The Bouncer's Easy Fight (No Talking, Just Fight)
+> 【中文簡介】
+> 頂流男星魏浩天墜入黃河，經紀人開價一百萬求救，黃河撈屍人林炎卻一眼看穿其命宮黑雲壓頂、生前作惡多端，冷眼見死不救——活人不救，撈屍兩百萬，一分不能少，一根釣竿輕鬆把人釣上岸，並留下警告「陰煞入體，立刻火化」。轉頭他被老道師父逼去相親，本以為自報「黃河撈屍人」能嚇跑相親對象，誰知絕美千金霍秀秀竟笑稱自家是「考古世家，咱倆打交道的都是同一種東西」。相親結束他一句「我走水路回去」踏水而行，驚呆眾人；與此同時，魏浩天家屬抬屍勒索六億不成，棺材裡竟傳來駭人的撞擊聲——屍變爆發，而全網也正順著黃河上游瘋狂追查這位神秘撈屍人與他身後的傳說。
 >
-> ## Image Prompt
-> Art Deco Stained Glass 2D illustration, bold geometric lead lines and faceted translucent glass textures in deep emerald green, burnished gold, ruby red, and midnight cobalt. Inside an arched brass-trimmed speakeasy entrance alcove in a 1920s Art Deco alleyway, a stocky Speakeasy-Bouncer Bulldog stands upright on two legs like a human, wearing a sharp tailored pinstripe suit, crisp white collared shirt, and ruby red bow tie. His articulated upper paws are crossed firmly over his chest as he scowls sternly toward the empty alley. Glowing stained-glass lanterns hang overhead, casting warm faceted light across the brass trim and velvet-draped doorway.
+> ---
 >
-> ## Video Prompt
+> 🔥 Trending Now | China's Hottest Vertical Web Drama Style   Full downloads are available to subscribers!
+>
+> ✨ 100% Original Creation by MR.PROMPT Studio —— BLIND DATE OF THE YELLOW RIVER: MY WATER GOD MASTER EXPOSED
+> 🎬 Ready-to-Render AI Video Prompt Sheet (Kling / Sora / Runway / Veo / MJ) — Copy & paste directly into your workflow 👇
+>
+> 【Logline】
 
-…（全文见 [archive/2026-12-11.md](archive/2026-12-11.md)）
+…（全文见 [archive/2026-12-12.md](archive/2026-12-12.md)）
 
-### Seedance 2.5 日式教室：飞来的棒球与学生的惊讶反应
+### 竖屏短剧《師承家學，困厄自消：真千金竟是玄門天師！》可直接渲染的分镜提示词表
 
-- **模型 tags：** `seedance`
-- **来源：** [https://x.com/AizaAi12/status/2130848341428998239](https://x.com/AizaAi12/status/2130848341428998239)
-- **作者：** [@AizaAi12](https://x.com/AizaAi12)
-- **热度：** 16 likes · 0 reposts · 2 bookmarks
-- **发布时间：** 2026-12-10 10:13 CST (UTC+8)
-- **收集时间：** 2026-12-11 09:26 CST (UTC+8)
+- **模型 tags：** `kling` `sora` `runway` `veo` `midjourney`
+- **来源：** [https://x.com/MrPromptStudio/status/2131287193172013188](https://x.com/MrPromptStudio/status/2131287193172013188)
+- **作者：** [@MrPromptStudio](https://x.com/MrPromptStudio)
+- **热度：** 0 likes · 0 reposts · 1 bookmarks
+- **发布时间：** 2026-12-11 15:17 CST (UTC+8)
+- **收集时间：** 2026-12-12 09:25 CST (UTC+8)
 
 **提示词正文：**
 
-> Create with seedance 2.5
+> 《師承家學，困厄自消：真千金竟是玄門天師！》
 >
-> Prompt:
-> Create a realistic, cinematic school-life video set in a beautiful Japanese-style classroom during daylight.
->  A young female student with long dark hair sits at her desk near a large classroom window, quietly studying and writing in her notebook.
+> 【中文簡介】
+> 玄門最年輕最強天師南枝剛嫌棄完小鬼炒出「陰間手藝」的一盤木炭，豪門親生父母就突然找上門認親。為了過上好日子，她立志維持「乖巧真千金」人設，沒想到剛踏進南家大宅就看見滿屋怨氣——所幸爸爸給零花錢、哥哥送跑車，連原本以為會宮鬥的假千金都暖心送她戴了十八年的千年古玉平安扣。南枝立刻上工：順手收服窗外銅鈴裡的厲鬼去抄《往生咒》，又查出樓梯口「開過光」的夜明珠竟藏著陰煞，害得懷孕堂嫂婉婉出血昏迷。她收下雙份出場費殺進醫院，一舉拔除玄門李家企圖斷絕南家香火、竊取氣運的惡靈，喜提龍脈上的南山莊園——卻在剛得知南家竟是官方玄門督察組、嘴快吐槽「督察組全是拿雞毛當令箭的死腦筋」時，當場撞見身後的伯父。
 >
->  Show a close-up of her hand writing with a pencil while she concentrates deeply on her studies.
+> ---
 >
-> A female teacher wearing a formal black outfit walks into the classroom and stands confidently near the blackboard.
+> 🔥 Trending Now | China's Hottest Vertical Web Drama Style   Full downloads are available to subscribers!
 >
-> Show the exterior of a modern school building under a clear blue sky.
+> ✨ 100% Original Creation by MR.PROMPT Studio —— HEIR TO THE CELESTIAL ARTS: REAL HEIRESS, SUPREME EXORCIST
+> 🎬 Ready-to-Render AI Video Prompt Sheet (Kling / Sora / Runway / Veo / MJ) — Copy & paste directly into your workflow 👇
 >
-> Suddenly, a baseball flies rapidly toward a female student's face, creating a funny and unexpected surprised reaction.
->
-> Show a playful classroom moment where students react with surprise and excitement while the teacher watches
->  End with a peaceful cinematic shot of the girl sitting at her desk, writing in her notebook near the window.
+> 【Logline】
 
-…（全文见 [archive/2026-12-11.md](archive/2026-12-11.md)）
+…（全文见 [archive/2026-12-12.md](archive/2026-12-12.md)）
 
-### HappyWan 45 秒：雨夜小巷里的摄影师与灯笼小吃车
+### 复刻蓝幕水箱淹没微缩迈阿密：Seedance 2.5 幕后花絮风视频提示词
 
-- **模型 tags：** （未提及模型，未标注）
-- **来源：** [https://x.com/junwatu/status/2130867602142732323](https://x.com/junwatu/status/2130867602142732323)
-- **作者：** [@junwatu](https://x.com/junwatu)
+- **模型 tags：** `nano-banana` `seedance`
+- **来源：** [https://x.com/ferroblob/status/2131403215564386577](https://x.com/ferroblob/status/2131403215564386577)
+- **作者：** [@ferroblob](https://x.com/ferroblob)
 - **热度：** 0 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-10 11:30 CST (UTC+8)
-- **收集时间：** 2026-12-11 09:26 CST (UTC+8)
+- **发布时间：** 2026-12-11 22:58 CST (UTC+8)
+- **收集时间：** 2026-12-12 09:25 CST (UTC+8)
 
 **提示词正文：**
 
-> How to create it?
+> 41.6M views for a wave tank that wiped out a miniature miami. no tank, no miami, no crew.
 >
-> 1. Head to GMI Cloud Playground 
->
-> 👉🏽 https://t.co/HnZ14n9EHo
->
-> 2. Select MultiModal → HappyWan.
-> 3. Select duration to 45s and paste this prompt:
->
-> A 45-second cinematic short film, 16:9, single continuous story.
->
-> Characters:
-> - MAYA: woman in her late 20s, short black bob, olive raincoat, carries a battered film camera on a leather strap.
-> - OLD MAN: in his 70s, white beard, grey wool flat cap, runs a tiny street-food cart with a glowing paper lantern.
->
-> Look: rainy night in a narrow Asian alley, neon reflections on wet asphalt, anamorphic lens flares, teal-and-amber color grade, light 35mm film grain, shallow depth of field.
->
-> 0-6s: Wide establishing shot, slow crane down through falling rain into the alley. Neon signs flicker. Maya walks in from the far end, hood up.
-> 6-12s: Tracking shot from behind as she walks, puddles rippling under her boots. She stops when she sees the warm glow of the lantern cart.
-
-…（全文见 [archive/2026-12-11.md](archive/2026-12-11.md)）
-
-### 皮克斯风 28 秒：萌娃用蒲公英挠巨龙鼻子（作者自回完整提示词）
-
-- **模型 tags：** `seedance`
-- **来源：** [https://x.com/jiguangshe/status/2130859679295365242](https://x.com/jiguangshe/status/2130859679295365242)
-- **作者：** [@jiguangshe](https://x.com/jiguangshe)
-- 所属讨论串：完整提示词见作者自回 https://x.com/jiguangshe/status/2130859774384435330
-- **热度：** 1 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-10 10:58 CST (UTC+8)
-- **收集时间：** 2026-12-11 09:26 CST (UTC+8)
-
-**提示词正文：**
-
-> 迪士尼、皮克斯风格，电影风格的 3D 卡通动画，可爱的原创角色，富有表现力的大眼睛，精细的柔软材质，鲜艳的自然色彩，柔和的整体光照，电影般的景深，异想天开的奇幻环境，高质量的动画长片美学。无对白，纯靠生动微表情、肢体动作与电影级拟音推动剧情。场景为金色清晨阳光洒满云巅之上的苔藓山崖龙巢，空气中漂浮着金色花粉微粒。主角是90厘米高的4岁可爱萌娃皮波（圆润红润脸颊、超大琥珀棕大眼、栗棕色卷刘海、戴着带两只小圆熊耳与复古黄铜小护目镜的万寿菊黄色针织帽、绯红色粗针织围巾、带一颗星形黄铜扣的森林青色灯芯绒背带裤、栗棕色小短靴）；守护者是15米高的上古黑曜石巨龙辛德（深邃午夜蓝黑虹彩鳞片、脊背与眉骨长着发光翡翠绿天鹅绒苔藓、浅香槟金腹鳞、宽厚圆钝大鼻、超大温暖熔金大眼、一对弯曲象牙金龙角且右侧角尖有一道小缺口）；配角是头顶歪戴一片小绿叶的焦糖橘色圆滚滚小熊猫吱吱，以及左耳系天蓝色丝带蝴蝶结的雪白垂耳小兔麻薯。全片约28秒连贯多镜叙事：【0-3秒】极低角度仰拍缓慢前推，极致展现1:16体型反差：皮波踮起脚尖凑到沉睡冒着暖橘青烟的巨龙大鼻前，露出吐舌坏笑，双手举着一朵大号发光金色蒲公英轻轻挠动龙鼻，几颗发光绒毛飘进巨龙鼻孔。【3-7秒】切至苔藓巨石后的浅景深中景：小熊猫吱吱捂嘴偷笑并兴奋挥爪起哄，雪白垂耳兔麻薯瑟瑟发抖，用两只长耳朵紧紧捂住眼睛。【7-15秒】极速推镜至巨龙特写并伴随轻微震动，巨龙鼻翼剧烈抽搐喷出橘红火星，厚重眼睑骤然弹开露出锐利发光的熔金巨眼；紧接着镜头快速拉远并仰拍，15米巨龙高昂头颅深深吸气，嘴缝与胸腔亮起灼目橘金光辉，强劲向内吸风吹得皮波的红围巾与卷发向后狂飞，皮波吓到松手掉落蒲公英、瞪大双目石化呆立，远处小兔夸张地四脚朝天晕倒。【15-23秒】镜头爆发推出并丝滑转入梦幻慢动作环绕：巨龙猛地低头皱脸打出震天憨萌大喷嚏，喷出的并非火焰，而是铺天盖地流光溢彩的七彩虹光泡泡、金色星尘与发光蒲公英绒雨；温柔气浪把皮波托上半空轻盈旋转，皮波瞬间破涕为笑、欢快地伸手戳泡泡。随后切至温暖金色逆光平视中近景：泡泡渐散，皮波稳稳落在巨龙温热的大鼻梁上，害羞脸红、露出温柔狗狗眼的巨龙小心翼翼抬起一根巨大爪尖，轻柔帮皮波扶正歪掉的黄色小熊帽，皮波咯咯笑着扑上去抱住龙鼻亲了一口，巨龙幸福闭眼微笑，鼻孔悠然飘出两朵迷你粉色心形小烟圈。【23-28秒】轻快干脆的喜剧拉远双人全景定格：皮
-
-…（全文见 [archive/2026-12-11.md](archive/2026-12-11.md)）
-
-### 视频模型数数测试：老师边数 1 到 10 边伸出手指（作者自回提示词）
-
-- **模型 tags：** `seedance` `kling`
-- **来源：** [https://x.com/omidaziz/status/2131120922119778569](https://x.com/omidaziz/status/2131120922119778569)
-- **作者：** [@omidaziz](https://x.com/omidaziz)
-- 所属讨论串：完整提示词见作者自回 https://x.com/omidaziz/status/2131120923608776868
-- **热度：** 131 likes · 6 reposts · 58 bookmarks
-- **发布时间：** 2026-12-11 04:16 CST (UTC+8)
-- **收集时间：** 2026-12-11 09:26 CST (UTC+8)
-
-**提示词正文：**
-
-> Prompt:
-> Use the reference image as the start frame. In one continuous shot, the teacher counts from one to ten out loud in English. As she says each number, she holds up that many fingers for the camera to see. Keep the camera still. No music or on-screen text.
-
-### Nollywood 电影感：拉各斯雨夜街头接到噩耗电话的女子
-
-- **模型 tags：** （未提及模型，未标注）
-- **来源：** [https://x.com/zaryanbliss/status/2130995952689320347](https://x.com/zaryanbliss/status/2130995952689320347)
-- **作者：** [@zaryanbliss](https://x.com/zaryanbliss)
-- **热度：** 3 likes · 1 reposts · 0 bookmarks
-- **发布时间：** 2026-12-10 20:00 CST (UTC+8)
-- **收集时间：** 2026-12-11 09:26 CST (UTC+8)
-
-**提示词正文：**
-
-> 🎬 AI VIDEO PROMPT CLASS: CREATE A CINEMATIC NOLLYWOOD SCENE.
->
-> Want to create professional-looking AI movie scenes?
->
-> Try this prompt:
->
-> “Create a cinematic, ultra-realistic Nollywood movie scene featuring a young Nigerian woman standing alone on a busy Lagos street at night in the rain. She receives a heartbreaking phone call, freezes in disbelief, and slowly begins to cry. Natural facial expressions, realistic Nigerian environment, dramatic lighting, cinematic camera movement, emotional atmosphere, realistic skin texture, professional film production, 4K quality.
->
-> Maintain consistent facial features, hairstyle and clothing throughout the scene.”
->
-> CLASS TIP:
-> Don’t just describe what the character looks like. Describe what the character is doing, feeling and how the camera should capture the moment.
->
-> Save this prompt and experiment with it.
->
-> Would you like Part 2: Creating consistent AI movie characters?
-
-### 复刻直升机后空翻特技：Kling 3.0 图生视频提示词
-
-- **模型 tags：** `kling` `nano-banana`
-- **来源：** [https://x.com/ferroblob/status/2130995537365041615](https://x.com/ferroblob/status/2130995537365041615)
-- **作者：** [@ferroblob](https://x.com/ferroblob)
-- **热度：** 2 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-10 19:58 CST (UTC+8)
-- **收集时间：** 2026-12-11 09:26 CST (UTC+8)
-
-**提示词正文：**
-
-> 7.8M views for a helicopter stunt that never happened.
->
-> kling 3.0, 15 seconds. no helicopter, no fjord, no stunt double.
+> 15 seconds. the creator didn't name the model.
 >
 > how i'd rebuild it:
-> 1. one still of her in the helicopter door (nano banana pro)
-> 2. kling 3.0, 15s, that still as the start frame
-> 3. paste this prompt:
->
-> "handheld shot from inside a helicopter over a fjord. a woman in a black wetsuit backflips out of the door toward a tiny floating ring on the water. she bounces off it, flies back up and grabs the landing skid. the crew in the door is smiling"
->
-> full workflow in the article ↓
->
-> kling 3.0 is on picsart:
-
-### 复刻微缩片场庞贝火山爆发：Seedance 2.5 图生视频提示词
-
-- **模型 tags：** `seedance` `nano-banana`
-- **来源：** [https://x.com/ferroblob/status/2131042437560746420](https://x.com/ferroblob/status/2131042437560746420)
-- **作者：** [@ferroblob](https://x.com/ferroblob)
-- **热度：** 2 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-10 23:04 CST (UTC+8)
-- **收集时间：** 2026-12-11 09:26 CST (UTC+8)
-
-**提示词正文：**
-
-> 75.9M people watched a crew bury pompeii on a miniature set. there was no set.
->
-> 12 seconds. no volcano rig, no pyro, no effects crew. the caption swears it was real pyro, the creator never named the model.
->
-> how i'd rebuild it:
-> 1. one still of the stage first (nano banana pro): blue screen, the miniature city, the crew at the edge
+> 1. a still of the empty tank and the crew on the dolly track (nano banana pro)
 > 2. seedance 2.5, 9:16, that still as the start frame
 > 3. paste this prompt:
 >
-> "handheld phone video on a huge blue-screen soundstage. a miniature roman city with a model volcano at the back, crew in black 'effects crew' shirts filming from the edge of the set. the volcano erupts, ash and fire rain onto the tiny streets, a grey surge rolls across the whole city and swallows the camera operators. ceiling lights, shouting, roar of the blast"
+> "behind-the-scenes phone video on a blue-screen soundstage. a giant water tank with a ferris wheel pier, a miniature miami beach and pastel hotels, crew in black 'effects crew' shirts on a camera dolly at the edge. a huge wave rolls out of the tank, flattens the beach and the tiny city and spills over the edge onto the cameras. crew stumbling back, water roar, shouting"
 >
 > full workflow in the article ↓
->
-> seedance 2.5 is on picsart:
 
-### Seedance 2.5 45 秒三段：《The Laddu Chase》狮子、小牛与老鼠
+### 复刻湖中水下躲避美洲狮：Seedance 2.5 水上水下分割镜头提示词
 
-- **模型 tags：** `seedance`
-- **来源：** [https://x.com/Thevinai/status/2130852826578628732](https://x.com/Thevinai/status/2130852826578628732)
-- **作者：** [@Thevinai](https://x.com/Thevinai)
+- **模型 tags：** `nano-banana` `seedance`
+- **来源：** [https://x.com/ferroblob/status/2131478713066029314](https://x.com/ferroblob/status/2131478713066029314)
+- **作者：** [@ferroblob](https://x.com/ferroblob)
 - **热度：** 0 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-10 10:31 CST (UTC+8)
-- **收集时间：** 2026-12-11 09:26 CST (UTC+8)
+- **发布时间：** 2026-12-12 03:58 CST (UTC+8)
+- **收集时间：** 2026-12-12 09:25 CST (UTC+8)
 
 **提示词正文：**
 
-> 🦁🐮🐭 THE LADDU CHASE — 45s Seedance 2.5 prompt (3 × 15s clips)
+> she hides underwater from a cougar. then the cougar starts hiding too 😭
 >
-> Style: Pixar-style 3D animation, Octane render, Mount Kailash at golden sunrise. Lion Shira, Calf and Mouse Sir Squeakington III. SFX only, no music.
+> seedance 2.5, 28 seconds, 10.5M views. no lake, no cougar, no actress.
 >
-> CLIP 1 — The Find & The Chase
-> 0–5s: Mouse finds a glossy laddu on the offering rock. Its aroma ribbon tugs the sleeping lion's nose, and he spots the mouse. Mouse bolts.
-> 5–10s: Fast chase. Mouse hops a boulder, slides through an ice arch, and dodges a pounce. Lion face-plants in the snow.
-> 10–15s: Mouse rides the laddu downhill like a circus ball. Lion rolls after him inside a giant snowball.
+> how i'd rebuild it:
+> 1. a character sheet of the girl (nano banana pro) so her face holds up underwater
+> 2. seedance 2.5, 9:16, half above & half below the waterline
+> 3. paste this prompt:
 >
-> CLIP 2 — The Collision & Kung Fu
-> 0–5s: Snowball hits the calf's belly (slow-mo, delayed BONK, hold frame). Mouse hides behind the calf's legs.
-> 5–10s: Kung fu standoff. A marigold petal drops as the starting bell. Slow-mo punches miss.
-> 10–15s: Lion's flying kick fails and his tail loops around the calf's horn. Calf's headbutt buries his horns in a snowbank.
+> "split-level shot of a cold mountain lake, half above and half below the water. a young woman in a grey top and red overalls hides underwater, breathing through a bamboo stalk. a cougar on the rock above sniffs the top of the stalk, then grabs its own bamboo and slides in next to her. something huge walks out of the forest. muffled underwater sound"
 >
-> CLIP 3 — The Funny Ending
+> full workflow in the article ↓
 
-…（全文见 [archive/2026-12-11.md](archive/2026-12-11.md)）
+### 10 秒竖屏运动服饰广告：Nano Banana 3 定妆图 + Kling 3 Pro 三镜头（作者自回）
 
-### 巨型蜘蛛夜袭燃烧集装箱港：21 秒多镜头提示词
-
-- **模型 tags：** `seedance`
-- **来源：** [https://x.com/fxmqs/status/2130841487642620281](https://x.com/fxmqs/status/2130841487642620281)
-- **作者：** [@fxmqs](https://x.com/fxmqs)
-- **热度：** 1 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-10 09:46 CST (UTC+8)
-- **收集时间：** 2026-12-11 09:26 CST (UTC+8)
+- **模型 tags：** `nano-banana` `kling` `elevenlabs`
+- **来源：** [https://x.com/MayAIUniverse/status/2131518875846230463](https://x.com/MayAIUniverse/status/2131518875846230463)
+- **作者：** [@MayAIUniverse](https://x.com/MayAIUniverse)
+- 所属讨论串：完整提示词见作者自回 https://x.com/MayAIUniverse/status/2131519262644937081
+- **热度：** 1 likes · 1 reposts · 0 bookmarks
+- **发布时间：** 2026-12-12 06:37 CST (UTC+8)
+- **收集时间：** 2026-12-12 09:25 CST (UTC+8)
 
 **提示词正文：**
 
-> Prompt:
+> The prompt 👇
 >
-> A giant spider tearing through a burning container port
-> at night. 21-second cinematic multi-shot sequence with
-> realistic scale, fire reflections, falling shipping
-> containers, panicked ground-level and helicopter angles,
-> and immersive native sound effects.
+> Step 1, the still (Nano Banana 3, 9:16, 2K):
+> a confident athletic woman in her late 20s, olive skin, sleek high ponytail, espresso brown square-neck sports bra + high-waisted leggings, white trainers. Moody luxury gym, charcoal concrete, chrome dumbbell racks, mirrors with warm LED strips, light haze. Amber rim light from behind, golden key light on her face, 85mm, shallow depth of field, real skin texture, light sweat, 35mm grain.
 >
-> Note: HappyWan (formerly codenamed Black Falcon) native 21s
-> clip (zero trim) via @chetaslua. Seedance 2.5 & MAGI-2
-> generated 21s 1-shot with 0 reference images.
+> Step 2, the video (Kling 3 Pro, 10s, 9:16, start frame = the still):
+> Shot 1 (0-3s): medium shot, slow push-in, two dumbbell side bends, arm overhead
+> Shot 2 (3-6.5s): hard cut, low-angle close-up, camera arcs, she racks the dumbbell, turns and smiles
+> Shot 3 (6.5-10s): hard cut, wide, slight slow motion, double-biceps flex, laughs, walks to camera
+> Audio: deep slow bass, dumbbell clink, breathing, gym ambience. No dialogue.
+>
+> Keep the outfit and light lines the same, swap the moves 🔖
 
-### 给任意 AI 视频提示词追加的 1970 年代惊悚片风格后缀
+### 抖音自拍风 10 秒手机前置视频：怼脸、律动与美颜滤镜质感（作者自回提示词）
 
-- **模型 tags：** `kling` `veo` `seedance`
-- **来源：** [https://x.com/AICharacterSt/status/2131109193583391104](https://x.com/AICharacterSt/status/2131109193583391104)
-- **作者：** [@AICharacterSt](https://x.com/AICharacterSt)
+- **模型 tags：** `muse`
+- **来源：** [https://x.com/nini1959968/status/2131421855567548817](https://x.com/nini1959968/status/2131421855567548817)
+- **作者：** [@nini1959968](https://x.com/nini1959968)
+- 所属讨论串：完整提示词见作者自回 https://x.com/nini1959968/status/2131421972240458024
+- **热度：** 3 likes · 0 reposts · 2 bookmarks
+- **发布时间：** 2026-12-12 00:12 CST (UTC+8)
+- **收集时间：** 2026-12-12 09:25 CST (UTC+8)
+
+**提示词正文：**
+
+> 1)开场中近景:到上半身，白短袖罗纹深U领呼吸，自拍身体律动与自然，她左右摆动重心，手机可能先放低
+> 2)突然拿起镜头怼脸:前摄瞬间贴到眼睛 鼻尖、嘴唇,精致妆容(粉珊瑚唇、线、碎发贴颊)充满画面：表情在娇羞与撩人之间切换：先眼抿嘴 再拍眼锁镜头,轻歪头,轻眨眼、嘴角若有若
+> 3)再放下或退:回到胸以上,拔发、侧头;下一拍又猛地拿起怼脸，捕神情变化。可穿播一次极近下半脸嘴唇特写。
+> 画质硬约束:抖音网红美颜滤镜的真实手机前置视频，不是干净死板的高清成片。美颜柔和提亮肤色但中间调暗部仍有细小随机颗粒与少量彩:拿起放下,怼脸,拨发时出现明确动态拖彩和暂失集对焦呼吸,浪动快门、曝光白平衡聚动、降噪涂抹、平台压缩块全部保留，五官可但不处处锐利,720p、禁止文字水印、无点、全程自带音频轨道，人物和白墙跟参考图得挺住，怼脸和手持晃动的感觉都有。生成好了，10秒、720p
+
+### 历史穿越旅行 Vlog 分镜：按剧本与角色参考图生成逐镜头生图/视频提示词的元提示词
+
+- **模型 tags：** `seedance` `veo` `kling`
+- **来源：** [https://x.com/daodao166888/status/2131403213811179641](https://x.com/daodao166888/status/2131403213811179641)
+- **作者：** [@daodao166888](https://x.com/daodao166888)
 - **热度：** 0 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-11 03:30 CST (UTC+8)
-- **收集时间：** 2026-12-11 09:26 CST (UTC+8)
+- **发布时间：** 2026-12-11 22:58 CST (UTC+8)
+- **收集时间：** 2026-12-12 09:25 CST (UTC+8)
 
 **提示词正文：**
 
-> Paste this at the end of any AI video prompt for a 1970s thriller look:
+> 4️⃣  ↑↑↑
 >
-> "shot on 35mm film, visible grain, warm tungsten practicals, slightly faded blacks, anamorphic lens flare, slow push-in, 24 fps"
+> AI Video / Visual Generation Prompt
+> You are a professional AI video director, cinematographer, historical scene reconstruction expert, and visual prompt engineer.
 >
-> Keep the same line on every shot of the scene so the look stays consistent. Works in Kling, Veo, Seedance, Hailuo, Wan.
+> Based on the video script and consistent virtual character reference images I provide, generate English image generation prompts and AI video generation prompts for each storyboard shot.
+>
+> Overall style: cinematic photorealistic live-action visuals + historical time travel + immersive travel vlogging + documentary realism.
+>
+> Requirements:
+>
+> ① Maintain consistency in character appearance, hairstyle, clothing, voice, and body proportions.
+>
+> ② Ensure that historical architecture, clothing, props, and everyday environments are appropriate for their respective historical periods.
+>
+> ③ Incorporate handheld selfie-style vlog shots, first-person POV shots, third-person tracking shots, on-location interviews, and cinematic environmental shots.
 
-### 30 秒 Vocaloid 风 MV 验证视频提示词（含 Suno 风格与歌词参考）
+…（全文见 [archive/2026-12-12.md](archive/2026-12-12.md)）
 
-- **模型 tags：** `suno`
-- **来源：** [https://x.com/su_nagomi/status/2131177763164041439](https://x.com/su_nagomi/status/2131177763164041439)
-- **作者：** [@su_nagomi](https://x.com/su_nagomi)
-- **热度：** 1 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-11 08:02 CST (UTC+8)
-- **收集时间：** 2026-12-11 09:26 CST (UTC+8)
+### AI 电影级剧情频道四件套：角色设定、爆款选题、脚本撰写与分镜视频提示词
+
+- **模型 tags：** （未提及模型，未标注）
+- **来源：** [https://x.com/daodao166888/status/2131260241354563746](https://x.com/daodao166888/status/2131260241354563746)
+- **作者：** [@daodao166888](https://x.com/daodao166888)
+- **热度：** 0 likes · 0 reposts · 0 bookmarks
+- **发布时间：** 2026-12-11 13:30 CST (UTC+8)
+- **收集时间：** 2026-12-12 09:25 CST (UTC+8)
 
 **提示词正文：**
 
-> 【全体仕様】
-> 30秒の連続ボーカロイド風ミュージックビデオ検証映像。アスペクト比16:9、24fps、鮮やかなアニメ調のサイバー・デジタルステージ世界観。
-> 主役はピンク色のツインテールに黒いリボンとヘッドセット・マイクをつけ、黒と白を基調にネオンピンクとシアンのイコライザー模様が入ったサイバー衣装とサイバーブーツを着た女の子1名。参照画像（8d8827d7-11a2-4df0-afb7-3715805209f8.webp、watermarked_img_4322803948715139833.jpg、watermarked_img_10508317623254040809.jpg、watermarked_img_16118229197509544103.jpg）の髪型・衣装・装飾・表情・空間の連続性を全カットで維持する。背景は光のグリッド、ステージライト、イコライザー波形が浮かぶ近未来バーチャルステージ。
-> 楽曲・ボーカル・ビート・効果音は映像と連動して生成し、以下のSunoスタイル指定と歌詞・セクション展開に合わせてテンポ、シンセやビートの強弱、ステップ・ポーズ・カメラワークを変化させる。
+> 1️⃣ 角色设定提示词
 >
-> 【参考：Sunoスタイル指定】
-> energetic vocaloid synth-pop, 132 BPM, bright crystalline lead synth, punchy electronic drums, bouncy bassline, high-energy female vocaloid-style singing, crisp rhythmic accents
+> 你是一位专业电影角色设计师、3D CGI视觉艺术家和原创IP策划专家。请为一个不露脸的英文YouTube AI电影级真人剧情频道，建立一套可长期复用的原创角色设计系统。
 >
-> 【参考：歌詞と構成（30秒想定）】
-> [Intro]
-> （シンセのきらめきとビートイン）
-> [Verse]
-> 光のラインを 飛び越えて
-> 画面の向こう 鳴るリズム
-> [Pre-Chorus]
-> 高鳴るパルス 加速する
-> 次のビートで 駆け上がれ
-> [Chorus]
-> 響けスターライト 君とシンクロする
-> 一番高い音まで ノンストップでいこう
-> [Break]
-> （一瞬のブレイク・無音とタメ）
-> [Outro]
-> 余韻のグリッド 消える光
+> 频道方向：动漫真人化、热血战斗、英雄觉醒、反派进化、超能力、宇宙冒险和史诗级对决。
 >
-> [0:00-0:04] カット1：イントロ（ビートイン・導入）
+> 要求：
+> ① 设计主角、宿敌、终极反派、导师及战斗伙伴。
+> ② 固定人物脸型、发型、服装配色、身体比例和标志性视觉元素。
+> ③ 采用电影级真人写实风格，具有真实皮肤纹理、精细服装材质和自然光影。
+> ④ 为主要角色设计普通形态、战斗形态、觉醒形态和终极进化形态。
+> ⑤ 建立统一的人物、武器、场景及能力特效素材库，保持原创性和跨集角色一致性。
+>
+> 输出：人物档案、固定外貌、能力属性、进化形态、四视图、12种常用表情、6种战斗姿态、英文生图提示词及负向提示词。
+>
+> 2️⃣ 爆款选题提示词
+>
+> 你是一位专业YouTube英文频道爆款选题策划、商业电影编剧和全球娱乐内容研究专家。
+>
+> 请为一个AI电影级真人剧情频道设计30个具有高点击潜力和系列化价值的原创选题。
+>
+> 选题方向：
+> ① 英雄成长与超能力觉醒
+> ② 超级反派与终极进化
+> ③ 强者对决与绝境逆袭
+> ④ 宇宙文明与星际战争
+> ⑤ 巨兽觉醒与怪兽进化
+> ⑥ 神话史诗与What If科幻脑洞
+>
+> 要求：具有强烈的好奇心钩子、剧情冲突、视觉冲击力和情绪价值，适合制作10—20分钟的系列剧情电影。
+>
+> 输出：英文标题、中文标题、核心卖点、故事梗概、视觉高潮、封面构思、系列化潜力、爆款潜力评分及AI制作难度评分。
+>
+> 3️⃣ 脚本撰写提示词
+>
+> 你是一位专业商业电影编剧、动作电影导演和YouTube长视频叙事专家。
+>
+> 请根据我提供的选题、世界观及角色设定，创作一部10—20分钟的英文电影级剧情短片剧本。
+>
+> 脚本结构：
+> ① 开场钩子：危机降临，快速建立悬念。
+> ② 冲突爆发：主角与反派首次对抗。
+> ③ 危机升级：反派进化，主角陷入绝境。
+> ④ 剧情反转：揭示秘密，触发能力觉醒。
+> ⑤ 终极对决：呈现史诗级战斗与情绪高潮。
+> ⑥ 结局伏笔：完成本集故事，为下一集留下悬念。
+>
+> 要求：人物对白自然、剧情节奏紧凑、战斗逻辑清晰，每30—60秒设置新的冲突、悬念或情绪变化，兼顾AI视频制作的可行性。
+>
+> 输出：完整电影剧本、场景划分、人物动作、英文对白、中文翻译、分镜描述、音效建议及下一集伏笔。
 
-…（全文见 [archive/2026-12-11.md](archive/2026-12-11.md)）
+…（全文见 [archive/2026-12-12.md](archive/2026-12-12.md)）
 
 ## 收录标准 / Criteria
 
