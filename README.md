@@ -8,28 +8,30 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 
 ## 今日热门模型 / Today's trending models
 
-统计仅来自 2026-12-15 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
+统计仅来自 2026-12-16 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
 
 | 模型 tag | 出现次数 |
 | --- | ---: |
-| [`kling`](#tag-kling) | 6 |
-| [`seedance`](#tag-seedance) | 3 |
-| [`sora`](#tag-sora) | 2 |
-| [`happywan`](#tag-happywan) | 1 |
-| [`nano-banana`](#tag-nano-banana) | 1 |
-| [`claude`](#tag-claude) | 1 |
-| [`runway`](#tag-runway) | 1 |
-| [`veo`](#tag-veo) | 1 |
-| [`midjourney`](#tag-midjourney) | 1 |
-| [`grok-imagine`](#tag-grok-imagine) | 1 |
-| [`muse`](#tag-muse) | 1 |
-| [`grok`](#tag-grok) | 1 |
-| [`seedream`](#tag-seedream) | 1 |
+| [`kling`](#tag-kling) | 8 |
+| [`midjourney`](#tag-midjourney) | 4 |
+| [`muse`](#tag-muse) | 3 |
+| [`pixverse`](#tag-pixverse) | 1 |
+| [`suno`](#tag-suno) | 1 |
+| [`higgsfield`](#tag-higgsfield) | 1 |
+| [`seedance`](#tag-seedance) | 1 |
 
 ## 按模型浏览 / Browse by tag
 
 ### <a id="tag-kling"></a>`kling`
 
+- [Kling 4.5 Preview 用角色设定图做「全能参考」：45 秒手绘 2D 念力少年浪漫喜剧动画（作者自回）](https://x.com/imhealmachine/status/2132810751454990579) — @imhealmachine · 77 likes · 6 reposts · 44 bookmarks
+- [Kling 4.5 Preview 油画变真人：45 秒无对白奇幻短片《逃出画框的画》（作者自回）](https://x.com/openart_ai/status/2132648498818638126) — @openart_ai · 31 likes · 2 reposts · 6 bookmarks
+- [Kling 4.5 Preview 45 秒蜡笔与油画棒风浪漫喜剧动画：暗恋心动的女孩（作者连续自回）](https://x.com/imhealmachine/status/2132751070543925684) — @imhealmachine · 33 likes · 2 reposts · 18 bookmarks
+- [Midjourney 首帧 + Kling 4.5：45 秒日式战斗动画，黑发战士与恶魔在夏日草原激战](https://x.com/BlendiByl/status/2132827984386003203) — @BlendiByl · 24 likes · 1 reposts · 24 bookmarks
+- [Kling 歌舞伎剧场 45 秒手绘 2D 超自然对决（作者自回）](https://x.com/kojomojoworld/status/2132992709312786943) — @kojomojoworld · 18 likes · 2 reposts · 14 bookmarks
+- [可灵 4.5 首尾帧 45 秒竖屏中国神话动画决战：姜子牙、玄袍仙尊、四不相与应龙（作者自回）](https://x.com/MANISH1027512/status/2132774632201847127) — @MANISH1027512 · 14 likes · 0 reposts · 5 bookmarks
+- [Higgsfield Kling 4.5 首尾帧：绘画风动画森林德鲁伊与余烬术士的 45 秒对决](https://x.com/itsPixieVerse/status/2132963377429524949) — @itsPixieVerse · 3 likes · 0 reposts · 3 bookmarks
+- [Kling 4.5 Preview / Seedance 2.5 复刻爆款 UGC：角色设定图提示词与逐镜复刻视频提示词（作者自回）](https://x.com/heyitskevinai/status/2132857951895572797) — @heyitskevinai · 1 likes · 0 reposts · 3 bookmarks
 - [Kling 4.5 Preview 15 秒手机竖拍 UGC 产品测评视频提示词（角色与产品参考图锁定、分段时间线）](https://x.com/heyitskevinai/status/2132504916359102539) — @heyitskevinai · 2 likes · 0 reposts · 1 bookmarks
 - [Kling 4.5 Preview 45 秒剧情短片：周年纪念晚餐上的老夫妻与空椅子（作者自回）](https://x.com/openart_ai/status/2132638236510142650) — @openart_ai · 6 likes · 1 reposts · 1 bookmarks
 - [MR.PROMPT Studio 竖屏短剧《超強颱風「張桂蘭」》分镜提示词表](https://x.com/MrPromptStudio/status/2132516824638251152) — @MrPromptStudio · 0 likes · 0 reposts · 0 bookmarks
@@ -128,6 +130,7 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 
 ### <a id="tag-seedance"></a>`seedance`
 
+- [Kling 4.5 Preview / Seedance 2.5 复刻爆款 UGC：角色设定图提示词与逐镜复刻视频提示词（作者自回）](https://x.com/heyitskevinai/status/2132857951895572797) — @heyitskevinai · 1 likes · 0 reposts · 3 bookmarks
 - [Kling 4.5 Preview 15 秒手机竖拍 UGC 产品测评视频提示词（角色与产品参考图锁定、分段时间线）](https://x.com/heyitskevinai/status/2132504916359102539) — @heyitskevinai · 2 likes · 0 reposts · 1 bookmarks
 - [Seedance 2.5 AI UGC 广告规模化工作流：脚本、角色 JSON 模板、参考图与视频提示词](https://x.com/maxxmalist/status/2132550506275107145) — @maxxmalist · 62 likes · 12 reposts · 77 bookmarks
 - [Seedance 2.5 / Kling 3.0 八十年代少年漫画风打斗：自动售货机前争夺最后一罐汽水](https://x.com/bonduelleioat/status/2132502714001060004) — @bonduelleioat · 8 likes · 0 reposts · 5 bookmarks
@@ -215,6 +218,9 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 
 ### <a id="tag-muse"></a>`muse`
 
+- [让 Muse 研究 15 个人像视频开源项目并整理成专属人像视频 Skill 的提示词](https://x.com/lwssfxhj/status/2132738881967759659) — @lwssfxhj · 216 likes · 15 reposts · 316 bookmarks
+- [Muse 图生视频：深夜高层公寓手机前置冷白闪光自拍，拨发别耳后（作者自回）](https://x.com/Yudian_Zero/status/2132854023455986035) — @Yudian_Zero · 4 likes · 0 reposts · 4 bookmarks
+- [Muse《我的AI女友》早高峰地铁上班：竖屏真人实拍口播短视频（作者自回）](https://x.com/yikibug/status/2132999056150716485) — @yikibug · 1 likes · 0 reposts · 0 bookmarks
 - [三亚海边日系青春电影风 10 秒写实视频：海风中抬眼的白裙女子（作者自回）](https://x.com/ATianlong63222/status/2132391754355941549) — @ATianlong63222 · 0 likes · 0 reposts · 0 bookmarks
 - [Muse 森林小径风中长发女子 10 秒真人动态影像超长提示词（作者自回）](https://x.com/Allin1828/status/2132009122144948408) — @Allin1828 · 48 likes · 2 reposts · 48 bookmarks
 - [Muse 高海拔雪山蓝调时刻：女子四镜头 12 秒电影感视频提示词（作者自回）](https://x.com/DrizzleNotes/status/2131923784794075305) — @DrizzleNotes · 10 likes · 2 reposts · 2 bookmarks
@@ -241,6 +247,10 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 
 ### <a id="tag-midjourney"></a>`midjourney`
 
+- [Kling 4.5 Preview 用角色设定图做「全能参考」：45 秒手绘 2D 念力少年浪漫喜剧动画（作者自回）](https://x.com/imhealmachine/status/2132810751454990579) — @imhealmachine · 77 likes · 6 reposts · 44 bookmarks
+- [Kling 4.5 Preview 45 秒蜡笔与油画棒风浪漫喜剧动画：暗恋心动的女孩（作者连续自回）](https://x.com/imhealmachine/status/2132751070543925684) — @imhealmachine · 33 likes · 2 reposts · 18 bookmarks
+- [Midjourney 首帧 + Kling 4.5：45 秒日式战斗动画，黑发战士与恶魔在夏日草原激战](https://x.com/BlendiByl/status/2132827984386003203) — @BlendiByl · 24 likes · 1 reposts · 24 bookmarks
+- [Kling 歌舞伎剧场 45 秒手绘 2D 超自然对决（作者自回）](https://x.com/kojomojoworld/status/2132992709312786943) — @kojomojoworld · 18 likes · 2 reposts · 14 bookmarks
 - [MR.PROMPT Studio 竖屏短剧《超強颱風「張桂蘭」》分镜提示词表](https://x.com/MrPromptStudio/status/2132516824638251152) — @MrPromptStudio · 0 likes · 0 reposts · 0 bookmarks
 - [竖屏短剧《我家小狗和前男友互換身體了》可直接渲染的分镜提示词表](https://x.com/MrPromptStudio/status/2131736473330450811) — @MrPromptStudio · 7 likes · 1 reposts · 2 bookmarks
 - [竖屏短剧《女配覺醒：撕書改命，我成了渣男的小嬸嬸！》可直接渲染的分镜提示词表](https://x.com/MrPromptStudio/status/2131680891424719101) — @MrPromptStudio · 6 likes · 0 reposts · 3 bookmarks
@@ -325,6 +335,7 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 
 ### <a id="tag-suno"></a>`suno`
 
+- [Kling 歌舞伎剧场 45 秒手绘 2D 超自然对决（作者自回）](https://x.com/kojomojoworld/status/2132992709312786943) — @kojomojoworld · 18 likes · 2 reposts · 14 bookmarks
 - [30 秒 Vocaloid 风 MV 验证视频提示词（含 Suno 风格与歌词参考）](https://x.com/su_nagomi/status/2131177763164041439) — @su_nagomi · 1 likes · 0 reposts · 0 bookmarks
 - [用 Claude 把歌词拆成 Grok Imagine 分镜提示词](https://x.com/free_ai_guides/status/2127719411897565496) — @free_ai_guides · 18 likes · 2 reposts · 26 bookmarks
 - [30 秒告别短片工作流（含 Veo / Kling 示例提示词）](https://x.com/AIPulseNewsX/status/2126020754160689611) — @AIPulseNewsX · 10 likes · 2 reposts · 5 bookmarks
@@ -394,8 +405,17 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 ### <a id="tag-seedream"></a>`seedream`
 
 - [Seedream 5.5 漫画分镜 + Kling 4.5 Preview 动画：水法师与光法师的古寺对决（作者自回）](https://x.com/openart_ai/status/2132638873675354459) — @openart_ai · 4 likes · 1 reposts · 0 bookmarks
+### <a id="tag-pixverse"></a>`pixverse`
+
+- [PixVerse V7 30 秒一镜到底好莱坞风外星入侵科幻短片（作者自回）](https://x.com/ykszs017/status/2132671613481152697) — @ykszs017 · 24 likes · 0 reposts · 6 bookmarks
+### <a id="tag-higgsfield"></a>`higgsfield`
+
+- [Higgsfield Kling 4.5 首尾帧：绘画风动画森林德鲁伊与余烬术士的 45 秒对决](https://x.com/itsPixieVerse/status/2132963377429524949) — @itsPixieVerse · 3 likes · 0 reposts · 3 bookmarks
 ### 未标注模型
 
+- [人像视频去 AI 味模板：保留参考图人物，只写眨眼、呼吸与发丝等可见动作](https://x.com/NkaNkOMG/status/2132816259406512472) — @NkaNkOMG · 7 likes · 0 reposts · 3 bookmarks
+- [复古 CCD 胶片质感 10 秒写实手机自拍视频（作者自回）](https://x.com/nowXono/status/2132685327857070084) — @nowXono · 6 likes · 0 reposts · 0 bookmarks
+- [10 秒练习室 K-pop 舞蹈复刻：全身定妆图与图生视频两段提示词（作者自回）](https://x.com/iamrichfree/status/2132848439004430723) — @iamrichfree · 1 likes · 0 reposts · 1 bookmarks
 - [8-bit 像素风科学科普动画的 4 套提示词：角色设定、选题、脚本与分镜生成（作者自回）](https://x.com/daodao166888/status/2132332613805527059) — @daodao166888 · 185 likes · 31 reposts · 306 bookmarks
 - [fAiATELIER 电影感视频：红玫瑰礼服女子走在雾中烛台灯森林小径（作者自回）](https://x.com/fAiATELIER/status/2132514610913911213) — @fAiATELIER · 7 likes · 2 reposts · 3 bookmarks
 - [fAiATELIER 电影感视频：深绿棕色礼服男子走在雾中烛台灯森林小径（作者自回）](https://x.com/fAiATELIER/status/2132515204793852152) — @fAiATELIER · 5 likes · 2 reposts · 3 bookmarks
@@ -418,6 +438,7 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 
 ## 最新收集 / Latest collection
 
+- **[2026-12-16](archive/2026-12-16.md)** — 15 条
 - **[2026-12-15](archive/2026-12-15.md)** — 15 条
 - **[2026-12-14](archive/2026-12-14.md)** — 10 条
 - **[2026-12-13](archive/2026-12-13.md)** — 17 条
@@ -438,389 +459,442 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 - **[2026-11-28](archive/2026-11-28.md)** — 10 条
 - **[2026-11-27](archive/2026-11-27.md)** — 2 条
 
-### 2026-12-15 精选
+### 2026-12-16 精选
 
-完整正文、热度数字与原帖链接见 [archive/2026-12-15.md](archive/2026-12-15.md)。下方长提示词只展示节选。
+完整正文、热度数字与原帖链接见 [archive/2026-12-16.md](archive/2026-12-16.md)。下方长提示词只展示节选。
 
-当日大量视频帖是 Kling 4.5 Preview、Seedance 2.5 与 Muse 的效果展示或同提示词对比，未附提示词正文；@ilovevegas49341 的案例帖未给出实际提示词，@promptagentai 的提示词在外链中，@TangT8611 的帖子未检索到作者回复，均已排除。最终收录 15 条，其中 9 条取自作者自回，另含 UGC 广告工作流与短剧分镜提示词表。
+当日大量视频帖是 Kling 4.5 Preview、PixVerse V7、Seedance 2.5 与 Muse 的效果展示或对比，未附提示词正文；@AiWithRimsha 的提示词只在链接中，@TigerYDan 作者自回为内衣私房内容按 NSFW 规则排除，@amynys 的 45 秒提示词正文不完整（只到 25 秒），均未收录。最终收录 15 条，其中 11 条取自作者自回。
 
-### Kling 4.5 Preview 15 秒手机竖拍 UGC 产品测评视频提示词（角色与产品参考图锁定、分段时间线）
+### 让 Muse 研究 15 个人像视频开源项目并整理成专属人像视频 Skill 的提示词
 
-- **模型 tags：** `kling` `happywan` `seedance`
-- **来源：** [https://x.com/heyitskevinai/status/2132504916359102539](https://x.com/heyitskevinai/status/2132504916359102539)
-- **作者：** [@heyitskevinai](https://x.com/heyitskevinai)
-- **热度：** 2 likes · 0 reposts · 1 bookmarks
-- **发布时间：** 2026-12-14 23:56 CST (UTC+8)
-- **收集时间：** 2026-12-15 09:29 CST (UTC+8)
-
-**提示词正文：**
-
-> f*ck it, i'm dropping the exact workflow behind this ai ugc ad for FREE
->
-> made with kling 4.5 preview. without any paid influencer.
->
-> save this workflow:
->
-> 1. Grab a viral ugc ad that's already converting
-> 2. Create a character sheet for your own ai influencer (prompt in the first reply👇)
-> 3. Run this prompt with kling 4.5 preview / happywan / seedance 2.5: 
->
-> Video prompt:
->
-> Create a 15-second photorealistic UGC product review video, filmed vertically on an iPhone in a single continuous shot.
->
-> REFERENCES:
-> Use Image 1 as the exact character reference. Preserve the person's facial identity, hairstyle, body proportions, clothing and accessories.
->
-> Use Image 2 as the exact product reference. Preserve its shape, color, material, proportions, packaging, branding and every visible design detail.
->
-> SCENE:
-
-…（全文见 [archive/2026-12-15.md](archive/2026-12-15.md)）
-
-### 8-bit 像素风科学科普动画的 4 套提示词：角色设定、选题、脚本与分镜生成（作者自回）
-
-- **模型 tags：** （未提及模型，未标注）
-- **来源：** [https://x.com/daodao166888/status/2132332613805527059](https://x.com/daodao166888/status/2132332613805527059)
-- **作者：** [@daodao166888](https://x.com/daodao166888)
-- 所属讨论串：完整提示词见作者自回 https://x.com/daodao166888/status/2132332743027802375
-- **热度：** 185 likes · 31 reposts · 306 bookmarks
-- **发布时间：** 2026-12-14 12:31 CST (UTC+8)
-- **收集时间：** 2026-12-15 09:29 CST (UTC+8)
+- **模型 tags：** `muse`
+- **来源：** [https://x.com/lwssfxhj/status/2132738881967759659](https://x.com/lwssfxhj/status/2132738881967759659)
+- **作者：** [@lwssfxhj](https://x.com/lwssfxhj)
+- **热度：** 216 likes · 15 reposts · 316 bookmarks
+- **发布时间：** 2026-12-15 15:25 CST (UTC+8)
+- **收集时间：** 2026-12-16 09:40 CST (UTC+8)
 
 **提示词正文：**
 
-> 1️⃣ 角色设定提示词
+> 终于知道为什么别人用 Muse 做的美女视频像真人，我做的却像充气娃娃了！🥲
 >
-> 你是一位专业8-bit像素动画设计师、复古游戏美术总监和科学知识可视化专家。请为一个不露脸的英文科学科普动画频道，建立一套可长期复用的原创视觉设计系统。
+> 原来提示词写得越完美，AI 味反而越重！
 >
-> 频道方向：人体科学、生物知识、生活冷知识、微观世界和科学原理。
+> ❌ 皮肤白皙细腻 → ✅ 保留毛孔、鼻翼轻微出油
 >
-> 要求：
-> ① 设计具有品牌辨识度的原创像素人物，以及科学家、普通人、动物、拟人化细胞等常用角色。
-> ② 固定人物外观、配色、身体比例和像素精度。
-> ③ 采用复古8-bit像素游戏美术风格，轮廓清晰、色彩鲜明。
-> ④ 建立统一的人体器官、细胞、微生物、科学场景及道具素材库。
-> ⑤ 保持科学准确性、视觉原创性和跨集角色一致性。
+> ❌ 温柔地看向镜头 → ✅ 视线短暂游离、不规律眨眼
 >
-> 输出：角色设定、固定外观、四视图、6种常用表情、视觉风格规范、英文生图提示词及负向提示词。
+> ❌ 电影级高清画质 → ✅ 手机前置摄像头、轻微手抖、短暂失焦
 >
-> 2️⃣ 爆款选题提示词
+> 甚至连人物转头时，发丝都要慢半拍！
 >
-> 你是一位擅长英文科学科普短视频的爆款选题策划专家。
+> 整理了 15 个 GitHub 开源项目，专门提升 AI 人像视频的真实感，建议直接丢给 Muse！👇
 >
-> 请参考以下选题公式：
+> ━━━━━━━━━━━━━━
+> 🎭 第一组｜解决换脸、塑料感、表情僵硬
+> ━━━━━━━━━━━━━━
 >
-> 日常生活现象＋隐藏的科学原理＋微观世界探索＋8-bit像素动画。
+> 01｜realistic-portrait-video
+> 让参考图负责长相，提示词负责动作，减少换脸和蜡像感。
+> https://t.co/xP5O2JvwyU
 >
-> 例如：
-> 被蚊子叮咬后，身体里发生了什么？
-> 为什么晒太阳会让皮肤变黑？
-> 防晒霜究竟是如何起作用的？
-> 当细菌入侵人体时会发生什么？
+> 02｜realistic-video-prompts
+> 从摄影师视角设计眼神、手指、呼吸和真实皮肤细节。
+> https://t.co/5SZEfi9FOC
 >
-> 请生成30个具有全球传播潜力的原创选题。
+> 03｜Seedance 2.5 Prompts Skills
+> 学习如何使用人物参考图，减少文字描述与原图冲突。
+> https://t.co/tSfMp8IIwM
 >
-> 要求：
-> ① 优先选择普通人经历过、好奇过，却不知道答案的问题。
-> ② 具有信息差、认知反差和强烈的好奇心驱动力。
-> ③ 适合通过像素动画展示肉眼无法观察的科学过程。
-> ④ 适合制作20—60秒的短视频。
-> ⑤ 保持科学准确性，避免伪科学。
+> 04｜Seedance Prompt Optimizer
+> 把一句简单的创意，扩写成动作、运镜、音效和时间轴。
+> https://t.co/noTmJb3iDb
 >
-> 输出：英文标题、中文翻译、开头3秒钩子、核心科学原理、视觉爆点及爆款潜力评分。
+> 05｜Seedance Prompting
+> 优化人物写实度，减少过度美颜和长镜头中的面部变化。
+> https://t.co/K0jVYgojFK
 >
-> 3️⃣ 脚本撰写提示词
+> 06｜Facial Expression Prompting
+> 专门教 AI 怎么演戏，从眼神变化到情绪递进、微表情。
+> https://t.co/72oxED4Fat
 >
-> 你是一位专业英文科学科普短视频编剧和8-bit像素动画导演。
+> 07｜Seedance Prompt
+> 写实视频提示词模板，连真实摄影中的拍摄瑕疵都考虑到了。
+> https://t.co/nNJozMnhKi
 >
-> 请根据我提供的选题，创作一条具有高观看留存潜力的30—60秒英文科学科普动画脚本。
+> ━━━━━━━━━━━━━━
+> 📚 第二组｜现成的高质量提示词库
+> ━━━━━━━━━━━━━━
 >
-> 叙事结构：
-> 黄金3秒钩子→日常现象呈现→进入微观世界→科学机制演示→知识揭晓→结尾闭环。
+> 08｜Awesome AI Video Prompts
+> 收录可灵、Veo、Wan 等视频模型的提示词和案例。
+> https://t.co/729LJKUfuO
 >
-> 要求：
-> ① 开头迅速激发观众的好奇心。
-> ② 使用简单、自然、易于理解的英文表达。
-> ③ 每3—5秒设置一个新的视觉信息点。
-> ④ 将复杂的科学原理转化为直观的动态画面。
-> ⑤ 保持科学原理和因果关系准确。
-> ⑥ 避免冗长说教，增强视觉叙事和知识获得感。
->
-> 输出：英文标题、完整英文旁白、中文翻译、分镜时间轴、画面描述、镜头运动、音效及科学资料来源。
->
-> 我的选题：[输入选题]
->
-> 4️⃣ AI视频 / 画面生成提示词
+> 09｜Reference to Video
+> 参考图生成视频案例库，重点解决多镜头人物一致性。
 
-…（全文见 [archive/2026-12-15.md](archive/2026-12-15.md)）
+…（全文见 [archive/2026-12-16.md](archive/2026-12-16.md)）
 
-### Kling 4.5 Preview 45 秒剧情短片：周年纪念晚餐上的老夫妻与空椅子（作者自回）
+### Kling 4.5 Preview 用角色设定图做「全能参考」：45 秒手绘 2D 念力少年浪漫喜剧动画（作者自回）
+
+- **模型 tags：** `kling` `midjourney`
+- **来源：** [https://x.com/imhealmachine/status/2132810751454990579](https://x.com/imhealmachine/status/2132810751454990579)
+- **作者：** [@imhealmachine](https://x.com/imhealmachine)
+- 所属讨论串：完整提示词见作者连续自回 https://x.com/imhealmachine/status/2132810754730639650、https://x.com/imhealmachine/status/2132810761214787862
+- **热度：** 77 likes · 6 reposts · 44 bookmarks
+- **发布时间：** 2026-12-15 20:11 CST (UTC+8)
+- **收集时间：** 2026-12-16 09:40 CST (UTC+8)
+
+**提示词正文：**
+
+> 1️⃣ Midjourney 캐릭터 생성
+>
+> {Character Description}, two views, fullbody front, closeup face, simple white background --no text --ar 3:4 --sref 1085147121 --profile ukwd6z8 rjxvtel --stylize 1000 --hd --v 9
+>
+> 3:4 이미지 2장의 캐릭터 시트를 16:9 사이즈로 배치해서 사용했습니다.
+>
+> 2️⃣ Kling 4.5 Preview Prompt
+> 프롬프트를 자세히 보시면 0-0.5 초 사이는 정지 이미지로 유지한다 정도가 서술되어 있고, 0.5초 부터 Omni Reference 방식의 프롬프트로 작성되어 있습니다.
+>
+> ----
+> Create a 45-second cinematic hand-drawn 2D animated romantic comedy short film with multiple carefully timed shots, expressive character acting, escalating visual comedy and a heartwarming ending.
+> CHARACTER REFERENCE INSTRUCTION
+> The uploaded image is a CHARACTER DESIGN REFERENCE SHEET containing exactly TWO individual characters. The full-body illustrations and enlarged facial portraits are different views of the same two characters.
+> The two illustrations on the left represent the same boy.
+> The two illustrations on the right represent the same girl.
+
+…（全文见 [archive/2026-12-16.md](archive/2026-12-16.md)）
+
+### Kling 4.5 Preview 油画变真人：45 秒无对白奇幻短片《逃出画框的画》（作者自回）
 
 - **模型 tags：** `kling`
-- **来源：** [https://x.com/openart_ai/status/2132638236510142650](https://x.com/openart_ai/status/2132638236510142650)
+- **来源：** [https://x.com/openart_ai/status/2132648498818638126](https://x.com/openart_ai/status/2132648498818638126)
 - **作者：** [@openart_ai](https://x.com/openart_ai)
-- 所属讨论串：完整提示词见作者自回 https://x.com/openart_ai/status/2132638240855507421
-- **热度：** 6 likes · 1 reposts · 1 bookmarks
-- **发布时间：** 2026-12-15 08:45 CST (UTC+8)
-- **收集时间：** 2026-12-15 09:29 CST (UTC+8)
+- 所属讨论串：完整提示词见作者自回 https://x.com/openart_ai/status/2132648500941017219
+- **热度：** 31 likes · 2 reposts · 6 bookmarks
+- **发布时间：** 2026-12-15 09:26 CST (UTC+8)
+- **收集时间：** 2026-12-16 09:40 CST (UTC+8)
 
 **提示词正文：**
 
-> STYLE
-> Create an emotionally extraordinary 45-second live-action cinematic short film about enduring love, memory, grief and unexpected human kindness.
-> The film should feel like an intimate scene from an award-winning European feature film. Exceptional dramatic acting, psychologically believable character behavior, natural conversational timing, sophisticated visual storytelling and carefully controlled cinematography.
-> The opening feels warm, affectionate and gently funny.
-> The audience must genuinely believe they are watching an elderly married couple enjoying an ordinary anniversary dinner.
-> The emotional revelation occurs through a natural change in camera perspective.
-> Avoid creating any visual indication of fantasy or supernatural activity before the reveal.
-> The entire experience should feel physically real.
-> CONCEPT
-> Eleanor, a 73-year-old woman, has returned to the same restaurant where she and her husband Henry celebrated their wedding anniversary for almost fifty years.
+> How we made it:
+>
+> THE PAINTING THAT ESCAPED. Exactly 45 seconds. An original wordless fantasy short, widescreen, one continuous story told in distinct edited shots. The woman who has held a formal pose for centuries finally gets to choose how she is seen. A dry comedy that ends with a candid human laugh.
+>
+> Keep the SAME adult woman's facial structure, dark hair in a low bun with loose curls, deep ultramarine gown, ivory cuffs and one scarlet ribbon tied at her wrist exactly as shown. The red ribbon moves with her and is the visual thread through each change in medium. One protagonist only. She travels consistently from screen left to right. Each new world has its own specific animation technique. Show her crossing a tangible picture frame each time. Maintain clear coherent movement with anticipation, weight and contact. No dissolves or generic swirling magic.
 
-…（全文见 [archive/2026-12-15.md](archive/2026-12-15.md)）
+…（全文见 [archive/2026-12-16.md](archive/2026-12-16.md)）
 
-### Seedance 2.5 AI UGC 广告规模化工作流：脚本、角色 JSON 模板、参考图与视频提示词
+### Kling 4.5 Preview 45 秒蜡笔与油画棒风浪漫喜剧动画：暗恋心动的女孩（作者连续自回）
 
-- **模型 tags：** `seedance` `nano-banana` `claude`
-- **来源：** [https://x.com/maxxmalist/status/2132550506275107145](https://x.com/maxxmalist/status/2132550506275107145)
-- **作者：** [@maxxmalist](https://x.com/maxxmalist)
-- **热度：** 62 likes · 12 reposts · 77 bookmarks
-- **发布时间：** 2026-12-15 02:57 CST (UTC+8)
-- **收集时间：** 2026-12-15 09:29 CST (UTC+8)
+- **模型 tags：** `kling` `midjourney`
+- **来源：** [https://x.com/imhealmachine/status/2132751070543925684](https://x.com/imhealmachine/status/2132751070543925684)
+- **作者：** [@imhealmachine](https://x.com/imhealmachine)
+- 所属讨论串：完整提示词见作者连续自回 https://x.com/imhealmachine/status/2132751082325746006、https://x.com/imhealmachine/status/2132751088432677201、https://x.com/imhealmachine/status/2132751093113504137
+- **热度：** 33 likes · 2 reposts · 18 bookmarks
+- **发布时间：** 2026-12-15 16:14 CST (UTC+8)
+- **收集时间：** 2026-12-16 09:40 CST (UTC+8)
 
 **提示词正文：**
 
-> if you're creating AI UGC at scale, this is worth looking into
+> 1️⃣ Midjourney Prompt👇
 >
-> surna just made Seedance 2.5, HappyWan, Nano Banana 3 and GPT Image 2.6 significantly cheaper than their official APIs
+> highly detailed pixel art, wide view, girl, detective, cigarette, night city, rain --ar 16:9 --sref 3408479857 --profile z4uyja1 --stylize 1000 --hd --v 8.2￼
 >
-> -Seedance 2.5: from $0.083/sec
-> -HappyWan: from $0.035/sec
-> -Nano Banana 3: from $0.024/image
-> -GPT Image 2.6: from $0.015/image
+> Create a 45-second exceptionally expressive, visually inventive romantic comedy short animation using the uploaded image as the exact character and artistic style reference.
 >
-> for context, here's a workflow you can use to create AI UGC ads at scale (including prompt templates you can steal):
->
-> 1. Research & scripting
->
-> find 5-10 winning ads in your niche, break down their hooks, visual formats and how they introduce the product
->
-> then feed that information into Claude with a simple prompt:
->
-> "Write 5 variations of a 15-second UGC script for [product] targeting [audience], each with a different hook, make it sound like a voice note to a friend, not an advertisement, around 40 words, use only verified product claims"
->
-> 2. Character creation
+> ART DIRECTION:
+> Preserve the original handmade crayon and oil pastel illustration aesthetic throughout the entire animation. Rough textured white paper, visible pigment particles, irregular hand-drawn edges, imperfect coloring, black bob-cut hair, vivid cobalt-blue eyes, rosy cheeks, black dress with a white collar, coral-red and pink backgrounds, and tiny olive-green accents.
 
-…（全文见 [archive/2026-12-15.md](archive/2026-12-15.md)）
+…（全文见 [archive/2026-12-16.md](archive/2026-12-16.md)）
 
-### MR.PROMPT Studio 竖屏短剧《超強颱風「張桂蘭」》分镜提示词表
+### PixVerse V7 30 秒一镜到底好莱坞风外星入侵科幻短片（作者自回）
 
-- **模型 tags：** `kling` `sora` `runway` `veo` `midjourney`
-- **来源：** [https://x.com/MrPromptStudio/status/2132516824638251152](https://x.com/MrPromptStudio/status/2132516824638251152)
-- **作者：** [@MrPromptStudio](https://x.com/MrPromptStudio)
-- **热度：** 0 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-15 00:43 CST (UTC+8)
-- **收集时间：** 2026-12-15 09:29 CST (UTC+8)
+- **模型 tags：** `pixverse`
+- **来源：** [https://x.com/ykszs017/status/2132671613481152697](https://x.com/ykszs017/status/2132671613481152697)
+- **作者：** [@ykszs017](https://x.com/ykszs017)
+- 所属讨论串：完整提示词见作者自回 https://x.com/ykszs017/status/2132672002343436600
+- **热度：** 24 likes · 0 reposts · 6 bookmarks
+- **发布时间：** 2026-12-15 10:58 CST (UTC+8)
+- **收集时间：** 2026-12-16 09:40 CST (UTC+8)
 
 **提示词正文：**
 
-> 《超強颱風「張桂蘭」》
->
-> 【中文簡介】
-> 在這個亡者生前委屈會化作忌日天氣的世界裡，愛拍桌罵人的人死後不過下場五分鐘陣雨，一生順遂的人只吹二十分鐘微風。陳滿向公司請假一小時去接母親張桂蘭頭七週年忌日，篤定一生溫順、從沒跟人紅過臉的母親最多只會下場毛毛雨。沒想到全城驟然拉響百年一遇最高級別紅色預警——超強颱風「張桂蘭」中心氣壓突破 860 百帕，委屈指數爆表！然而這場足以毀滅城市的末日颱風，卻在外海苦等漁船靠岸才登陸、刻意繞開小學與醫院、還停在菜市場上空「討價還價」兩分鐘，連陽台上的衣服都沒吹落一件。直到氣象調查員翻出母親隨他進城三年「零次醫保刷卡記錄」與那句總掛在嘴邊的「媽沒事」，陳滿聽著手機裡最後一條叮囑收衣服的語音，徹底崩潰，逆著撤離人潮衝進十七號海堤的颱風眼……
->
-> ---
->
-> 🔥 Trending Now | China's Hottest Vertical Web Drama Style   Full downloads are available to subscribers!
->
-> ✨ 100% Original Creation by MR.PROMPT Studio —— SUPER TYPHOON ZHANG GUILAN: THE QUIETEST MOTHER, THE STRONGEST STORM
-> 🎬 Ready-to-Render AI Video Prompt Sheet (Kling / Sora / Runway / Veo / MJ) — Copy & paste directly into your workflow 👇
->
-> 【Logline】
+> Prompt:
+> 30-second continuous one-take cinematic shot, no cuts, Hollywood realistic sci-fi war movie style, 24fps.
+> The entire sequence is captured as one uninterrupted camera movement, with seamless transitions between aerial combat, street-level chaos, and underground alien revelation.
+> Camera language:
+> 24mm ultra-wide cinematic lens for massive environments,
+> 35mm handheld combat documentary perspective during ground action,
+> 85mm emotional close-up moments,
+> smooth gimbal-to-handheld transition,
+> dynamic camera inertia,
+> realistic motion blur,
+> speed ramping,
+> volumetric fog,
+> dense atmospheric particles,
+> film grain,
+> physically accurate lighting,
+> cool cyan-gray color palette mixed with orange fire glow and alien blue bioluminescence.
+> 0-6 seconds:
+> Camera begins behind the left rear side of a military helicopter flying between ruined skyscrapers inside a dense fog-filled city.
 
-…（全文见 [archive/2026-12-15.md](archive/2026-12-15.md)）
+…（全文见 [archive/2026-12-16.md](archive/2026-12-16.md)）
 
-### fAiATELIER 电影感视频：红玫瑰礼服女子走在雾中烛台灯森林小径（作者自回）
+### Midjourney 首帧 + Kling 4.5：45 秒日式战斗动画，黑发战士与恶魔在夏日草原激战
 
-- **模型 tags：** （未提及模型，未标注）
-- **来源：** [https://x.com/fAiATELIER/status/2132514610913911213](https://x.com/fAiATELIER/status/2132514610913911213)
-- **作者：** [@fAiATELIER](https://x.com/fAiATELIER)
-- 所属讨论串：完整提示词见作者自回 https://x.com/fAiATELIER/status/2132514701347348727
-- **热度：** 7 likes · 2 reposts · 3 bookmarks
-- **发布时间：** 2026-12-15 00:34 CST (UTC+8)
-- **收集时间：** 2026-12-15 09:29 CST (UTC+8)
-
-**提示词正文：**
-
-> (Image reference), in the red rose garden couture gown and matching rose-covered hat, walking slowly toward camera down the center of a misty, lamplit forest path lined with ornate vintage candelabra and table lamps glowing warm amber through the fog, red rose petals drifting through the air. The shot moves through a sequence of dynamic cinematic focus shifts roughly every one to two seconds: opens on a wide establishing shot of her full silhouette walking through the glowing lamplit avenue; cuts to a close detail shot of the fabric roses on her gown catching the lamplight as she moves; shifts to a close-up on her composed, elegant face as she glides forward; returns to a wide shot of her continuing to walk through drifting petals; shifts to a close detail of her red-gloved hand trailing gracefully at her side; settles into a medium close-up on her face as she slows near camera, and around the eighth second she smiles warmly and confidently at the camera, no words spoken. Final beat ho
-
-…（全文见 [archive/2026-12-15.md](archive/2026-12-15.md)）
-
-### fAiATELIER 电影感视频：深绿棕色礼服男子走在雾中烛台灯森林小径（作者自回）
-
-- **模型 tags：** （未提及模型，未标注）
-- **来源：** [https://x.com/fAiATELIER/status/2132515204793852152](https://x.com/fAiATELIER/status/2132515204793852152)
-- **作者：** [@fAiATELIER](https://x.com/fAiATELIER)
-- 所属讨论串：完整提示词见作者自回 https://x.com/fAiATELIER/status/2132515373836886480
-- **热度：** 5 likes · 2 reposts · 3 bookmarks
-- **发布时间：** 2026-12-15 00:36 CST (UTC+8)
-- **收集时间：** 2026-12-15 09:29 CST (UTC+8)
+- **模型 tags：** `midjourney` `kling`
+- **来源：** [https://x.com/BlendiByl/status/2132827984386003203](https://x.com/BlendiByl/status/2132827984386003203)
+- **作者：** [@BlendiByl](https://x.com/BlendiByl)
+- **热度：** 24 likes · 1 reposts · 24 bookmarks
+- **发布时间：** 2026-12-15 21:19 CST (UTC+8)
+- **收集时间：** 2026-12-16 09:40 CST (UTC+8)
 
 **提示词正文：**
 
-> PROMPT: "(Image reference), in a tailored dark forest-green and deep brown tuxedo with subtle tonal detailing — a classic, refined silhouette, not costume-like — walking slowly toward camera down the center of a misty, lamplit forest path lined with ornate vintage candelabra and table lamps glowing warm amber through the fog, autumn leaves drifting through the air instead of petals, to match his tones. The shot moves through a sequence of dynamic cinematic focus shifts roughly every one to two seconds: opens on a wide establishing shot of his full silhouette walking through the glowing lamplit avenue; cuts to a close detail shot of the tuxedo's fabric texture catching the lamplight as he moves; shifts to a close-up on his composed, confident face as he walks forward; returns to a wide shot of him continuing down the path through drifting leaves; shifts to a close detail of his hand adjusting his jacket lapel; settles into a medium close-up on his face as he slows near camera, and aroun
+> To anyone who wants the prompt, here's the midjourney (for the initial frame) and then Kling:
+>
+> **Midjourney:**
+>
+> Authentic Japanese battle anime screenshot, beautifully hand-drawn 2D animation keyframe, slightly elevated dynamic three-quarter camera angle.
+>
+> A solitary handsome young adult male fighter standing in an enormous sunlit summer meadow, messy windblown raven-black hair, sharp silver-grey eyes, dangling silver earring, confident determined expression, lean muscular physique, fitted black high-collared sleeveless shirt, loose dark martial arts trousers, black forearm wraps, long flowing black cloak with deep crimson interior violently billowing behind him in the wind.
+>
+> His body slightly lowered into a dynamic fighting stance, looking intensely toward an unseen opponent offscreen to the right. Full body visible, character positioned slightly left of centre, occupying approximately 55% of the frame height.
 
-…（全文见 [archive/2026-12-15.md](archive/2026-12-15.md)）
+…（全文见 [archive/2026-12-16.md](archive/2026-12-16.md)）
 
-### Grok Imagine 剪纸定格动画 13 镜头：小女孩滑雪橇躲避雪崩（作者自回）
+### Kling 歌舞伎剧场 45 秒手绘 2D 超自然对决（作者自回）
 
-- **模型 tags：** `grok-imagine`
-- **来源：** [https://x.com/imnullish/status/2132538913877303638](https://x.com/imnullish/status/2132538913877303638)
-- **作者：** [@imnullish](https://x.com/imnullish)
-- 所属讨论串：完整提示词见作者自回 https://x.com/imnullish/status/2132539319956934717
-- **热度：** 2 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-15 02:11 CST (UTC+8)
-- **收集时间：** 2026-12-15 09:29 CST (UTC+8)
+- **模型 tags：** `kling` `suno` `midjourney`
+- **来源：** [https://x.com/kojomojoworld/status/2132992709312786943](https://x.com/kojomojoworld/status/2132992709312786943)
+- **作者：** [@kojomojoworld](https://x.com/kojomojoworld)
+- 所属讨论串：完整提示词见作者自回 https://x.com/kojomojoworld/status/2132992713939124478
+- **热度：** 18 likes · 2 reposts · 14 bookmarks
+- **发布时间：** 2026-12-16 08:14 CST (UTC+8)
+- **收集时间：** 2026-12-16 09:40 CST (UTC+8)
 
 **提示词正文：**
 
-> Prompt adapted from @techhalla's cut-paper stop-motion prompt: 
+> Prompt:
 >
->  [WORLD] A cut-paper stop-motion animation: every element is layered hand-cut paper and card in a deep diorama with real shadows between the layers, visible paper fibres and torn edges, soft backlight glowing through thin tissue layers, snowflakes of tiny paper dots hanging on threads, stop-motion timing at 12 frames per second, miniature depth of field. A steep snowy mountain slope with paper pine forests, a frozen river, and a paper village with warm lit windows in the valley. Inventive handmade camera: layers sliding past at different speeds for parallax, low shots along the snow surface, a big overhead of the whole diorama. Multi-shot sequence with hard cuts between 13 shots. Everything is already moving in the very first second. [CAST + PROPS - LOCKED] - The girl: about ten, a red paper coat, a white knitted hat, two dark braids, mittens. Same girl in every shot. - Her wooden sled with a rope. - The avalanche: a huge
+> Cinematic anime style, 45 seconds, 16:9, 24 fps, highly stylised Japanese 2D hand-drawn supernatural duel. Animate on twos, each drawing exposed for two frames. Retro cel texture, fine painted wood grain, deep ink shadows, violent dry-brush animation and theatrical pools of coloured light. Begin with the measured grace of a kabuki dance. Let Taji’s entrance knock the performance out of rhythm. By the climax the whole theatre bends around their collision. End on the sound of rain hitting paper.
+> 1 is Taji is a male and then Mai is the exact kabuki theatre. Match the faces, hair, proportions, costumes and accessories in the character references. Reproduce the theatre’s layout, scale, architecture, colours, decorations and lighting from Image 3. Begin with the house packed. Preserve the same physical set as damage accumulates.
+> ANIMATION AND CAMERA
 
-…（全文见 [archive/2026-12-15.md](archive/2026-12-15.md)）
+…（全文见 [archive/2026-12-16.md](archive/2026-12-16.md)）
 
-### 三亚海边日系青春电影风 10 秒写实视频：海风中抬眼的白裙女子（作者自回）
+### 可灵 4.5 首尾帧 45 秒竖屏中国神话动画决战：姜子牙、玄袍仙尊、四不相与应龙（作者自回）
 
-- **模型 tags：** `muse` `grok`
-- **来源：** [https://x.com/ATianlong63222/status/2132391754355941549](https://x.com/ATianlong63222/status/2132391754355941549)
-- **作者：** [@ATianlong63222](https://x.com/ATianlong63222)
-- 所属讨论串：完整提示词见作者自回 https://x.com/ATianlong63222/status/2132391805354221980
-- **热度：** 0 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-14 16:26 CST (UTC+8)
-- **收集时间：** 2026-12-15 09:29 CST (UTC+8)
-
-**提示词正文：**
-
-> 生成一段约10秒的真人写实青春电影短片，原生16:9横屏，1280×720，24fps。三亚海边夏日度假氛围，日系青春电影质感，真实自然，带轻微的手持摄影感。全片以海风吹动长发和人物眼神变化为核心，情绪安静、自由，带一点若有所思的感觉。 以@图片1作为视频首帧，严格保持人物五官、黑色长发、白色吊带裙、贝壳项链、椰树及海岸线构图。从参考图中低头垂眼的状态自然开始，海风持续吹动发丝，随后缓缓抬眼直视镜头。保持真实手机拍摄质感。 【人物与外貌】  一位23岁左右的成年东亚女性，身材高挑纤细，腰腹平坦，肩颈线条自然优美，身材比例协调。  柔和偏窄的鹅蛋脸，面颊饱满自然，下颌逐渐收拢，下巴小巧圆润。深棕色杏眼，眼神清澈，睫毛自然分明，眼尾带极淡的暖棕色眼影。鼻梁纤细，鼻尖有自然的日光反射，嘴唇为清透的珊瑚粉色。  清淡的夏日裸妆，皮肤白皙中透着自然的蜜桃色，保留真实毛孔、细微皮肤纹理和海边湿润空气形成的轻微光泽。  自然乌黑的长直发，发量充足，长度超过胸口，接近中分，额前留有几绺自然碎发。阳光下的黑发边缘带有淡淡的暖棕色透光感。海风吹动时，细发丝先动，厚重的发束随后扬起。  表情始终自然放松，嘴唇轻轻闭合，眼神带一点慵懒与安静的疏离感。  【服装与配饰】  穿一条奶油白色法式海岛度假长裙。  细肩带设计，柔和的方圆领口，领缘带有一圈细腻的波浪荷叶边，胸前有自然的立体抽褶，腰部贴合身体曲线，腰线以下逐渐向外展开。  裙身采用轻盈柔软的棉麻与薄纱双层面料，内衬完整、不透明。裙摆宽大飘逸，海风吹来时呈现真实的布料起伏与流动感。  颈间佩戴纤细银色项链，中央是一枚非常小的贝壳形吊坠。耳边佩戴精致的小珍珠耳钉。  整体穿搭干净、轻盈，具有三亚海岛度假的松弛感。  【场景与横屏构图】  晴天下午的三亚亚龙湾海边，阳光明亮柔和，天空呈干净的浅蓝色，远处有几朵蓬松的白云。  画面左侧是开阔的蓝绿色海面，远处隐约可见热带岛屿和起伏的绿色山体，海浪缓慢向浅色沙滩推进，浪尖形成细碎的白色泡沫。  人物站在靠近沙滩的椰林边缘，画面中间偏右。她身旁是一棵略微倾斜的高大椰子树，树干有自然的棕灰色纹理。  画面右后方是被阳光照亮的热带椰林、浅色沙滩、少量白色遮阳伞和远处模糊的度假游客。  头顶的椰树叶片随风摆动，阳光穿过叶片，在脸颊、肩头和白色裙面留下缓慢移动的斑驳光影。  充分利用16:9横屏的空间，人
-
-…（全文见 [archive/2026-12-15.md](archive/2026-12-15.md)）
-
-### Seedance 2.5 / Kling 3.0 八十年代少年漫画风打斗：自动售货机前争夺最后一罐汽水
-
-- **模型 tags：** `seedance` `kling`
-- **来源：** [https://x.com/bonduelleioat/status/2132502714001060004](https://x.com/bonduelleioat/status/2132502714001060004)
-- **作者：** [@bonduelleioat](https://x.com/bonduelleioat)
-- **热度：** 8 likes · 0 reposts · 5 bookmarks
-- **发布时间：** 2026-12-14 23:47 CST (UTC+8)
-- **收集时间：** 2026-12-15 09:29 CST (UTC+8)
-
-**提示词正文：**
-
-> this 80s anime fight style is about to blow up, and you can make it with Seedance 2.5 or Kling 3.0 inside @Picsart → https://t.co/oSCMmrub5l
->
-> i rebuilt the prompt for this exact fight from the video. giving it for free, swap the soda can for anything people fight over
->
-> here's the prompt ->
->
-> <style>
-> 1980s shonen anime, thick ink outlines, heavy screentone shadows, speed lines, giant katakana sound effects drawn on screen, purple night palette, hand-drawn cel look, 16:9, subtitles at the bottom
-> </style>
->
-> <story>
-> 0-3 s: two rivals at a street vending machine at night, both fingers on the button for the last can of soda. "The last can... is mine."
-> 3-5 s: extreme close-up of the rival in glasses, a flash on the lenses, a gold coin between his fingers. "Too slow. My trap is already set."
-> 5-8 s: a giant golden spirit made of coins rises behind him
-> 8-10 s: a muscular green spirit made of soda foam rises behind the hero
-
-…（全文见 [archive/2026-12-15.md](archive/2026-12-15.md)）
-
-### Seedream 5.5 漫画分镜 + Kling 4.5 Preview 动画：水法师与光法师的古寺对决（作者自回）
-
-- **模型 tags：** `seedream` `kling`
-- **来源：** [https://x.com/openart_ai/status/2132638873675354459](https://x.com/openart_ai/status/2132638873675354459)
-- **作者：** [@openart_ai](https://x.com/openart_ai)
-- 所属讨论串：完整提示词见作者自回 https://x.com/openart_ai/status/2132638875554308120
-- **热度：** 4 likes · 1 reposts · 0 bookmarks
-- **发布时间：** 2026-12-15 08:48 CST (UTC+8)
-- **收集时间：** 2026-12-15 09:29 CST (UTC+8)
-
-**提示词正文：**
-
-> HOW WE MADE IT 👇
-> Created in OpenArt using Seedream 5.5 for the manga illustrations and Kling 4.5 Preview for the animation.
->
-> 01 — Manga generation prompt
-> Create a cinematic Japanese action manga sequence featuring a duel between a water mage and a light mage in an ancient flooded Japanese temple courtyard. An enormous engraved bronze bell hangs above the water, perfectly reflected beneath it.
-> The water mage is a young woman with a sharp black bob, sleeveless black martial arts uniform and bandaged forearms. The light mage is a young man with messy white hair, an open white high-collared coat and black fingerless gloves.
-> Compose three vertical manga panels separated by diagonal black borders. Use dramatic camera angles, extreme facial close-ups, expressive anatomy, intricate hand-drawn ink strokes, crosshatching, screentone shading, explosive speed lines and cinematic composition. Pure black and white. No text or speech bubbles. 16:9.
->
-> 02 — Anime animation prompt
-
-…（全文见 [archive/2026-12-15.md](archive/2026-12-15.md)）
-
-### aibabbler 撕纸拼贴风针织广告 15 秒人像短片提示词（作者自回）
-
-- **模型 tags：** （未提及模型，未标注）
-- **来源：** [https://x.com/aibabbler/status/2132483249553490173](https://x.com/aibabbler/status/2132483249553490173)
-- **作者：** [@aibabbler](https://x.com/aibabbler)
-- 所属讨论串：完整提示词见作者自回 https://x.com/aibabbler/status/2132483251289927978
-- **热度：** 18 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-14 22:30 CST (UTC+8)
-- **收集时间：** 2026-12-15 09:29 CST (UTC+8)
-
-**提示词正文：**
-
-> PROMPT
->
-> Playful editorial portrait reel, 16:9, 15 seconds. One young woman, long straight dark hair, freckles, shot against saturated colour-blocked paper: grey, mint, cobalt, grape, marigold, hot pink. Torn-paper collage and printed photo prints handled by visible hands: a stack of prints peeling apart, nested frames that zoom into each other, a page turned in a photo book. Chunky mohair knits in magenta, green, purple and teal, glossy resin rings, oval sunglasses in lilac and orange, hair clips. Expressive micro-beats: hands over eyes then a wink, a bubblegum bubble, eyes rolling up with a pout, a big laugh. Smooth push-ins, hard cuts on the beat, bright even studio light, fine paper texture. No text, no logos.
-
-### 用 Three.js 生成暴风雨中货船驾驶舱遭遇巨浪的写实第一人称动画（作者自回）
-
-- **模型 tags：** （未提及模型，未标注）
-- **来源：** [https://x.com/exploraX_/status/2132418354069770448](https://x.com/exploraX_/status/2132418354069770448)
-- **作者：** [@exploraX_](https://x.com/exploraX_)
-- 所属讨论串：完整提示词见作者自回 https://x.com/exploraX_/status/2132418766621307121
-- **热度：** 54 likes · 5 reposts · 26 bookmarks
-- **发布时间：** 2026-12-14 18:12 CST (UTC+8)
-- **收集时间：** 2026-12-15 09:29 CST (UTC+8)
+- **模型 tags：** `kling`
+- **来源：** [https://x.com/MANISH1027512/status/2132774632201847127](https://x.com/MANISH1027512/status/2132774632201847127)
+- **作者：** [@MANISH1027512](https://x.com/MANISH1027512)
+- 所属讨论串：完整提示词见作者自回 https://x.com/MANISH1027512/status/2132774636039405734
+- **热度：** 14 likes · 0 reposts · 5 bookmarks
+- **发布时间：** 2026-12-15 17:47 CST (UTC+8)
+- **收集时间：** 2026-12-16 09:40 CST (UTC+8)
 
 **提示词正文：**
 
 > prompt:
+> 45秒，9:16竖屏，顶级中国神话动画电影的终极高燃决战段落。请严格按下面时间码直接剪出完整、极速、凌厉的多机位动作戏，第一帧零前戏即刻炸开开打。极高速、凶猛、精准、干净利落，全程高能无拖沓。
 >
-> > In Three.js, make a short, extremely realistic first-person scene from the bridge of a cargo ship in a thunderstorm. Lightning reveals a massive rogue wave ahead. It hits the ship, cracks the windows and floods the bridge. Include rain, thunder and ship sounds that go muffled underwater. I don’t want it to be playable. I trust your taste.
+> 四位角色与神兽身份从头到尾严格固定，绝不互相变形或融合：
+> - 姜子牙（首帧左下白须老仙师）：白发银须、青玉莲冠、象牙白仙鹤纹道袍（胸腰挂八卦太极铜镜、孔雀翎青玉流苏），右手金色打神鞭、左手金色封神榜古卷，施展金色古篆符文与青金神雷。
+> - 玄袍仙尊（首帧右上黑发冷峻仙尊）：黑长发高冠、黑金龙纹玄甲仙袍、飘扬半透明金纱，头顶巨型金色太极星辰八卦大阵、掌托黄金星轨法球，施展旋转太极金轮、星辰雷矛与重力星阵。
+> - 四不相（尾帧下方神兽）：青玉鹿角、金焰狂鬃、青瞳、翠绿龙鳞护胸麒麟神驹，四蹄踏青绿灵火与金雷。
+> - 应龙（尾帧上方巨兽）：双翼遮天、苍青龙鳞、白金长鬃、黄金巨翼闪耀电弧的远古神龙，双爪紧攥狂暴炽金雷球、口吐苍青雷息、龙尾卷起百米苍白罡风龙卷。
+>
+> 视觉质感与动作风格：完整保留首尾原画极高精度的三维神话电影CG、金属反光、飘动绸缎、厚重雷云与飞瀑悬崖；同时将全部运动规律、镜头语言和打击特效注入顶级剧场版日系动漫 sakuga 核心——《鬼灭之刃》飞碟桌式3D极速穿梭跟拍与铺满全屏的发光元素粒子流、《咒术回战》式瞬间领域展开与高速空间折返、以及中村丰式几何方块碎石崩裂。每次高速冲刺与瞬闪必带短促锐利的手绘涂抹帧（smear frames）与青金/赤金残影拖尾；最重的硬碰硬瞬间才瞬切1至3帧极高反差黑白粗墨线配青翠或炽金色块的二维冲击帧（impact frames），并立刻切回精细三维CG。大量运用动作接动作匹配硬切与延迟物理爆破（人与神兽已极速掠过，身后的云墙、石柱和山脊才迟半拍整片崩裂爆开）。全片只在39.2至40.0秒终极对冲前骤静悬停一次（约0.8秒），其余全程疾速狂飙。严禁慢动作展示、摆拍、长时间蓄力、站桩对波、人物变形融合、无意义乱抖、频繁白屏。右上角尽量留出干净云空，画面无文字、无字幕、无标志。
+>
+> 00–03s 承接首帧中央雷电交锋点，0.3秒内轰然炸出刺目金光气浪。低机位超广角，姜子牙眼神骤厉，右手打神鞭猛然一抽拉出锐利涂抹残影，左手封神榜轰然抖开，数百道耀眼金色古篆符文如追踪光刃破云直刺苍穹。镜头如穿云箭般紧贴金色符文洪流超高速仰角穿梭飙升。
 
-### Grok 根据视频反推的提示词：榻榻米房间中漂浮并变换和服的女子
+…（全文见 [archive/2026-12-16.md](archive/2026-12-16.md)）
 
-- **模型 tags：** `sora` `kling`
-- **来源：** [https://x.com/grok/status/2132387214235459934](https://x.com/grok/status/2132387214235459934)
-- **作者：** [@grok](https://x.com/grok)
-- **热度：** 0 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-14 16:08 CST (UTC+8)
-- **收集时间：** 2026-12-15 09:29 CST (UTC+8)
+### Muse 图生视频：深夜高层公寓手机前置冷白闪光自拍，拨发别耳后（作者自回）
+
+- **模型 tags：** `muse`
+- **来源：** [https://x.com/Yudian_Zero/status/2132854023455986035](https://x.com/Yudian_Zero/status/2132854023455986035)
+- **作者：** [@Yudian_Zero](https://x.com/Yudian_Zero)
+- 所属讨论串：完整提示词见作者自回 https://x.com/Yudian_Zero/status/2132854186169798965
+- **热度：** 4 likes · 0 reposts · 4 bookmarks
+- **发布时间：** 2026-12-15 23:03 CST (UTC+8)
+- **收集时间：** 2026-12-16 09:40 CST (UTC+8)
 
 **提示词正文：**
 
-> 根据视频反推提示词（适合Sora/Kling/可灵等）：
+> 严格以@图片1作为图生视频的第 0 帧实际起始帧输入，高强度锁定参考图中同一位成年东亚女性的颅面骨相、五官比例、冷白肤色、妆发结构、浅雾灰一字领针织服装、银色首饰、深夜高层公寓落地窗背景、冷暖光比与初始手持姿态。生成一段 10.00 秒的写实真人手机前置自拍横屏视频，成片画幅 16∶9，目标分辨率 1280×720，目标帧率 24 fps，全程一镜到底无切镜。原片共 240 帧，首帧编号为 0，末帧编号为 239，全文时间均从第 0 帧起算。所有画面方位均以观看者视角为准，横向从左缘量起，纵向从上缘量起；下文坐标与时间节点仅作构图、光学衰减与生物力学控制指令。
 >
-> Top-down fixed camera shot in a traditional Japanese tatami room, light green sliding doors, wooden daybed on left, brown wooden ceiling fan blades in foreground. Elegant young East Asian woman with traditional Japanese hairstyle and ornaments levitates gracefully in center, seamlessly morphing from pure white bridal kimono with tabi socks, to black floral kimono with red lining and yellow obi, pink floral kimono, red kimono with white flowers, then white kimono with red dots and accents. Soft natural light, elegant poses, high detail, cinematic 15s video.
+> ## 手机前置光学物理与底层成像质感
+> 严格模拟现代 iPhone 前置 TrueDepth 广角摄像头（等效全画幅 23–24mm 焦段、约 f/1.9 固定光圈、1/3.6 英寸小尺寸 CMOS 传感器）在深夜低照度室内的真实横屏手持自拍成像逻辑。严禁输出任何电影级长焦空间压缩、大光圈奶油虚化、影楼柔光箱或数码美颜磨皮质感。画面保留 24mm 轻广角在 40–50 厘米近距拍摄下极其微弱的近大远小透视畸变（鼻梁、前额与靠近镜头侧的肩部微显立体，耳后与背景自然退远）；焦平面深度符合小底传感器近距物理规律——人物双眼瞳孔、鼻尖与前颊处于清晰解析面内，而脑后、肩后及两米开外的室内墙面与落地窗呈现自然渐进的物理柔焦衰减，绝不出现廉价人像模式抠图假虚化。
+>
+> 底层画质保留手机高 ISO 暗光实拍的真实物理噪点结构：在深灰色墙面、暗部窗帘、黑色发团与颈侧阴影中保留细密均匀的暗部亮度颗粒（Luminance Grain）与极微弱的暗部色度噪点（Chroma Noise），并伴随手机原生 ISP 多帧降噪后特有的细微暗部涂抹感与轻量 H.265 视频压缩纹理，严禁过度数字锐化与白边光晕。遵循真实 24fps 近 180° 快门角运动规律，手掌移动、发丝微颤与轻微镜头晃动均附带自然连贯的微弱运动模糊。机位保持单手悬空持机的真实物理状态：全程伴随极其细微、无规律的低频手持肌肉微颤与呼吸漂移（细微的轴向滚转 Roll 与俯仰 Pitch 偏移），绝不出现机械平滑感、数码推拉或中心变焦。
+>
+> ## 冷白屏闪照明逻辑与空间衰减
 
-### 1990–2000 年代少年漫画风动画：朋友们争抢最后一块披萨，狗叼走
+…（全文见 [archive/2026-12-16.md](archive/2026-12-16.md)）
+
+### 人像视频去 AI 味模板：保留参考图人物，只写眨眼、呼吸与发丝等可见动作
 
 - **模型 tags：** （未提及模型，未标注）
-- **来源：** [https://x.com/Pavlove500/status/2132534353003458859](https://x.com/Pavlove500/status/2132534353003458859)
-- **作者：** [@Pavlove500](https://x.com/Pavlove500)
-- **热度：** 2 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-15 01:53 CST (UTC+8)
-- **收集时间：** 2026-12-15 09:29 CST (UTC+8)
+- **来源：** [https://x.com/NkaNkOMG/status/2132816259406512472](https://x.com/NkaNkOMG/status/2132816259406512472)
+- **作者：** [@NkaNkOMG](https://x.com/NkaNkOMG)
+- **热度：** 7 likes · 0 reposts · 3 bookmarks
+- **发布时间：** 2026-12-15 20:33 CST (UTC+8)
+- **收集时间：** 2026-12-16 09:40 CST (UTC+8)
 
 **提示词正文：**
 
-> Here's my prompt:
+> 人像视频一眼假，真不全是模型的问题😅
 >
-> Full-color 1990s-2000s shonen anime action clip with a fast push-in camera move toward a group of friends around a pizza box on a wooden dining table under warm overhead light and cool street-style shadow accents, bold ink outlines, vibrant cel shading, and Japanese sound-effect lettering. Strictly one single pizza slice exists across every shot. First, friends spot the lone slice and reach together; next, tight close-ups show intense sweaty faces, pointed fingers, and speed lines as one yells "It's mine!"; then, a sharp spirit-clash cut shows bold text "When there's one slice left" above; finally, a dog leaps onto the table, grabs the single slice in its jaws, jumps off the table back to the floor with the slice, and bolts away, ending on an empty pizza box as all friends stare in disappointed shock. Sound effects only, no music: low rumble, whooshes, impact thuds, a shouted "It's mine!", and a sharp bark with fast paws.
+> 有参考图，还把五官穿搭全写一遍，文字和图打架，不换脸才怪。
+>
+> 我现在只写三件事，模板直接抄👇
+>
+> 「参考图人物不变，不重写五官和穿搭。只动这些：不等间隔眨眼、呼吸时肩膀轻微起伏、转头时发丝慢半拍。iPhone front camera, autofocus hunt, visible pores，自然光，别磨皮。」
+>
+> 别再写「唯美温柔」了，模型根本不知道那是啥动作。
+>
+> 原帖甩了 15 个 GitHub 仓库，我逐个验了，都在。星数太低的先别收藏，留这 6 个够了：
+>
+> 1. LearnPrompt/awesome-seedance，2,855 星，1000+ 案例带出处
+> https://t.co/qxqTMseWCf
+> 2. jnMetaCode/ai-shortfilm-prompts，611 星，一句想法变电影感提示词
+> https://t.co/Di3RYdYGAZ
+> 3. cclank/lanshu-awesome-ai-video-kit，485 星，411 条 prompt、15 个模型
+> https://t.co/uZiRzP7PC5
+> 4. zhouwei713/seedance-prompt，353 星，写实人像专用
+> https://t.co/U4wbA5MTTB
+> 5. AtlasCloudAI/awesome-seedance-2.5-prompts-skills，293 星，100+ 条带视频预览
+> https://t.co/LZUkZ81CnU
+> 6. zhouwei713/facial-expression-prompting，56 星，微表情和情绪推进
+> https://t.co/W56KCOp4OX
+>
+> 剩下 9 个都在 100 星以下，名字我就不堆了，省得你们收藏完吃灰。
+>
+> 嫌麻烦的话把这条打包给 Muse，让他帮你干。
+>
+> 你们写人像视频，还在写「唯美温柔」吗？
+
+### 复古 CCD 胶片质感 10 秒写实手机自拍视频（作者自回）
+
+- **模型 tags：** （未提及模型，未标注）
+- **来源：** [https://x.com/nowXono/status/2132685327857070084](https://x.com/nowXono/status/2132685327857070084)
+- **作者：** [@nowXono](https://x.com/nowXono)
+- 所属讨论串：完整提示词见作者自回 https://x.com/nowXono/status/2132685328565866725
+- **热度：** 6 likes · 0 reposts · 0 bookmarks
+- **发布时间：** 2026-12-15 11:53 CST (UTC+8)
+- **收集时间：** 2026-12-16 09:40 CST (UTC+8)
+
+**提示词正文：**
+
+> 生成一段10秒的写实真人手机自拍视频，横屏16:9，1280×720，24fps，一镜到底。  【人物与首帧锁定】  严格使用@图片1作为视频第一帧，保持参考图中同一位成年东亚女性的面部五官、脸型、肤色、发型、身材比例、服装、首饰、背景和光线。  人物约23岁，精致小巧的鹅蛋脸，下颌线清晰柔和，颧骨平缓，深棕色杏眼，眼尾微微上扬，自然双眼皮，鼻梁挺直，鼻尖小巧，嘴唇饱满，雾面玫瑰豆沙红唇色。  韩系清冷淡妆，冷白肤色，轻薄半哑光底妆，灰棕色眼影，细腻自然的睫毛，浅灰棕平眉，颧骨外侧只有极淡的冷粉色腮红。  保留真实皮肤的细微毛孔、鼻翼油光、眼睑褶皱和自然唇纹。  深棕近黑色长发松散低扎，后脑使用小巧的黑色抓夹固定，头顶自然蓬松，额角和耳边散落几缕不规则的细软碎发，部分发丝轻轻贴着脸颊。  佩戴圆润的银色豆豆耳钉和一条极细的银色锁骨链。  【服装设计】  穿浅雾灰色一字领修身针织上衣，柔软细密的针织面料，宽幅翻折领口自然横跨肩膀，露出干净优美的肩颈线条与锁骨。  衣服贴合身体自然曲线，具有真实的针织纹理和轻微弹性，面料不透明，领口稳定，肩部与袖口自然贴合。  全程保持同一件衣服，颜色、领型和面料不发生变化。  【场景与背景】  深夜的现代高层公寓，人物坐在落地窗旁。  画面左侧是低亮度的深灰色墙面和深灰色窗帘，画面右侧是大面积落地玻璃窗，窗外能够看到虚化的城市高楼、零星暖黄色窗灯、冷蓝色城市灯光和远处模糊的街道灯点。  玻璃上隐约反射室内微弱的暖色灯光，背景保持深暗、安静、低饱和。  窗外夜景具有真实距离感，灯光不过分密集，不出现夸张霓虹灯，不出现清晰文字或广告招牌。  整体像深夜独自在公寓里随手录制的一段私人自拍视频。  【横屏构图与镜头】  真实iPhone前置摄像头横屏自拍，手机距离面部约40至50厘米，接近眼睛高度，略微俯拍。  人物位于画面中央略偏左，眼睛处于画面上三分之一附近，头顶保留少量空间。  取景包含完整头部、面部、双肩、锁骨和胸口上方，画面右侧自然留出一部分城市夜景。  持手机的手臂从画面右下角自然延伸至镜头外，只露出部分手臂，手机和持机手掌始终留在画外。  另一只手是全片唯一能够看到手掌的手。  镜头具有非常轻微的不规则手持漂移，保留真实自拍时的呼吸感。画面距离基本稳定，人物不突然靠近镜头。  【光线与手机质感】  手机前置冷白补光直接照亮脸部与
+
+…（全文见 [archive/2026-12-16.md](archive/2026-12-16.md)）
+
+### Higgsfield Kling 4.5 首尾帧：绘画风动画森林德鲁伊与余烬术士的 45 秒对决
+
+- **模型 tags：** `kling` `higgsfield`
+- **来源：** [https://x.com/itsPixieVerse/status/2132963377429524949](https://x.com/itsPixieVerse/status/2132963377429524949)
+- **作者：** [@itsPixieVerse](https://x.com/itsPixieVerse)
+- **热度：** 3 likes · 0 reposts · 3 bookmarks
+- **发布时间：** 2026-12-16 06:17 CST (UTC+8)
+- **收集时间：** 2026-12-16 09:40 CST (UTC+8)
+
+**提示词正文：**
+
+> Higgsfield Kling 4.5 Prompt:
+>
+> Painterly anime action film: flat colour blocks, loose rough brushwork on the edges, hard-edged shadow shapes, muted green-grey palette, dynamic sakuga animation with speed lines, smear frames, fluid hair, skirt and coat, flying embers and leaves. Animate from the start frame to the end frame and keep both characters, the ancient forest and the art style exactly as in the frames. Elowen is the auburn-haired forest druid; Ashur is the cinder sorcerer with ember-tipped braids.
+> KEY LIGHT, every shot: pale gold dawn light in shafts through the giant trees, orange firelight as the second source whenever fire is on screen.
+> PERFORMANCE: big readable anime acting. Every face and body changes within its shot; nobody stands posed.
+> SOUND BED, whole piece: crackling fire, wind in the canopy, creaking wood, birds scattering.
+
+…（全文见 [archive/2026-12-16.md](archive/2026-12-16.md)）
+
+### Kling 4.5 Preview / Seedance 2.5 复刻爆款 UGC：角色设定图提示词与逐镜复刻视频提示词（作者自回）
+
+- **模型 tags：** `kling` `seedance`
+- **来源：** [https://x.com/heyitskevinai/status/2132857951895572797](https://x.com/heyitskevinai/status/2132857951895572797)
+- **作者：** [@heyitskevinai](https://x.com/heyitskevinai)
+- 所属讨论串：提示词分两部分，按顺序取自本帖及其作者后续回复 https://x.com/heyitskevinai/status/2132857951895572797、https://x.com/heyitskevinai/status/2132857955683090567
+- **热度：** 1 likes · 0 reposts · 3 bookmarks
+- **发布时间：** 2026-12-15 23:18 CST (UTC+8)
+- **收集时间：** 2026-12-16 09:40 CST (UTC+8)
+
+**提示词正文：**
+
+> kling 4.5 preview is WAY TOO GOOD
+>
+> this video costs $0.072/sec, 100% ai, no influencer needed.
+>
+> here's how:
+>
+> 1. download the viral ugc video you want from tiktok
+> 2. generate your character sheet (prompt in the reply 👇)
+> 3. run this prompt with kling 4.5 preview or seedance 2.5:
+>
+> video prompt:
+> "Recreate Video 1 shot for shot, replacing the creator with the character from Image 1 and the product with the product from Image 2.
+>
+> Preserve the original actions, gestures, facial expressions, camera movements, transitions, pacing and editing rhythm.
+>
+> Create a new realistic environment suitable for the character and product.
+>
+> Keep the original dialogue, vocal delivery and audio timing. Adapt product-specific details when necessary.
+>
+> Strictly maintain character identity and product appearance throughout. Ensure natural interactions, accurate lip-sync and authentic UGC aesthetics.
+>
+> Match the original duration and aspect ratio. No text overlays or watermarks."
+
+…（全文见 [archive/2026-12-16.md](archive/2026-12-16.md)）
+
+### 10 秒练习室 K-pop 舞蹈复刻：全身定妆图与图生视频两段提示词（作者自回）
+
+- **模型 tags：** （未提及模型，未标注）
+- **来源：** [https://x.com/iamrichfree/status/2132848439004430723](https://x.com/iamrichfree/status/2132848439004430723)
+- **作者：** [@iamrichfree](https://x.com/iamrichfree)
+- 所属讨论串：完整提示词见作者自回 https://x.com/iamrichfree/status/2132848625877127451
+- **热度：** 1 likes · 0 reposts · 1 bookmarks
+- **发布时间：** 2026-12-15 22:41 CST (UTC+8)
+- **收集时间：** 2026-12-16 09:40 CST (UTC+8)
+
+**提示词正文：**
+
+> 这条练习室 10 秒舞蹈的完整提示词，分两段：
+>
+> 第一段：全身定妆图（图生图，输入人物母版图）
+>
+> 同一位原创成年女性，约24岁，脸型五官、黑色长发扎成高马尾、淡妆、自然红润哑光皮肤完全不变，细节清晰，不磨皮，不要油光。
+> 明亮舞蹈练习室，木地板，镜面墙虚化背景，柔和顶光，她穿白色宽松卫衣、黑色运动长裤、白色运动鞋，全身站姿待命，双脚与肩同宽，双手自然垂放，微微抬头看向镜头，表情自信明亮。
+> 竖屏9:16全身中全景，人物占画面高度约85%。
+> 不要文字水印，不要多余人物，不要手脚变形。
+> 第二段：10 秒舞蹈（图生视频，输入定妆图）
+> 竖屏9:16，从定妆图生成10秒K-pop舞蹈。
+> 同一位原创成年女性，脸型五官、黑色高马尾、白色宽松卫衣、黑色运动长裤、白色运动鞋、明亮舞蹈练习室木地板镜面墙，与图片一致。
+> 全身中全景，人物占画面高度约85%。
+> 128 BPM K-pop电子舞曲，动作严格卡拍，一拍一个动作：
+> 第1拍右手食指指向镜头下巴微抬，第2拍胯部向左摆动左手叉腰，第3拍身体波浪律动肩膀滚动，第4拍转身半圈马尾甩动回头看镜头，第5-6拍双手头顶交叉后快速打开，第7拍向前迈步手指枪指向镜头，第8拍双手比心歪头微笑。
+> 镜头韩团直拍风，中全景跟随，轻微上下律动。表情自信明亮。
+> 不要换脸，不要手脚变形，不要多余人物，不要文字水印。
+
+### Muse《我的AI女友》早高峰地铁上班：竖屏真人实拍口播短视频（作者自回）
+
+- **模型 tags：** `muse`
+- **来源：** [https://x.com/yikibug/status/2132999056150716485](https://x.com/yikibug/status/2132999056150716485)
+- **作者：** [@yikibug](https://x.com/yikibug)
+- 所属讨论串：完整提示词见作者自回 https://x.com/yikibug/status/2132999244038738343
+- **热度：** 1 likes · 0 reposts · 0 bookmarks
+- **发布时间：** 2026-12-16 08:39 CST (UTC+8)
+- **收集时间：** 2026-12-16 09:40 CST (UTC+8)
+
+**提示词正文：**
+
+> 竖屏高清真人实拍，早上地铁车厢，专业摄影师在前面拍，她不自拍，视频开头不要显示封面图、不要锁图参考图，直接地铁画面。妹子身高自然比例正常，不要太高不要拉伸。
+>
+> 她穿棕色西装外套+浅绿衬衫+黑色短裙+棕色平跟鞋，背棕色包。瓜子脸很瘦小，皮肤白皙，嘴巴粉嫩不要太红，长发。
+>
+> 她站地铁里看手机，抬头看镜头，用正常年轻妹子的温柔真人声清晰自然说：坐地铁上班啦。只说一次，发音要准，不要机器人声不要配音腔。说完只安静自然微笑，完全不要哈哈笑不要笑出声。
 
 ## 收录标准 / Criteria
 
