@@ -8,26 +8,23 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 
 ## 今日热门模型 / Today's trending models
 
-统计仅来自 2026-12-18 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
+统计仅来自 2026-12-19 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
 
 | 模型 tag | 出现次数 |
 | --- | ---: |
-| [`kling`](#tag-kling) | 4 |
-| [`seedance`](#tag-seedance) | 3 |
-| [`grok-imagine`](#tag-grok-imagine) | 2 |
-| [`muse`](#tag-muse) | 2 |
-| [`chatgpt`](#tag-chatgpt) | 1 |
-| [`gpt-image`](#tag-gpt-image) | 1 |
-| [`midjourney`](#tag-midjourney) | 1 |
-| [`pixverse`](#tag-pixverse) | 1 |
-| [`suno`](#tag-suno) | 1 |
-| [`wan`](#tag-wan) | 1 |
-
+| [`muse`](#tag-muse) | 5 |
+| [`kling`](#tag-kling) | 3 |
+| [`seedance`](#tag-seedance) | 2 |
+| [`grok-imagine`](#tag-grok-imagine) | 1 |
+| [`higgsfield`](#tag-higgsfield) | 1 |
 
 ## 按模型浏览 / Browse by tag
 
 ### <a id="tag-kling"></a>`kling`
 
+- [Kling 4.5 Preview：月伊布对战喷火龙首帧延续战斗动作视频提示词](https://x.com/Mayz1169/status/2133794583788331431) — @Mayz1169 · 66 likes · 0 reposts · 33 bookmarks
+- [Seedance 2.6 / Kling 4.5 Preview：日式手绘 2D 热血运动番 18 秒无对白动作提示词](https://x.com/itsPolloAI/status/2133935162119561501) — @itsPolloAI · 13 likes · 0 reposts · 4 bookmarks
+- [Kling 4.5：手持伪纪录片式恐怖惊悚图生视频提示词](https://x.com/wilfredlee/status/2133943350877364592) — @wilfredlee · 8 likes · 0 reposts · 4 bookmarks
 - [Kling 4.5 单图首帧 + 动作提示词：暴雨天台鸣人 vs 一护 10 秒热血动漫打斗](https://x.com/0xForce_/status/2133391146415989115) — @0xForce_ · 24 likes · 2 reposts · 6 bookmarks
 - [GPT-6.3 Astra × Kling 4.5：黑白漫画页转 31 秒彩色动漫打斗预告导演提示词](https://x.com/ghosstty_/status/2133692019255939300) — @ghosstty_ · 3 likes · 1 reposts · 5 bookmarks
 - [六大模型纯文生视频横评完整提示词（爆炒颠锅口型同步 / 180° 屋顶动漫格斗等）](https://x.com/AI_with_Antonio/status/2133468180647424160) — @AI_with_Antonio · 5 likes · 0 reposts · 1 bookmarks
@@ -97,6 +94,7 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 
 ### <a id="tag-grok-imagine"></a>`grok-imagine`
 
+- [Grok Imagine：《The Perfect Candidate》拟人化蟒蛇面试 3D 动画图文一体化视频提示词](https://x.com/DavidLi36143625/status/2133919601650184514) — @DavidLi36143625 · 1 likes · 0 reposts · 1 bookmarks
 - [Grok Imagine × Suno V6.1：《小狐狸的圣诞旅程》多镜头视频与配乐完整提示词](https://x.com/DavidLi36143625/status/2133522900938629562) — @DavidLi36143625 · 1 likes · 0 reposts · 1 bookmarks
 - [Grok Imagine：《星道竞速》双城之战厚涂 3D 风格红熊猫空中轨道短片提示词](https://x.com/DavidLi36143625/status/2133426712822325593) — @DavidLi36143625 · 1 likes · 0 reposts · 1 bookmarks
 - [Grok Imagine 剪纸定格动画 13 镜头：小女孩滑雪橇躲避雪崩（作者自回）](https://x.com/imnullish/status/2132538913877303638) — @imnullish · 2 likes · 0 reposts · 0 bookmarks
@@ -146,6 +144,8 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 
 ### <a id="tag-seedance"></a>`seedance`
 
+- [Seedance 2.6 / Muse Video 2：美式高预算恋爱真人秀搞笑花絮 20 秒原生音画提示词](https://x.com/itsPolloAI/status/2133985655042834645) — @itsPolloAI · 12 likes · 0 reposts · 5 bookmarks
+- [Seedance 2.6 / Kling 4.5 Preview：日式手绘 2D 热血运动番 18 秒无对白动作提示词](https://x.com/itsPolloAI/status/2133935162119561501) — @itsPolloAI · 13 likes · 0 reposts · 4 bookmarks
 - [Seedance 2.5 + GPT Image 2.6：浣熊飙车躲避直升机与坦克追击的 3D 动画分镜提示词](https://x.com/_YasirNFT/status/2133459726054625317) — @_YasirNFT · 32 likes · 9 reposts · 9 bookmarks
 - [六大模型纯文生视频横评完整提示词（爆炒颠锅口型同步 / 180° 屋顶动漫格斗等）](https://x.com/AI_with_Antonio/status/2133468180647424160) — @AI_with_Antonio · 5 likes · 0 reposts · 1 bookmarks
 - [Seedance 2.5：18 秒三段式 3D 灰模预览（Previs）转漫画风格实拍视频提示词](https://x.com/insmind_com/status/2133555620586705323) — @insmind_com · 0 likes · 0 reposts · 0 bookmarks
@@ -245,6 +245,11 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 
 ### <a id="tag-muse"></a>`muse`
 
+- [Muse Video 2（Higgsfield）：将人物角色卡无缝植入 1983 年洛杉矶夜街历史影像一镜到底提示词](https://x.com/maxescu/status/2133841979343802608) — @maxescu · 297 likes · 0 reposts · 221 bookmarks
+- [Muse Video 2：1990 年代像素格斗游戏风格机器人对决视频提示词](https://x.com/Ror_Fly/status/2133925841377669214) — @Ror_Fly · 37 likes · 0 reposts · 17 bookmarks
+- [Muse Video 2：《辛普森一家》片头风格混搭《杰斐逊一家》含主题曲视频提示词](https://x.com/JasonRink/status/2133741427662442748) — @JasonRink · 30 likes · 0 reposts · 7 bookmarks
+- [Seedance 2.6 / Muse Video 2：美式高预算恋爱真人秀搞笑花絮 20 秒原生音画提示词](https://x.com/itsPolloAI/status/2133985655042834645) — @itsPolloAI · 12 likes · 0 reposts · 5 bookmarks
+- [Muse Video 2：黑白手绘漫画无缝过渡至实拍夜空巨兽屋顶转场视频提示词](https://x.com/Kiber_Alla/status/2133902108545941873) — @Kiber_Alla · 9 likes · 0 reposts · 1 bookmarks
 - [六大模型纯文生视频横评完整提示词（爆炒颠锅口型同步 / 180° 屋顶动漫格斗等）](https://x.com/AI_with_Antonio/status/2133468180647424160) — @AI_with_Antonio · 5 likes · 0 reposts · 1 bookmarks
 - [Muse Video 2：练功房武术演员一镜到底连续出拳扫腿腾空侧踢一致性测试提示词](https://x.com/ichardrv/status/2133404075840680191) — @ichardrv · 2 likes · 1 reposts · 1 bookmarks
 - [让 Muse 研究 15 个人像视频开源项目并整理成专属人像视频 Skill 的提示词](https://x.com/lwssfxhj/status/2132738881967759659) — @lwssfxhj · 216 likes · 15 reposts · 316 bookmarks
@@ -452,6 +457,7 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 - [PixVerse V7 30 秒一镜到底好莱坞风外星入侵科幻短片（作者自回）](https://x.com/ykszs017/status/2132671613481152697) — @ykszs017 · 24 likes · 0 reposts · 6 bookmarks
 ### <a id="tag-higgsfield"></a>`higgsfield`
 
+- [Muse Video 2（Higgsfield）：将人物角色卡无缝植入 1983 年洛杉矶夜街历史影像一镜到底提示词](https://x.com/maxescu/status/2133841979343802608) — @maxescu · 297 likes · 0 reposts · 221 bookmarks
 - [Kling 4.5 Preview 30 秒手绘 2D 动画对决：念力少女与点物成沙的法师（作者自回，含英文原提示词与中文说明）](https://x.com/chigua8888ai/status/2133165305426001960) — @chigua8888ai · 2 likes · 0 reposts · 0 bookmarks
 - [Higgsfield Kling 4.5 首尾帧：绘画风动画森林德鲁伊与余烬术士的 45 秒对决](https://x.com/itsPixieVerse/status/2132963377429524949) — @itsPixieVerse · 3 likes · 0 reposts · 3 bookmarks
 ### 未标注模型
@@ -486,6 +492,7 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 
 ## 最新收集 / Latest collection
 
+- **[2026-12-19](archive/2026-12-19.md)** — 9 条
 - **[2026-12-18](archive/2026-12-18.md)** — 9 条
 - **[2026-12-17](archive/2026-12-17.md)** — 18 条
 - **[2026-12-16](archive/2026-12-16.md)** — 15 条
@@ -509,243 +516,177 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 - **[2026-11-28](archive/2026-11-28.md)** — 10 条
 - **[2026-11-27](archive/2026-11-27.md)** — 2 条
 
-### 2026-12-18 精选
+### 2026-12-19 精选
 
-完整正文、热度数字与原帖链接见 [archive/2026-12-18.md](archive/2026-12-18.md)。下方长提示词只展示节选。
+完整正文、热度数字与原帖链接见 [archive/2026-12-19.md](archive/2026-12-19.md)。下方长提示词只展示节选。
 
-本日共收录 9 条完整视频与分镜提示词，覆盖 Seedance 2.5、Kling 4.5、Muse Video 2、Grok Imagine 等热门模型的多镜头连续打斗、Previs 实拍化与动漫预告工作流。
+本日共收录 9 条完整视频提示词（含作者自回补全），以 Muse Video 2、Kling 4.5、Seedance 2.6 与 Grok Imagine 为主，涵盖历史影像植入、2D 运动番、真人秀原生音画与漫改实拍转场等题材。
 
-### Seedance 2.5 + GPT Image 2.6：浣熊飙车躲避直升机与坦克追击的 3D 动画分镜提示词
+### Muse Video 2（Higgsfield）：将人物角色卡无缝植入 1983 年洛杉矶夜街历史影像一镜到底提示词
 
-- **模型 tags：** `seedance` `gpt-image`
-- **来源：** [https://x.com/_YasirNFT/status/2133459726054625317](https://x.com/_YasirNFT/status/2133459726054625317)
-- **作者：** [@_YasirNFT](https://x.com/_YasirNFT)
-- 所属讨论串：完整提示词见作者连续自回 https://x.com/_YasirNFT/status/2133460192264134738、https://x.com/_YasirNFT/status/2133460198400364782
-- **热度：** 32 likes · 9 reposts · 9 bookmarks
-- **发布时间：** 2026-12-17 15:10 CST (UTC+8)
-- **收集时间：** 2026-12-18 09:30 CST (UTC+8)
+- **模型 tags：** `muse` `higgsfield`
+- **来源：** [https://x.com/maxescu/status/2133841979343802608](https://x.com/maxescu/status/2133841979343802608)
+- **作者：** [@maxescu](https://x.com/maxescu)
+- 所属讨论串：完整提示词见作者自回 https://x.com/maxescu/status/2133841985412661506
+- **热度：** 297 likes · 0 reposts · 221 bookmarks
+- **发布时间：** 2026-12-18 16:29 CST (UTC+8)
+- **收集时间：** 2026-12-19 09:28 CST (UTC+8)
 
 **提示词正文：**
 
-> [STYLE]
+> Made in Higgsfield @higgsfield_ai with Muse Video 2
 >
-> Premium stylized 3D animated feature-film look, matching the references.
+> PROMPT:
 >
-> [REFERENCES]
->
-> The soldier. The tank. The helicopter. The location. The car. The car interior. The raccoon. The friend.
->
-> [CONTINUITY]
->
-> Same golden-hour light, same characters and outfits in every shot. No fades, no dissolves, no black screens.
->
-> All exterior shots take place on the highway (image4). The raccoon is always in the driver's seat on the car's left side, and the friend is always in the passenger seat. In dashboard-front shots, the raccoon is on the right of frame and the friend on the left. The soldier is the helicopter's pilot, alone in the cockpit, and holds the loudspeaker mic in one hand.
->
-> Outfits never change. Cast: the raccoon, the friend and the soldier. The tank has no visible crew. No pedestrians. No other vehicles. The red car stays pristine and undamaged to the end, only dusty after the smoke. All explosions are cartoon-style, with no injuries.
+> [Image 1] is a character sheet of Alex: use it only for his face, body and clothes (white T-shirt, black jeans, white trainers). Generate one continuous shot of October 1983, on a night street in Los Angeles, when Michael Jackson, in his red leather jacket, filmed the zombie dance of the Thriller music video, with Alex dancing the routine in the line of zombies right behind him. From the POV of an onlooker standing behind the film crew. Using shaky zoom and autofocus to lock in on the moment.
 
-…（全文见 [archive/2026-12-18.md](archive/2026-12-18.md)）
-
-### Kling 4.5 单图首帧 + 动作提示词：暴雨天台鸣人 vs 一护 10 秒热血动漫打斗
+### Kling 4.5 Preview：月伊布对战喷火龙首帧延续战斗动作视频提示词
 
 - **模型 tags：** `kling`
-- **来源：** [https://x.com/0xForce_/status/2133391146415989115](https://x.com/0xForce_/status/2133391146415989115)
-- **作者：** [@0xForce_](https://x.com/0xForce_)
-- **热度：** 24 likes · 2 reposts · 6 bookmarks
-- **发布时间：** 2026-12-17 10:37 CST (UTC+8)
-- **收集时间：** 2026-12-18 09:30 CST (UTC+8)
+- **来源：** [https://x.com/Mayz1169/status/2133794583788331431](https://x.com/Mayz1169/status/2133794583788331431)
+- **作者：** [@Mayz1169](https://x.com/Mayz1169)
+- 所属讨论串：完整提示词见作者自回 https://x.com/Mayz1169/status/2133794997623259362
+- **热度：** 66 likes · 0 reposts · 33 bookmarks
+- **发布时间：** 2026-12-18 13:20 CST (UTC+8)
+- **收集时间：** 2026-12-19 09:28 CST (UTC+8)
 
 **提示词正文：**
 
-> F***K YEAH.
+> here's my prompt:
 >
-> KLING 4.5 JUST K*LLED ANIMATION.
+> Continue strictly from the exact moment shown in the input image. Umbreon is pushing off the ice in the lower left, while Charizard is already diving from the upper right with its mouth open. Immediately after the first frame, send shattered ice flying toward the camera and continue the clash along their established directions of motion. No opening title, frozen character showcase, introductory pause, or transition.
 >
-> I made a 10-second Naruto vs Ichigo fight scene with AI, using one image and one prompt.
->
-> Here's the exact workflow 👇
->
-> STEP 1: Generate the first frame
->
-> Image prompt:
->
-> Epic anime key visual, ultra-wide cinematic 16:9 shot of a shattered concrete rooftop at night in a violent storm, high-budget anime movie quality, sharp detailed linework, rich color grading. On the left, a blond spiky-haired ninja with whisker marks in an orange and black jacket and a forehead protector (Naruto Uzumaki), kunai in reverse grip, blue chakra flickering around his fists. On the right, an orange-haired swordsman in a black shihakusho holding a huge black cleaver-like sword (Ichigo Kurosaki) on his shoulder, red-black spiritual pressure swirling around him. They face each other 20 meters apart, both small in frame with a lot of empty rooftop around them. Raindrops are frozen mid-air in the space between them, glowing blue on the left and red on the right where
 
-…（全文见 [archive/2026-12-18.md](archive/2026-12-18.md)）
+…（全文见 [archive/2026-12-19.md](archive/2026-12-19.md)）
 
-### GPT-6.3 Astra × Kling 4.5：黑白漫画页转 31 秒彩色动漫打斗预告导演提示词
-
-- **模型 tags：** `kling` `chatgpt`
-- **来源：** [https://x.com/ghosstty_/status/2133692019255939300](https://x.com/ghosstty_/status/2133692019255939300)
-- **作者：** [@ghosstty_](https://x.com/ghosstty_)
-- 所属讨论串：完整提示词见作者自回 https://x.com/ghosstty_/status/2133692398769234287
-- **热度：** 3 likes · 1 reposts · 5 bookmarks
-- **发布时间：** 2026-12-18 06:33 CST (UTC+8)
-- **收集时间：** 2026-12-18 09:30 CST (UTC+8)
-
-**提示词正文：**
-
-> You are the director of a 31 second anime fight trailer made with an image model and Kling 4.5. Black and white manga page in, full color anime out. Write everything I need, ready to paste.
->
-> THE CONCEPT
-> Tiny girl. Giant axe. Stone monster.
-> An original heroine: a small girl in a red tracksuit with long black twin tails, calm amber eyes, and a battle axe twice her height with a pale steel blade. An original stone giant: grey rock skin with ridges on its back, a huge underbite with square teeth, fists the size of a car. The arena: a running stadium with a red track standing alone in the middle of a golden wheat field, late afternoon, pale hazy sky.
->
-> THE SHOT LIST (13 shots, exact timing)
-> 1. 0-1s: extreme low angle on the red track lines, golden light, the giant a tiny shape on the horizon.
-> 2. 1-2s: wide, she sprints through the tall wheat toward the giant, axe on her shoulder.
-> 3. 2-4s: tracking shot, she runs up the giant's arm and shoulder like a ramp and launches into the air.
-
-…（全文见 [archive/2026-12-18.md](archive/2026-12-18.md)）
-
-### 六大模型纯文生视频横评完整提示词（爆炒颠锅口型同步 / 180° 屋顶动漫格斗等）
-
-- **模型 tags：** `seedance` `kling` `pixverse` `wan` `muse`
-- **来源：** [https://x.com/AI_with_Antonio/status/2133468180647424160](https://x.com/AI_with_Antonio/status/2133468180647424160)
-- **作者：** [@AI_with_Antonio](https://x.com/AI_with_Antonio)
-- **热度：** 5 likes · 0 reposts · 1 bookmarks
-- **发布时间：** 2026-12-17 15:43 CST (UTC+8)
-- **收集时间：** 2026-12-18 09:30 CST (UTC+8)
-
-**提示词正文：**
-
-> Full breakdown + exact text-only prompts (bookmark to test these yourself) 🔖
->
-> TIMESTAMPS
-> 0:00 — 6-Model Synchronized Hook
-> 0:03 — Test 1: Daylight Realism & Lip-Sync ("The Wok Toss")
->   • 0:03 Seedance 2.5
->   • 0:09 Kling 4.5
->   • 0:15 PixVerse V7
->   • 0:20 MAGI-2
->   • 0:26 HappyWan
->   • 0:32 Muse 2
-> 0:38 — Test 2: Anime Physics & 180° Camera ("Skyline Parry")
->   • 0:39 Seedance 2.5
->   • 0:45 Kling 4.5
->   • 0:51 PixVerse V7
->   • 0:57 MAGI-2
->   • 1:03 HappyWan
->   • 1:09 Muse 2
->
-> WHAT SURPRISED ME MOST
-> • Every single model delivered both spoken lines intelligibly with native audio.
-> • Kling 4.5 had the most natural wok-flame realism, while Muse 2 pushed the boldest low-angle camera choreography in Test 2.
-> • MAGI-2 followed fine prompt details better than expected—keeping the gas burner dial-down and the exact cyan inlay on the curved blade.
->
-> ---
->
-> PROMPT 1 — DAYLIGHT PHOTOREALISM ("THE WOK TOSS")
->
-> 6s, 16:9, ARRI Alexa 35 40mm daylight cinema realism, raw diegetic audio (no music).
-
-…（全文见 [archive/2026-12-18.md](archive/2026-12-18.md)）
-
-### Muse Video 2：练功房武术演员一镜到底连续出拳扫腿腾空侧踢一致性测试提示词
+### Muse Video 2：1990 年代像素格斗游戏风格机器人对决视频提示词
 
 - **模型 tags：** `muse`
-- **来源：** [https://x.com/ichardrv/status/2133404075840680191](https://x.com/ichardrv/status/2133404075840680191)
-- **作者：** [@ichardrv](https://x.com/ichardrv)
-- 所属讨论串：完整提示词见作者自回 https://x.com/ichardrv/status/2133404080030859512
-- **热度：** 2 likes · 1 reposts · 1 bookmarks
-- **发布时间：** 2026-12-17 11:29 CST (UTC+8)
-- **收集时间：** 2026-12-18 09:30 CST (UTC+8)
+- **来源：** [https://x.com/Ror_Fly/status/2133925841377669214](https://x.com/Ror_Fly/status/2133925841377669214)
+- **作者：** [@Ror_Fly](https://x.com/Ror_Fly)
+- **热度：** 37 likes · 0 reposts · 17 bookmarks
+- **发布时间：** 2026-12-18 22:02 CST (UTC+8)
+- **收集时间：** 2026-12-19 09:28 CST (UTC+8)
 
 **提示词正文：**
 
-> 一个穿深色练功服的年轻武术演员在空旷的练功房里，一个连续镜头不切镜：先快速出拳组合，接着转身扫腿，然后腾空侧踢，最后落地收势站定。镜头缓慢横移跟随，全身始终在画面内。人物面孔、服装、发型全程保持一致，不要变脸，不要多出手脚，不要镜头推近裁切身体。
+> So Muse 2 is basically Sora 2? 
+>
+> Grokbot vs. Muse Bot.
+>
+> I let Muse choose the winner...
+>
+> PROMPT:
+> 1990s sprite style fighter video game battle between the bots. make it nostalgic and chaotic https://t.co/nHC8jQi2BS
 
-### Midjourney 首帧 + Kling 4.5：暗黑奇幻吸血鬼领主与恶魔大战完整动画分镜与音效提示词
+### Muse Video 2：《辛普森一家》片头风格混搭《杰斐逊一家》含主题曲视频提示词
 
-- **模型 tags：** `kling` `midjourney`
-- **来源：** [https://x.com/BlendiByl/status/2133663733239128297](https://x.com/BlendiByl/status/2133663733239128297)
-- **作者：** [@BlendiByl](https://x.com/BlendiByl)
-- **热度：** 2 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-18 04:40 CST (UTC+8)
-- **收集时间：** 2026-12-18 09:30 CST (UTC+8)
+- **模型 tags：** `muse`
+- **来源：** [https://x.com/JasonRink/status/2133741427662442748](https://x.com/JasonRink/status/2133741427662442748)
+- **作者：** [@JasonRink](https://x.com/JasonRink)
+- **热度：** 30 likes · 0 reposts · 7 bookmarks
+- **发布时间：** 2026-12-18 09:49 CST (UTC+8)
+- **收集时间：** 2026-12-19 09:28 CST (UTC+8)
 
 **提示词正文：**
 
-> MIDJOURNEY (Starting Frame):
+> Ok so Muse Video 2 is basically just Sora 2 reincarnated. 
 >
-> Authentic Japanese dark fantasy battle anime screenshot, beautifully hand-drawn 2D animation keyframe, cinematic slightly low three-quarter camera angle.
+> It's a lazy prompters dream!
 >
-> An extraordinarily handsome aristocratic vampire lord standing alone in the enormous ruined throne hall of an ancient gothic castle at midnight. Tall, lean muscular physique, elegant angular masculine facial features, immaculate pale porcelain skin, long flowing raven-black hair loosely swept backwards with individual strands falling across his face, piercing luminous crimson eyes, a subtle arrogant smirk revealing two sharp white vampire fangs, small dangling ruby earrings. He wears an exquisitely tailored black Victorian military coat with intricate antique gold embroidery, a partially unbuttoned white silk shirt, fitted black trousers, black leather gloves and an enormous flowing black cape with a luxurious blood-red interior violently billowing behind him.
+> PROMPT: The introduction sequence to The Simpsons, but instead of the Simpsons, it's the Jeffersons from the tv show The Jeffersons. Should have an intro jingle/song. https://t.co/zF5DyYbxBU
 
-…（全文见 [archive/2026-12-18.md](archive/2026-12-18.md)）
+### Seedance 2.6 / Muse Video 2：美式高预算恋爱真人秀搞笑花絮 20 秒原生音画提示词
 
-### Grok Imagine × Suno V6.1：《小狐狸的圣诞旅程》多镜头视频与配乐完整提示词
-
-- **模型 tags：** `grok-imagine` `suno`
-- **来源：** [https://x.com/DavidLi36143625/status/2133522900938629562](https://x.com/DavidLi36143625/status/2133522900938629562)
-- **作者：** [@DavidLi36143625](https://x.com/DavidLi36143625)
-- **热度：** 1 likes · 0 reposts · 1 bookmarks
-- **发布时间：** 2026-12-17 19:21 CST (UTC+8)
-- **收集时间：** 2026-12-18 09:30 CST (UTC+8)
+- **模型 tags：** `seedance` `muse`
+- **来源：** [https://x.com/itsPolloAI/status/2133985655042834645](https://x.com/itsPolloAI/status/2133985655042834645)
+- **作者：** [@itsPolloAI](https://x.com/itsPolloAI)
+- 所属讨论串：完整提示词见作者自回 https://x.com/itsPolloAI/status/2133985656305283336
+- **热度：** 12 likes · 0 reposts · 5 bookmarks
+- **发布时间：** 2026-12-19 02:00 CST (UTC+8)
+- **收集时间：** 2026-12-19 09:28 CST (UTC+8)
 
 **提示词正文：**
 
-> Video created with @Grok @Imagine
-> #GrokImaginePromptShare
+> The exact prompt we used for both models 👇
+> A 20-second funny outtake from a fictional high-budget American dating reality show. Native sync sound, natural American English. Cast three exceptionally attractive, distinct adults with real skin texture, expressive eyes, candid body language. Keep faces, outfits and voices consistent. Bright Mediterranean villa, palms and turquoise infinity pool. Crisp broadcast multicam, natural daylight, quick observational cuts, no glamour slow motion or ad look. No narration or dialogue subtitles.
 >
-> ## Title
-> A Fox's Christmas Journey
->
-> ## MUSIC PROMPT (Suno V6.1)
-> Title: Starlight in the Snow Village
-> Style: Orchestral Christmas instrumental, joyful sleigh bells, sparkling celesta, warm strings, playful pizzicato woodwinds, cozy festive brass, upbeat holiday joy, no lyrics
-> Duration: 60s
->
-> --
->
-> ## Image Prompt (Image 1, 1:1)
-> A 3D-rendered anthropomorphic red fox standing upright in a snowy cobblestone village at dusk, wearing a tailored red wool winter coat, a green-and-white striped knitted scarf, and small brown leather boots, holding a brass lantern outward in his right paw, snow-laden pine trees and softly glowing cottage windows behind him, gentle snowfall, medium-wide shot, warm-cool twilight lighting, 3D animation style, 1:1
->
-> ## Image Prompt (Image 2, 1:1)
 
-…（全文见 [archive/2026-12-18.md](archive/2026-12-18.md)）
+…（全文见 [archive/2026-12-19.md](archive/2026-12-19.md)）
 
-### Grok Imagine：《星道竞速》双城之战厚涂 3D 风格红熊猫空中轨道短片提示词
+### Seedance 2.6 / Kling 4.5 Preview：日式手绘 2D 热血运动番 18 秒无对白动作提示词
+
+- **模型 tags：** `seedance` `kling`
+- **来源：** [https://x.com/itsPolloAI/status/2133935162119561501](https://x.com/itsPolloAI/status/2133935162119561501)
+- **作者：** [@itsPolloAI](https://x.com/itsPolloAI)
+- 所属讨论串：完整提示词见作者自回 https://x.com/itsPolloAI/status/2133935165944775088
+- **热度：** 13 likes · 0 reposts · 4 bookmarks
+- **发布时间：** 2026-12-18 22:39 CST (UTC+8)
+- **收集时间：** 2026-12-19 09:28 CST (UTC+8)
+
+**提示词正文：**
+
+> The exact prompt we used for both models:
+> Original hand-drawn 2D Japanese sports animation, loose scratchy ink contours, flat graphic cel shadows, textured painted backgrounds, bold color blocking. Animate from frame one. No opening establishing shot, no titles or dialogue. Use extreme wide-angle foreshortening, brief hand-drawn smear poses at peak speed and crisp readable silhouettes. Hard cuts on movement. No 3D rendering, text, logos or slow intro.
+>
+> 0–2s: On the FIRST FRAME a wooden bat is already crushing a baseball in extreme close-up. CRACK! A two-frame black ink impact burst. The ball springs off the bat toward deep center field in blazing afternoon sun.
+>
+
+…（全文见 [archive/2026-12-19.md](archive/2026-12-19.md)）
+
+### Muse Video 2：黑白手绘漫画无缝过渡至实拍夜空巨兽屋顶转场视频提示词
+
+- **模型 tags：** `muse`
+- **来源：** [https://x.com/Kiber_Alla/status/2133902108545941873](https://x.com/Kiber_Alla/status/2133902108545941873)
+- **作者：** [@Kiber_Alla](https://x.com/Kiber_Alla)
+- 所属讨论串：完整提示词见作者自回 https://x.com/Kiber_Alla/status/2133902111939207374
+- **热度：** 9 likes · 0 reposts · 1 bookmarks
+- **发布时间：** 2026-12-18 20:28 CST (UTC+8)
+- **收集时间：** 2026-12-19 09:28 CST (UTC+8)
+
+**提示词正文：**
+
+> Same prompt, second take 👇
+>
+> A dynamic high quality, comic to live action edit, it starts as a hand-inked black and white comic book drawing of the girl standing on a rooftop at night as a huge shadow monster rises behind her, the ink lines start moving, color floods into the drawing and it turns into real live action, she turns, draws her blade and fights the monster across the rooftop, every time she lands a hit the frame snaps back into a drawn comic panel for a split second with halftone dots and speed lines, the final strike turns the monster into black smoke in live action, close-ups and medium shots, no text, no speech bubbles, no subtitles.
+
+### Kling 4.5：手持伪纪录片式恐怖惊悚图生视频提示词
+
+- **模型 tags：** `kling`
+- **来源：** [https://x.com/wilfredlee/status/2133943350877364592](https://x.com/wilfredlee/status/2133943350877364592)
+- **作者：** [@wilfredlee](https://x.com/wilfredlee)
+- 所属讨论串：完整提示词见作者自回 https://x.com/wilfredlee/status/2133943413326192817
+- **热度：** 8 likes · 0 reposts · 4 bookmarks
+- **发布时间：** 2026-12-18 23:11 CST (UTC+8)
+- **收集时间：** 2026-12-19 09:28 CST (UTC+8)
+
+**提示词正文：**
+
+> prompt: handheld creepy horror moment caught on tape, moments before disaster. following through the dread, eventual jumpscare, explore the space and terror, building tension. creepypasta
+
+### Grok Imagine：《The Perfect Candidate》拟人化蟒蛇面试 3D 动画图文一体化视频提示词
 
 - **模型 tags：** `grok-imagine`
-- **来源：** [https://x.com/DavidLi36143625/status/2133426712822325593](https://x.com/DavidLi36143625/status/2133426712822325593)
+- **来源：** [https://x.com/DavidLi36143625/status/2133919601650184514](https://x.com/DavidLi36143625/status/2133919601650184514)
 - **作者：** [@DavidLi36143625](https://x.com/DavidLi36143625)
 - **热度：** 1 likes · 0 reposts · 1 bookmarks
-- **发布时间：** 2026-12-17 12:59 CST (UTC+8)
-- **收集时间：** 2026-12-18 09:30 CST (UTC+8)
+- **发布时间：** 2026-12-18 21:37 CST (UTC+8)
+- **收集时间：** 2026-12-19 09:28 CST (UTC+8)
 
 **提示词正文：**
 
 > Video created with @Grok @Imagine
 > #GrokImaginePromptShare
 >
-> ## Title
-> The Starlane Race
+> Note: This prompt set (Image and Video) was pasted into the xAI API Playground UI as a single video generation prompt, therefore no separate image was created.
 >
-> ## Image Prompt
-> Painterly Arcane Brushstroke 3D still frame at t=00:00 inside a glass-domed skybridge overlooking glowing orbital lanes in a Quantum Transit Promenade. Pip, a vertical-standing red panda with articulated upper-limb paws, wears a tailored copper-amber coat and a flowing teal scarf. He leans casually against the luminous glass railing, his fur catching soft reflections of luminous teal, copper amber, and deep indigo. Beyond the curved glass dome, shimmering teal and indigo starlight threads curve across the night sky. Rich painterly brushstrokes, warm rim lighting, and crisp sci-fi atmospheric depth.
+> TITLE
+> The Perfect Candidate
 >
-> ## Video Prompt
+> IMAGE PROMPT
+> Stylized 3D animated film still in a 1:1 square aspect ratio. Inside a bright, modern tech office, a confident green-and-yellow python sits upright in a black ergonomic interview chair, wearing a dark gray hoodie with the blue-and-yellow Python programming logo on the chest. Two slender arms emerge from the hoodie sleeves, four-fingered hands tucked casually into the hoodie's front pocket, only the wrists visible. Across a clean woode
 
-…（全文见 [archive/2026-12-18.md](archive/2026-12-18.md)）
-
-### Seedance 2.5：18 秒三段式 3D 灰模预览（Previs）转漫画风格实拍视频提示词
-
-- **模型 tags：** `seedance`
-- **来源：** [https://x.com/insmind_com/status/2133555620586705323](https://x.com/insmind_com/status/2133555620586705323)
-- **作者：** [@insmind_com](https://x.com/insmind_com)
-- **热度：** 0 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-17 21:31 CST (UTC+8)
-- **收集时间：** 2026-12-18 09:30 CST (UTC+8)
-
-**提示词正文：**
-
-> Video prompt · Seedance 2.5
->
-> Reference setup: Video 1 = 18s 3-chapter 3D previs montage; Images 1-4 = comic pages for character and world look. Exact prompt used:
->
-> Reference video 1 is an 18-second graybox montage from the original 3D previs. Use its three six-second chapters as the camera and blocking plan. The blue figure is Daniel, a young adult in a dark hoodie; the tall dark red form is the calendar-headed Monday monster; the turquoise figure is Echo; the orange sphere is the tiny living Spark. Reference images 1–4 supply the finished comic characters and floating paper-bridge world, not speech bubbles or panel framing. Make one clear, dramatic 3D animated conflict with a consistent Daniel and a single monster. First, the monster blocks Daniel on the narrow bridge and raises a huge paper fist over him. Next, the fist slams down, the bridge shudders, and Daniel falls to his knees while Echo watches helplessly and the small Spark glows beside his hand. Finally, Spark brightens; Dani
-
-…（全文见 [archive/2026-12-18.md](archive/2026-12-18.md)）
+…（全文见 [archive/2026-12-19.md](archive/2026-12-19.md)）
 
 ## 收录标准 / Criteria
 
