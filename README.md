@@ -8,20 +8,21 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 
 ## 今日热门模型 / Today's trending models
 
-统计仅来自 2026-12-19 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
+统计仅来自 2026-12-20 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
 
 | 模型 tag | 出现次数 |
 | --- | ---: |
-| [`muse`](#tag-muse) | 5 |
-| [`kling`](#tag-kling) | 3 |
-| [`seedance`](#tag-seedance) | 2 |
-| [`grok-imagine`](#tag-grok-imagine) | 1 |
-| [`higgsfield`](#tag-higgsfield) | 1 |
+| [`seedance`](#tag-seedance) | 6 |
+| [`kling`](#tag-kling) | 4 |
 
 ## 按模型浏览 / Browse by tag
 
 ### <a id="tag-kling"></a>`kling`
 
+- [Kling 4.5 Preview：霓虹雨夜两辆超跑城市追逐，45 秒 14 镜头一次生成提示词（作者自回）](https://x.com/janmexico/status/2134454031758115252) — @janmexico · 0 likes · 0 reposts · 0 bookmarks
+- [Kling 4.5 Preview 纯文生视频：45 秒 41 个镜头的 2.5D 日式动画战斗分镜长提示词（作者自回，上下两帖）](https://x.com/Nicuks_/status/2134265053801296317) — @Nicuks_ · 0 likes · 0 reposts · 0 bookmarks
+- [Kling 4.5：复刻 1980 年代日本机甲动画「ワカメ影」赛璐璐明暗交界技法的提示词](https://x.com/user_monom/status/2134452395229040726) — @user_monom · 3 likes · 0 reposts · 2 bookmarks
+- [Kling 4.5 Preview：集装箱港口 15 秒 2.5D 无描边绘画风近身刀战提示词（作者自回）](https://x.com/Andikur_x/status/2134287326411161969) — @Andikur_x · 11 likes · 1 reposts · 0 bookmarks
 - [Kling 4.5 Preview：月伊布对战喷火龙首帧延续战斗动作视频提示词](https://x.com/Mayz1169/status/2133794583788331431) — @Mayz1169 · 66 likes · 0 reposts · 33 bookmarks
 - [Seedance 2.6 / Kling 4.5 Preview：日式手绘 2D 热血运动番 18 秒无对白动作提示词](https://x.com/itsPolloAI/status/2133935162119561501) — @itsPolloAI · 13 likes · 0 reposts · 4 bookmarks
 - [Kling 4.5：手持伪纪录片式恐怖惊悚图生视频提示词](https://x.com/wilfredlee/status/2133943350877364592) — @wilfredlee · 8 likes · 0 reposts · 4 bookmarks
@@ -144,6 +145,12 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 
 ### <a id="tag-seedance"></a>`seedance`
 
+- [Seedance 2.5：纸艺微缩城市从黎明到夜晚、纸鹤飞越纸城的 30 秒连续镜头提示词（作者自回，含中文翻译）](https://x.com/chigua8888ai/status/2134100409648312678) — @chigua8888ai · 0 likes · 0 reposts · 0 bookmarks
+- [Seedance 2.5：3D 动画动作喜剧《busted??? never!!!》多分镜视频提示词（作者自回）](https://x.com/_YasirNFT/status/2134297267058221499) — @_YasirNFT · 16 likes · 2 reposts · 1 bookmarks
+- [Seedance 2.6 黑暗巫师短片：反派闯入战斗、写出每个人朝向的多分镜提示词（作者自回）](https://x.com/PJaccetturo/status/2134308450759024821) — @PJaccetturo · 1689 likes · 195 reposts · 1051 bookmarks
+- [Seedance 2.6 黑暗巫师短片：Drina 与 Hugo 戴着幻容走过地下实验室的多分镜提示词（作者自回）](https://x.com/PJaccetturo/status/2134308450759024821) — @PJaccetturo · 1689 likes · 195 reposts · 1051 bookmarks
+- [Seedance 2.6 黑暗巫师短片：Drina 走进俱乐部寻找目标的长镜头提示词（作者自回）](https://x.com/PJaccetturo/status/2134308450759024821) — @PJaccetturo · 1689 likes · 195 reposts · 1051 bookmarks
+- [Seedance 2.6 黑暗巫师短片：Hugo 在舞池边靠近 Drina 的对话场景完整分镜提示词（作者自回）](https://x.com/PJaccetturo/status/2134308450759024821) — @PJaccetturo · 1689 likes · 195 reposts · 1051 bookmarks
 - [Seedance 2.6 / Muse Video 2：美式高预算恋爱真人秀搞笑花絮 20 秒原生音画提示词](https://x.com/itsPolloAI/status/2133985655042834645) — @itsPolloAI · 12 likes · 0 reposts · 5 bookmarks
 - [Seedance 2.6 / Kling 4.5 Preview：日式手绘 2D 热血运动番 18 秒无对白动作提示词](https://x.com/itsPolloAI/status/2133935162119561501) — @itsPolloAI · 13 likes · 0 reposts · 4 bookmarks
 - [Seedance 2.5 + GPT Image 2.6：浣熊飙车躲避直升机与坦克追击的 3D 动画分镜提示词](https://x.com/_YasirNFT/status/2133459726054625317) — @_YasirNFT · 32 likes · 9 reposts · 9 bookmarks
@@ -440,26 +447,32 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 - [适用于 Kling / Runway / Luma 的现代两层住宅第一人称漫游视频提示词](https://x.com/grok/status/2131767705279586745) — @grok · 0 likes · 0 reposts · 0 bookmarks
 - [Pixar 风短片：烧焦面包脸男人撕下面具变草莓蛋糕头的爱情故事](https://x.com/scarfta_/status/2130731565236003063) — @scarfta_ · 13 likes · 2 reposts · 9 bookmarks
 - [GITEX 展会纪实风：人被压路机「打印」成等身海报并挥手](https://x.com/scarfta_/status/2130724854450332065) — @scarfta_ · 3 likes · 2 reposts · 1 bookmarks
+
 ### <a id="tag-jimeng"></a>`jimeng`
 
 - [HappyWan 35 秒《死神上门遇到大BOSS》导演级分段视频提示词](https://x.com/nima2qisi2/status/2130921945541882361) — @nima2qisi2 · 10 likes · 0 reposts · 6 bookmarks
+
 ### <a id="tag-happywan"></a>`happywan`
 
 - [Kling 4.5 Preview 15 秒手机竖拍 UGC 产品测评视频提示词（角色与产品参考图锁定、分段时间线）](https://x.com/heyitskevinai/status/2132504916359102539) — @heyitskevinai · 2 likes · 0 reposts · 1 bookmarks
 - [HappyWan 高速 2D 动画一镜到底：机甲在蟑螂横行的机库中激战（作者自回）](https://x.com/Korgamiai/status/2132154252936229137) — @Korgamiai · 89 likes · 8 reposts · 5 bookmarks
 - [HappyWan 80 年代动画风机甲对决：11 镜头 23 秒多镜头提示词（作者自回）](https://x.com/Haydar_web3/status/2131796231890559267) — @Haydar_web3 · 9 likes · 1 reposts · 2 bookmarks
+
 ### <a id="tag-seedream"></a>`seedream`
 
 - [Seedream 5.5 漫画分镜 + Kling 4.5 Preview 动画：水法师与光法师的古寺对决（作者自回）](https://x.com/openart_ai/status/2132638873675354459) — @openart_ai · 4 likes · 1 reposts · 0 bookmarks
+
 ### <a id="tag-pixverse"></a>`pixverse`
 
 - [六大模型纯文生视频横评完整提示词（爆炒颠锅口型同步 / 180° 屋顶动漫格斗等）](https://x.com/AI_with_Antonio/status/2133468180647424160) — @AI_with_Antonio · 5 likes · 0 reposts · 1 bookmarks
 - [PixVerse V7 30 秒一镜到底好莱坞风外星入侵科幻短片（作者自回）](https://x.com/ykszs017/status/2132671613481152697) — @ykszs017 · 24 likes · 0 reposts · 6 bookmarks
+
 ### <a id="tag-higgsfield"></a>`higgsfield`
 
 - [Muse Video 2（Higgsfield）：将人物角色卡无缝植入 1983 年洛杉矶夜街历史影像一镜到底提示词](https://x.com/maxescu/status/2133841979343802608) — @maxescu · 297 likes · 0 reposts · 221 bookmarks
 - [Kling 4.5 Preview 30 秒手绘 2D 动画对决：念力少女与点物成沙的法师（作者自回，含英文原提示词与中文说明）](https://x.com/chigua8888ai/status/2133165305426001960) — @chigua8888ai · 2 likes · 0 reposts · 0 bookmarks
 - [Higgsfield Kling 4.5 首尾帧：绘画风动画森林德鲁伊与余烬术士的 45 秒对决](https://x.com/itsPixieVerse/status/2132963377429524949) — @itsPixieVerse · 3 likes · 0 reposts · 3 bookmarks
+
 ### 未标注模型
 
 - [MiniMax H3 风格八镜头对白场景：姜文式写实质感的煤油灯下对手戏](https://x.com/PixelAigc/status/2133183914168684908) — @PixelAigc · 3 likes · 0 reposts · 3 bookmarks
@@ -492,6 +505,7 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 
 ## 最新收集 / Latest collection
 
+- **[2026-12-20](archive/2026-12-20.md)** — 10 条
 - **[2026-12-19](archive/2026-12-19.md)** — 9 条
 - **[2026-12-18](archive/2026-12-18.md)** — 9 条
 - **[2026-12-17](archive/2026-12-17.md)** — 18 条
@@ -516,177 +530,252 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 - **[2026-11-28](archive/2026-11-28.md)** — 10 条
 - **[2026-11-27](archive/2026-11-27.md)** — 2 条
 
-### 2026-12-19 精选
+### 2026-12-20 精选
 
-完整正文、热度数字与原帖链接见 [archive/2026-12-19.md](archive/2026-12-19.md)。下方长提示词只展示节选。
+完整正文、热度数字与原帖链接见 [archive/2026-12-20.md](archive/2026-12-20.md)。下方长提示词只展示节选。
 
-本日共收录 9 条完整视频提示词（含作者自回补全），以 Muse Video 2、Kling 4.5、Seedance 2.6 与 Grok Imagine 为主，涵盖历史影像植入、2D 运动番、真人秀原生音画与漫改实拍转场等题材。
+本日共收录 10 条完整可复制的视频提示词，例如：Seedance 2.6 黑暗巫师短片：Hugo 在舞池边靠近 Drina 的对话场景完整分镜提示词（作者自回）、Seedance 2.6 黑暗巫师短片：Drina 走进俱乐部寻找目标的长镜头提示词（作者自回）、Seedance 2.6 黑暗巫师短片：Drina 与 Hugo 戴着幻容走过地下实验室的多分镜提示词（作者自回）。
 
-### Muse Video 2（Higgsfield）：将人物角色卡无缝植入 1983 年洛杉矶夜街历史影像一镜到底提示词
+### Seedance 2.6 黑暗巫师短片：Hugo 在舞池边靠近 Drina 的对话场景完整分镜提示词（作者自回）
 
-- **模型 tags：** `muse` `higgsfield`
-- **来源：** [https://x.com/maxescu/status/2133841979343802608](https://x.com/maxescu/status/2133841979343802608)
-- **作者：** [@maxescu](https://x.com/maxescu)
-- 所属讨论串：完整提示词见作者自回 https://x.com/maxescu/status/2133841985412661506
-- **热度：** 297 likes · 0 reposts · 221 bookmarks
-- **发布时间：** 2026-12-18 16:29 CST (UTC+8)
-- **收集时间：** 2026-12-19 09:28 CST (UTC+8)
+- **模型 tags：** `seedance`
+- **来源：** [https://x.com/PJaccetturo/status/2134308450759024821](https://x.com/PJaccetturo/status/2134308450759024821)
+- **作者：** [@PJaccetturo](https://x.com/PJaccetturo)
+- 所属讨论串：完整提示词见作者自回 https://x.com/PJaccetturo/status/2134308467645223127
+- **热度：** 1689 likes · 195 reposts · 1051 bookmarks
+- **发布时间：** 2026-12-19 23:22 CST (UTC+8)
+- **收集时间：** 2026-12-20 09:23 CST (UTC+8)
 
 **提示词正文：**
 
-> Made in Higgsfield @higgsfield_ai with Muse Video 2
+> Hugo eases in beside Drina on the dance floor. It's a dialogue scene, and the whole floor has to keep moving around them.
 >
-> PROMPT:
+> Evan's note on an earlier version was that Drina was static.
 >
-> [Image 1] is a character sheet of Alex: use it only for his face, body and clothes (white T-shirt, black jeans, white trainers). Generate one continuous shot of October 1983, on a night street in Los Angeles, when Michael Jackson, in his red leather jacket, filmed the zombie dance of the Thriller music video, with Alex dancing the routine in the line of zombies right behind him. From the POV of an onlooker standing behind the film crew. Using shaky zoom and autofocus to lock in on the moment.
+> Here's the prompt (lightly edited):
+>
+> @image1 is two things: the exact start frame for the shot, first frame only, and the environment authority for the dance floor: a long-lens medium wide through the packed dance floor of a gothic cathedral turned underground nightclub, soft dark bodies filling the near left and near right of the frame, Drina standing on the right third in the thick of the crowd, pale hair with a wispy fringe, the long dark coat, the crowd dancing all around and behind her, the stage glowing
 
-### Kling 4.5 Preview：月伊布对战喷火龙首帧延续战斗动作视频提示词
+…（全文见 [archive/2026-12-20.md](archive/2026-12-20.md)）
+
+### Seedance 2.6 黑暗巫师短片：Drina 走进俱乐部寻找目标的长镜头提示词（作者自回）
+
+- **模型 tags：** `seedance`
+- **来源：** [https://x.com/PJaccetturo/status/2134308450759024821](https://x.com/PJaccetturo/status/2134308450759024821)
+- **作者：** [@PJaccetturo](https://x.com/PJaccetturo)
+- 所属讨论串：完整提示词见作者自回 https://x.com/PJaccetturo/status/2134308473467015647
+- **热度：** 1689 likes · 195 reposts · 1051 bookmarks
+- **发布时间：** 2026-12-19 23:22 CST (UTC+8)
+- **收集时间：** 2026-12-20 09:23 CST (UTC+8)
+
+**提示词正文：**
+
+> Drina walks into the club hunting for someone. This took 10 versions.
+>
+> Evan's note on version 9: the pace was right, but the lights had to move more and she had to glance around more.
+>
+> Here's the prompt (lightly edited):
+>
+> The start frame is the first frame of the shot: Drina in a red-lit club crowd on a long lens, just off her profile, her head turned back over her shoulder, soft dark heads in the foreground, a green streak of light high at the right.
+>
+>  @image1 is the face, hair and wardrobe authority for DRINA. Face, hair and wardrobe only: never its light, never its bulb, never its pose. Not a start frame.
+>
+>  @image2 is the authority for her earrings only. Not a start frame.
+
+…（全文见 [archive/2026-12-20.md](archive/2026-12-20.md)）
+
+### Seedance 2.6 黑暗巫师短片：Drina 与 Hugo 戴着幻容走过地下实验室的多分镜提示词（作者自回）
+
+- **模型 tags：** `seedance`
+- **来源：** [https://x.com/PJaccetturo/status/2134308450759024821](https://x.com/PJaccetturo/status/2134308450759024821)
+- **作者：** [@PJaccetturo](https://x.com/PJaccetturo)
+- 所属讨论串：完整提示词见作者自回 https://x.com/PJaccetturo/status/2134308482988077185
+- **热度：** 1689 likes · 195 reposts · 1051 bookmarks
+- **发布时间：** 2026-12-19 23:22 CST (UTC+8)
+- **收集时间：** 2026-12-20 09:23 CST (UTC+8)
+
+**提示词正文：**
+
+> Drina and Hugo walk through the lab wearing glamours, other people's faces.
+>
+> Evan's note on the first version: "That was SICK!" The only fix was that Drina also had to be glamoured whenever Hugo was.
+>
+> Here's the prompt (lightly edited):
+>
+> @image1 is the exact start frame for CUT 1: a long-lens view across the lab past a cauldron of thick bubbling green at the left, a masked worker leaning on a long paddle in it and a second masked worker beside him hauling a pale sack on his shoulder, and beyond them, walking from left to right past a workbench under hanging bulbs, Hugo and Drina, a heavy stone pillar dark at the right. First frame of CUT 1 only.
+
+…（全文见 [archive/2026-12-20.md](archive/2026-12-20.md)）
+
+### Seedance 2.6 黑暗巫师短片：反派闯入战斗、写出每个人朝向的多分镜提示词（作者自回）
+
+- **模型 tags：** `seedance`
+- **来源：** [https://x.com/PJaccetturo/status/2134308450759024821](https://x.com/PJaccetturo/status/2134308450759024821)
+- **作者：** [@PJaccetturo](https://x.com/PJaccetturo)
+- 所属讨论串：完整提示词见作者自回 https://x.com/PJaccetturo/status/2134308491137544694
+- **热度：** 1689 likes · 195 reposts · 1051 bookmarks
+- **发布时间：** 2026-12-19 23:22 CST (UTC+8)
+- **收集时间：** 2026-12-20 09:23 CST (UTC+8)
+
+**提示词正文：**
+
+> The villain walks in on the fight. This is the take after Evan's note, "It put her backwards."
+>
+> Here's the prompt (lightly edited):
+>
+> NO MUSIC.
+>
+>  @image1: exact start frame for CUT 1. @image2: exact start frame for CUT 3. @image3: the lab, location only. @image4: DRINA, likeness and wardrobe: platinum hair with a wispy fringe, dark silver serpent earrings with two tiny dark green eyes, never a big green stone, dark green velvet coat. @image5: HUGO. @image6: HIS LORDSHIP, bare-headed, his coat deep aubergine so dark it reads almost black, never red, never maroon; never the sheet's light. @image7, @image8, @image9: the three dead Marked, lying face down, faces hidden. @image10: his wand. @image
+
+…（全文见 [archive/2026-12-20.md](archive/2026-12-20.md)）
+
+### Seedance 2.5：3D 动画动作喜剧《busted??? never!!!》多分镜视频提示词（作者自回）
+
+- **模型 tags：** `seedance`
+- **来源：** [https://x.com/_YasirNFT/status/2134297267058221499](https://x.com/_YasirNFT/status/2134297267058221499)
+- **作者：** [@_YasirNFT](https://x.com/_YasirNFT)
+- 所属讨论串：完整提示词见作者自回 https://x.com/_YasirNFT/status/2134297635045400693
+- **热度：** 16 likes · 2 reposts · 1 bookmarks
+- **发布时间：** 2026-12-19 22:38 CST (UTC+8)
+- **收集时间：** 2026-12-20 09:23 CST (UTC+8)
+
+**提示词正文：**
+
+> Seedance 2.5 prompt 
+>
+> Premium cinematic 3D animated action-comedy, matching the uploaded reference style. Expressive characters, cinematic lighting, dramatic VFX, realistic reflections and exaggerated reactions. Golden-hour street lighting and a dark, gritty rock location with blue-black shadows and red accents.
+>
+> \[REFERENCES\]
+>
+> * Audio 1: Music
+>
+> * Image 1: Rock location
+>
+> * Image 2: Tank
+>
+> * Image 4: Country road
+>
+> * Image 5: Policeman
+>
+> * Image 6: City avenue
+>
+> * Image 7: Police cars
+>
+> * Image 8: Friend 1
+>
+> * Image 9: Red sports car
+>
+> * Image 10: Car interior
+>
+> * Image 11: Raccoon
+>
+> * Image 12: Helicopter
+>
+> * Image 13: Electric guitar
+>
+> \[CHARACTER ROLES & CONTINUITY\]
+
+…（全文见 [archive/2026-12-20.md](archive/2026-12-20.md)）
+
+### Kling 4.5 Preview：集装箱港口 15 秒 2.5D 无描边绘画风近身刀战提示词（作者自回）
 
 - **模型 tags：** `kling`
-- **来源：** [https://x.com/Mayz1169/status/2133794583788331431](https://x.com/Mayz1169/status/2133794583788331431)
-- **作者：** [@Mayz1169](https://x.com/Mayz1169)
-- 所属讨论串：完整提示词见作者自回 https://x.com/Mayz1169/status/2133794997623259362
-- **热度：** 66 likes · 0 reposts · 33 bookmarks
-- **发布时间：** 2026-12-18 13:20 CST (UTC+8)
-- **收集时间：** 2026-12-19 09:28 CST (UTC+8)
+- **来源：** [https://x.com/Andikur_x/status/2134287326411161969](https://x.com/Andikur_x/status/2134287326411161969)
+- **作者：** [@Andikur_x](https://x.com/Andikur_x)
+- 所属讨论串：完整提示词见作者自回 https://x.com/Andikur_x/status/2134287696222982178
+- **热度：** 11 likes · 1 reposts · 0 bookmarks
+- **发布时间：** 2026-12-19 21:58 CST (UTC+8)
+- **收集时间：** 2026-12-20 09:23 CST (UTC+8)
 
 **提示词正文：**
 
-> here's my prompt:
+> 15-second intense, gritty close-quarters knife fight animation in a stylized 2.5D lineless digital painting aesthetic inspired by unfinished concept art: cartoon-stylized anatomy with angular planes, rough visible brushstrokes for shading, 2.5D cel-shaded lighting, and zero dark outlines along the edges. Raw, grounded physical martial arts action only—no supernatural powers, no glowing effects, no magic sparks.
 >
-> Continue strictly from the exact moment shown in the input image. Umbreon is pushing off the ice in the lower left, while Charizard is already diving from the upper right with its mouth open. Immediately after the first frame, send shattered ice flying toward the camera and continue the clash along their established directions of motion. No opening title, frozen character showcase, introductory pause, or transition.
->
+> CHARACTERS:
 
-…（全文见 [archive/2026-12-19.md](archive/2026-12-19.md)）
+…（全文见 [archive/2026-12-20.md](archive/2026-12-20.md)）
 
-### Muse Video 2：1990 年代像素格斗游戏风格机器人对决视频提示词
-
-- **模型 tags：** `muse`
-- **来源：** [https://x.com/Ror_Fly/status/2133925841377669214](https://x.com/Ror_Fly/status/2133925841377669214)
-- **作者：** [@Ror_Fly](https://x.com/Ror_Fly)
-- **热度：** 37 likes · 0 reposts · 17 bookmarks
-- **发布时间：** 2026-12-18 22:02 CST (UTC+8)
-- **收集时间：** 2026-12-19 09:28 CST (UTC+8)
-
-**提示词正文：**
-
-> So Muse 2 is basically Sora 2? 
->
-> Grokbot vs. Muse Bot.
->
-> I let Muse choose the winner...
->
-> PROMPT:
-> 1990s sprite style fighter video game battle between the bots. make it nostalgic and chaotic https://t.co/nHC8jQi2BS
-
-### Muse Video 2：《辛普森一家》片头风格混搭《杰斐逊一家》含主题曲视频提示词
-
-- **模型 tags：** `muse`
-- **来源：** [https://x.com/JasonRink/status/2133741427662442748](https://x.com/JasonRink/status/2133741427662442748)
-- **作者：** [@JasonRink](https://x.com/JasonRink)
-- **热度：** 30 likes · 0 reposts · 7 bookmarks
-- **发布时间：** 2026-12-18 09:49 CST (UTC+8)
-- **收集时间：** 2026-12-19 09:28 CST (UTC+8)
-
-**提示词正文：**
-
-> Ok so Muse Video 2 is basically just Sora 2 reincarnated. 
->
-> It's a lazy prompters dream!
->
-> PROMPT: The introduction sequence to The Simpsons, but instead of the Simpsons, it's the Jeffersons from the tv show The Jeffersons. Should have an intro jingle/song. https://t.co/zF5DyYbxBU
-
-### Seedance 2.6 / Muse Video 2：美式高预算恋爱真人秀搞笑花絮 20 秒原生音画提示词
-
-- **模型 tags：** `seedance` `muse`
-- **来源：** [https://x.com/itsPolloAI/status/2133985655042834645](https://x.com/itsPolloAI/status/2133985655042834645)
-- **作者：** [@itsPolloAI](https://x.com/itsPolloAI)
-- 所属讨论串：完整提示词见作者自回 https://x.com/itsPolloAI/status/2133985656305283336
-- **热度：** 12 likes · 0 reposts · 5 bookmarks
-- **发布时间：** 2026-12-19 02:00 CST (UTC+8)
-- **收集时间：** 2026-12-19 09:28 CST (UTC+8)
-
-**提示词正文：**
-
-> The exact prompt we used for both models 👇
-> A 20-second funny outtake from a fictional high-budget American dating reality show. Native sync sound, natural American English. Cast three exceptionally attractive, distinct adults with real skin texture, expressive eyes, candid body language. Keep faces, outfits and voices consistent. Bright Mediterranean villa, palms and turquoise infinity pool. Crisp broadcast multicam, natural daylight, quick observational cuts, no glamour slow motion or ad look. No narration or dialogue subtitles.
->
-
-…（全文见 [archive/2026-12-19.md](archive/2026-12-19.md)）
-
-### Seedance 2.6 / Kling 4.5 Preview：日式手绘 2D 热血运动番 18 秒无对白动作提示词
-
-- **模型 tags：** `seedance` `kling`
-- **来源：** [https://x.com/itsPolloAI/status/2133935162119561501](https://x.com/itsPolloAI/status/2133935162119561501)
-- **作者：** [@itsPolloAI](https://x.com/itsPolloAI)
-- 所属讨论串：完整提示词见作者自回 https://x.com/itsPolloAI/status/2133935165944775088
-- **热度：** 13 likes · 0 reposts · 4 bookmarks
-- **发布时间：** 2026-12-18 22:39 CST (UTC+8)
-- **收集时间：** 2026-12-19 09:28 CST (UTC+8)
-
-**提示词正文：**
-
-> The exact prompt we used for both models:
-> Original hand-drawn 2D Japanese sports animation, loose scratchy ink contours, flat graphic cel shadows, textured painted backgrounds, bold color blocking. Animate from frame one. No opening establishing shot, no titles or dialogue. Use extreme wide-angle foreshortening, brief hand-drawn smear poses at peak speed and crisp readable silhouettes. Hard cuts on movement. No 3D rendering, text, logos or slow intro.
->
-> 0–2s: On the FIRST FRAME a wooden bat is already crushing a baseball in extreme close-up. CRACK! A two-frame black ink impact burst. The ball springs off the bat toward deep center field in blazing afternoon sun.
->
-
-…（全文见 [archive/2026-12-19.md](archive/2026-12-19.md)）
-
-### Muse Video 2：黑白手绘漫画无缝过渡至实拍夜空巨兽屋顶转场视频提示词
-
-- **模型 tags：** `muse`
-- **来源：** [https://x.com/Kiber_Alla/status/2133902108545941873](https://x.com/Kiber_Alla/status/2133902108545941873)
-- **作者：** [@Kiber_Alla](https://x.com/Kiber_Alla)
-- 所属讨论串：完整提示词见作者自回 https://x.com/Kiber_Alla/status/2133902111939207374
-- **热度：** 9 likes · 0 reposts · 1 bookmarks
-- **发布时间：** 2026-12-18 20:28 CST (UTC+8)
-- **收集时间：** 2026-12-19 09:28 CST (UTC+8)
-
-**提示词正文：**
-
-> Same prompt, second take 👇
->
-> A dynamic high quality, comic to live action edit, it starts as a hand-inked black and white comic book drawing of the girl standing on a rooftop at night as a huge shadow monster rises behind her, the ink lines start moving, color floods into the drawing and it turns into real live action, she turns, draws her blade and fights the monster across the rooftop, every time she lands a hit the frame snaps back into a drawn comic panel for a split second with halftone dots and speed lines, the final strike turns the monster into black smoke in live action, close-ups and medium shots, no text, no speech bubbles, no subtitles.
-
-### Kling 4.5：手持伪纪录片式恐怖惊悚图生视频提示词
+### Kling 4.5：复刻 1980 年代日本机甲动画「ワカメ影」赛璐璐明暗交界技法的提示词
 
 - **模型 tags：** `kling`
-- **来源：** [https://x.com/wilfredlee/status/2133943350877364592](https://x.com/wilfredlee/status/2133943350877364592)
-- **作者：** [@wilfredlee](https://x.com/wilfredlee)
-- 所属讨论串：完整提示词见作者自回 https://x.com/wilfredlee/status/2133943413326192817
-- **热度：** 8 likes · 0 reposts · 4 bookmarks
-- **发布时间：** 2026-12-18 23:11 CST (UTC+8)
-- **收集时间：** 2026-12-19 09:28 CST (UTC+8)
+- **来源：** [https://x.com/user_monom/status/2134452395229040726](https://x.com/user_monom/status/2134452395229040726)
+- **作者：** [@user_monom](https://x.com/user_monom)
+- **热度：** 3 likes · 0 reposts · 2 bookmarks
+- **发布时间：** 2026-12-20 08:54 CST (UTC+8)
+- **收集时间：** 2026-12-20 09:23 CST (UTC+8)
 
 **提示词正文：**
 
-> prompt: handheld creepy horror moment caught on tape, moments before disaster. following through the dread, eventual jumpscare, explore the space and terror, building tension. creepypasta
+> Here's a prompt I used to recreate a traditional Japanese anime shading technique known as “Wakame-kage” (ワカメ影), which translates literally to “seaweed shadows.”  The idea is to create large, solid areas of shadow while introducing intricate, irregular shapes along the boundaries between light and shadow. These shapes follow the curvature of the armor and give it that distinctive glossy appearance often seen in 1980s Japanese mecha anime. 
+>
+> -------
 
-### Grok Imagine：《The Perfect Candidate》拟人化蟒蛇面试 3D 动画图文一体化视频提示词
+…（全文见 [archive/2026-12-20.md](archive/2026-12-20.md)）
 
-- **模型 tags：** `grok-imagine`
-- **来源：** [https://x.com/DavidLi36143625/status/2133919601650184514](https://x.com/DavidLi36143625/status/2133919601650184514)
-- **作者：** [@DavidLi36143625](https://x.com/DavidLi36143625)
-- **热度：** 1 likes · 0 reposts · 1 bookmarks
-- **发布时间：** 2026-12-18 21:37 CST (UTC+8)
-- **收集时间：** 2026-12-19 09:28 CST (UTC+8)
+### Kling 4.5 Preview 纯文生视频：45 秒 41 个镜头的 2.5D 日式动画战斗分镜长提示词（作者自回，上下两帖）
+
+- **模型 tags：** `kling`
+- **来源：** [https://x.com/Nicuks_/status/2134265053801296317](https://x.com/Nicuks_/status/2134265053801296317)
+- **作者：** [@Nicuks_](https://x.com/Nicuks_)
+- 所属讨论串：完整提示词见作者自回 https://x.com/Nicuks_/status/2134265060646133962
+- **热度：** 0 likes · 0 reposts · 0 bookmarks
+- **发布时间：** 2026-12-19 20:30 CST (UTC+8)
+- **收集时间：** 2026-12-20 09:23 CST (UTC+8)
 
 **提示词正文：**
 
-> Video created with @Grok @Imagine
-> #GrokImaginePromptShare
+> A 45-second 2.5D Japanese anime battle: 41 shots joined by hard cuts, most shots one second long. It opens in the middle of the first clash, with no standoff and no build-up.
 >
-> Note: This prompt set (Image and Video) was pasted into the xAI API Playground UI as a single video generation prompt, therefore no separate image was created.
->
-> TITLE
-> The Perfect Candidate
->
-> IMAGE PROMPT
-> Stylized 3D animated film still in a 1:1 square aspect ratio. Inside a bright, modern tech office, a confident green-and-yellow python sits upright in a black ergonomic interview chair, wearing a dark gray hoodie with the blue-and-yellow Python programming logo on the chest. Two slender arms emerge from the hoodie sleeves, four-fingered hands tucked casually into the hoodie's front pocket, only the wrists visible. Across a clean woode
+> CHARACTERS (each keeps exactly this design in every shot; the names below are used throughout):
+> - Weaver: slender young swordswoman with pale skin and small soft pink lips. Huge flat cone hat of frayed cream straw, wider than her shoulders, whose long hanging straw fibers fall like a veil and hide her eyes; only her lips and chin show. Very long pale-blonde hair in thin braids and loose threads reaching her knees. Sheer ivory gauze blouse with huge puffed sleeves; cream corset bound with crossing threads; thick knotted
 
-…（全文见 [archive/2026-12-19.md](archive/2026-12-19.md)）
+…（全文见 [archive/2026-12-20.md](archive/2026-12-20.md)）
+
+### Seedance 2.5：纸艺微缩城市从黎明到夜晚、纸鹤飞越纸城的 30 秒连续镜头提示词（作者自回，含中文翻译）
+
+- **模型 tags：** `seedance`
+- **来源：** [https://x.com/chigua8888ai/status/2134100409648312678](https://x.com/chigua8888ai/status/2134100409648312678)
+- **作者：** [@chigua8888ai](https://x.com/chigua8888ai)
+- 所属讨论串：完整提示词见作者自回 https://x.com/chigua8888ai/status/2134100526057111575
+- **热度：** 0 likes · 0 reposts · 0 bookmarks
+- **发布时间：** 2026-12-19 09:36 CST (UTC+8)
+- **收集时间：** 2026-12-20 09:23 CST (UTC+8)
+
+**提示词正文：**
+
+> 怎么让一座纸城在桌上过完一天？
+>
+> ① 打开 Higgsfield 的「创建视频」，选 Seedance 2.5，时长 30 秒，横屏 16:9，画质 720p，码率 Standard。原片为 1280×720、24 帧/秒。作品详情未列出参考图或视频，可以直接用下面的英文提示词做文生视频。
+>
+> ② 先写清材质。河面用层叠的蓝纸条，窗户用镂空纸板，背后衬一层发光的黄纸。这样从白天到夜晚，连水波和灯光都带着手工感。
+>
+> ③ 把 30 秒分成五段，每段 6 秒。让镜头跟着同一只纸鹤，从桌面起飞，穿过纸城，飞向高塔。最后拉远，让一只手伸进画面关灯，观众一下就能看懂整座城的大小。
+>
+> 完整英文提示词
+> A handcrafted paper-craft diorama world, layered cut paper with visible paper fibres and folds, tilt-shift miniature look, soft warm practical lighting, gentle depth of field, one smooth continuous camera that glides and follows the action. Everything is made of folded and cut paper. No text.
+
+…（全文见 [archive/2026-12-20.md](archive/2026-12-20.md)）
+
+### Kling 4.5 Preview：霓虹雨夜两辆超跑城市追逐，45 秒 14 镜头一次生成提示词（作者自回）
+
+- **模型 tags：** `kling`
+- **来源：** [https://x.com/janmexico/status/2134454031758115252](https://x.com/janmexico/status/2134454031758115252)
+- **作者：** [@janmexico](https://x.com/janmexico)
+- 所属讨论串：完整提示词见作者自回 https://x.com/janmexico/status/2134454034136236308
+- **热度：** 0 likes · 0 reposts · 0 bookmarks
+- **发布时间：** 2026-12-20 09:01 CST (UTC+8)
+- **收集时间：** 2026-12-20 09:23 CST (UTC+8)
+
+**提示词正文：**
+
+> PROMPT SHARE ⬇️
+> Kling 4.5 Preview · text to video · 45 s · one generation
+> Prompt original en inglés, tal cual lo corrí ⬇️
+>
+> Arricam LT, Cooke S4/i primes, 35mm Kodak Vision3 500T, 1.85:1 spherical, T2.8, shallow depth of field, halation on highlights, fine organic grain, lifted milky blacks, low contrast, no sharpening, no HDR.
+>
+> Color Rush grade: lime green and papaya orange paint as the hero tones, electric blue neon city field, wet glossy asphalt base, milky violet shadows that never reach black, rain mist and neon haze. Handheld with micro-drift, never locked off. Naturalistic performance, real dialogue sync, no music.
+
+…（全文见 [archive/2026-12-20.md](archive/2026-12-20.md)）
 
 ## 收录标准 / Criteria
 
