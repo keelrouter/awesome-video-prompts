@@ -8,21 +8,29 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 
 ## 今日热门模型 / Today's trending models
 
-统计仅来自 2026-12-21 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
+统计仅来自 2026-12-22 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
 
 | 模型 tag | 出现次数 |
 | --- | ---: |
-| [`kling`](#tag-kling) | 3 |
+| [`kling`](#tag-kling) | 4 |
 | [`grok-imagine`](#tag-grok-imagine) | 2 |
-| [`higgsfield`](#tag-higgsfield) | 2 |
 | [`muse`](#tag-muse) | 2 |
-| [`chatgpt`](#tag-chatgpt) | 1 |
+| [`elevenlabs`](#tag-elevenlabs) | 1 |
+| [`gpt-image`](#tag-gpt-image) | 1 |
+| [`higgsfield`](#tag-higgsfield) | 1 |
+| [`midjourney`](#tag-midjourney) | 1 |
+| [`seedance`](#tag-seedance) | 1 |
+| [`suno`](#tag-suno) | 1 |
 | [`veo`](#tag-veo) | 1 |
 
 ## 按模型浏览 / Browse by tag
 
 ### <a id="tag-kling"></a>`kling`
 
+- [Kling 4.0 单条提示词：玻璃播放键爆开为专辑封面并循环回到播放键的音乐应用界面动画（作者自回，分两部分）](https://x.com/tirthgorasiya4/status/2135036173466910764) — @tirthgorasiya4 · 1 likes · 0 reposts · 0 bookmarks
+- [Kling 4.5 Preview 45 秒一镜到底产品片：手机、手表、相机与耳机在零重力中拆解再组装的 14 镜头提示词（作者自回）](https://x.com/janmexico/status/2135072892421361799) — @janmexico · 2 likes · 1 reposts · 2 bookmarks
+- [Kling 4.5 Preview 变身打斗长提示词：英雄 Lu Heng 化为「Azure-Abyss Bronze Law」青铜神像甲胄](https://x.com/iamzvai/status/2134822067589787964) — @iamzvai · 7 likes · 1 reposts · 5 bookmarks
+- [Kling 4.5 Preview 首尾帧动画：风之舞者与动能打击者在海岸风车山丘的追逐打斗分镜（作者自回）](https://x.com/itsPixieVerse/status/2134996871945056757) — @itsPixieVerse · 27 likes · 3 reposts · 16 bookmarks
 - [Kling AI 产品展示：不锈钢水杯 15 秒旋转镜头的初版与修正版提示词对比](https://x.com/heyfionaai/status/2134489123260137657) — @heyfionaai · 1 likes · 0 reposts · 1 bookmarks
 - [Kling 4.5 Preview 关键帧模式：《The Lost Wind Chime》15 秒 3D 动画视频提示词](https://x.com/HeyAbhishek/status/2134624236287492391) — @HeyAbhishek · 1 likes · 0 reposts · 5 bookmarks
 - [Kling 4.5 Preview：Minecraft Steve 对战宇智波斑的动漫风战斗提示词](https://x.com/solyatic/status/2134636938007285801) — @solyatic · 27 likes · 2 reposts · 9 bookmarks
@@ -102,6 +110,8 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 
 ### <a id="tag-grok-imagine"></a>`grok-imagine`
 
+- [Grok Imagine 图生视频：15 秒 TRIGGER 剧场版动画质感的前卫街头时尚 MV 分镜提示词（作者自回）](https://x.com/JettHuu/status/2134977527852773691) — @JettHuu · 4 likes · 0 reposts · 2 bookmarks
+- [Grok Imagine 房间/后院改造视频：从一张手机照片出发的 6 条分步提示词（作者自回）](https://x.com/everyprompt_/status/2134830977738297366) — @everyprompt_ · 4 likes · 0 reposts · 5 bookmarks
 - [Grok Imagine：《The Fireplace at Midnight》圣诞阁楼壁炉图像提示词与 15 秒循环视频提示词（作者自回）](https://x.com/DavidLi36143625/status/2134645081072345559) — @DavidLi36143625 · 2 likes · 0 reposts · 1 bookmarks
 - [Grok Imagine 数学艺术：牛皮纸彭罗斯雕塑旋转的无缝循环视频提示词](https://x.com/carolletta/status/2134725546257072457) — @carolletta · 6 likes · 0 reposts · 0 bookmarks
 - [Grok Imagine：《The Perfect Candidate》拟人化蟒蛇面试 3D 动画图文一体化视频提示词](https://x.com/DavidLi36143625/status/2133919601650184514) — @DavidLi36143625 · 1 likes · 0 reposts · 1 bookmarks
@@ -154,6 +164,7 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 
 ### <a id="tag-seedance"></a>`seedance`
 
+- [Seedance 2.6 图生视频：针织帽小鹿的温馨圣诞水彩动画（无对白、缓慢平移）](https://x.com/churvikv/status/2135052877953409479) — @churvikv · 55 likes · 10 reposts · 2 bookmarks
 - [Seedance 2.5：纸艺微缩城市从黎明到夜晚、纸鹤飞越纸城的 30 秒连续镜头提示词（作者自回，含中文翻译）](https://x.com/chigua8888ai/status/2134100409648312678) — @chigua8888ai · 0 likes · 0 reposts · 0 bookmarks
 - [Seedance 2.5：3D 动画动作喜剧《busted??? never!!!》多分镜视频提示词（作者自回）](https://x.com/_YasirNFT/status/2134297267058221499) — @_YasirNFT · 16 likes · 2 reposts · 1 bookmarks
 - [Seedance 2.6 黑暗巫师短片：反派闯入战斗、写出每个人朝向的多分镜提示词（作者自回）](https://x.com/PJaccetturo/status/2134308450759024821) — @PJaccetturo · 1689 likes · 195 reposts · 1051 bookmarks
@@ -220,6 +231,7 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 
 ### <a id="tag-veo"></a>`veo`
 
+- [Veo 3 竖屏手机实拍风：BMW M4 撞向藏着混凝土路桩的雪人，三段时间轴提示词](https://x.com/Pavlove500/status/2135046324466696585) — @Pavlove500 · 14 likes · 0 reposts · 0 bookmarks
 - [Veo 3：羊年主题白山羊与栗色马在红色圆顶中的鱼眼分时段视频提示词（作者自回）](https://x.com/Pavlove500/status/2134645940757889063) — @Pavlove500 · 15 likes · 0 reposts · 0 bookmarks
 - [微恐反转 2D 涂鸦短动画全套提示词：4 张关键帧、图生视频与剪辑说明（中英文两版，作者连续自回）](https://x.com/ProofOfVibe_HQ/status/2133040258803712146) — @ProofOfVibe_HQ · 8 likes · 2 reposts · 11 bookmarks
 - [MR.PROMPT Studio 竖屏短剧《超強颱風「張桂蘭」》分镜提示词表](https://x.com/MrPromptStudio/status/2132516824638251152) — @MrPromptStudio · 0 likes · 0 reposts · 0 bookmarks
@@ -262,6 +274,8 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 
 ### <a id="tag-muse"></a>`muse`
 
+- [Muse 咖啡店短剧复刻：额头奶油笑料的三镜头分镜提示词、逐镜生成版与负面提示词（作者自回）](https://x.com/Gotohong17/status/2134916187729674474) — @Gotohong17 · 0 likes · 0 reposts · 0 bookmarks
+- [超写实 AI UGC 角色替换：角色三视图设定表提示词 + Muse Video 2 整人替换提示词](https://x.com/simonecanciello/status/2134944096217141313) — @simonecanciello · 33 likes · 1 reposts · 31 bookmarks
 - [根据角色参考图定制 30 秒电影级短片分镜、生成 Muse 视频制作提示词的提示词](https://x.com/nana_ai_diary/status/2134606197684629777) — @nana_ai_diary · 1 likes · 0 reposts · 0 bookmarks
 - [Muse Video 2：以角色设定表为首帧、仅画框内照片动起来的 10 秒视频提示词（作者自回）](https://x.com/Alex_TCTR/status/2134760133721006467) — @Alex_TCTR · 4 likes · 0 reposts · 4 bookmarks
 - [Muse Video 2（Higgsfield）：将人物角色卡无缝植入 1983 年洛杉矶夜街历史影像一镜到底提示词](https://x.com/maxescu/status/2133841979343802608) — @maxescu · 297 likes · 0 reposts · 221 bookmarks
@@ -291,6 +305,7 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 
 ### <a id="tag-gpt-image"></a>`gpt-image`
 
+- [Seedance 2.6 图生视频：针织帽小鹿的温馨圣诞水彩动画（无对白、缓慢平移）](https://x.com/churvikv/status/2135052877953409479) — @churvikv · 55 likes · 10 reposts · 2 bookmarks
 - [Seedance 2.5 + GPT Image 2.6：浣熊飙车躲避直升机与坦克追击的 3D 动画分镜提示词](https://x.com/_YasirNFT/status/2133459726054625317) — @_YasirNFT · 32 likes · 9 reposts · 9 bookmarks
 - [Seedance 2.5 + GPT Image 2 皮克斯风 3D 动画：浣熊开车追逐片段（作者自回）](https://x.com/_YasirNFT/status/2133114191351279982) — @_YasirNFT · 56 likes · 5 reposts · 18 bookmarks
 - [Seedance 2.5 + GPT Image 2.5：3D 动画喜剧追逐分镜提示词（作者连续两条自回）](https://x.com/_YasirNFT/status/2131654316788187334) — @_YasirNFT · 154 likes · 16 reposts · 64 bookmarks
@@ -302,6 +317,7 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 
 ### <a id="tag-midjourney"></a>`midjourney`
 
+- [Kling 4.5 Preview 变身打斗长提示词：英雄 Lu Heng 化为「Azure-Abyss Bronze Law」青铜神像甲胄](https://x.com/iamzvai/status/2134822067589787964) — @iamzvai · 7 likes · 1 reposts · 5 bookmarks
 - [Midjourney 首帧 + Kling 4.5：暗黑奇幻吸血鬼领主与恶魔大战完整动画分镜与音效提示词](https://x.com/BlendiByl/status/2133663733239128297) — @BlendiByl · 2 likes · 0 reposts · 0 bookmarks
 - [Midjourney V9 首帧 + Nano Banana 3 修正 + Kling 4.5 Preview 动画：2000 年代日式动画风列车片段完整提示词](https://x.com/0xMrWzrd/status/2133032657621496014) — @0xMrWzrd · 3 likes · 0 reposts · 2 bookmarks
 - [Kling 4.5 Preview 用角色设定图做「全能参考」：45 秒手绘 2D 念力少年浪漫喜剧动画（作者自回）](https://x.com/imhealmachine/status/2132810751454990579) — @imhealmachine · 77 likes · 6 reposts · 44 bookmarks
@@ -395,6 +411,7 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 
 ### <a id="tag-suno"></a>`suno`
 
+- [Grok Imagine 图生视频：15 秒 TRIGGER 剧场版动画质感的前卫街头时尚 MV 分镜提示词（作者自回）](https://x.com/JettHuu/status/2134977527852773691) — @JettHuu · 4 likes · 0 reposts · 2 bookmarks
 - [Grok Imagine × Suno V6.1：《小狐狸的圣诞旅程》多镜头视频与配乐完整提示词](https://x.com/DavidLi36143625/status/2133522900938629562) — @DavidLi36143625 · 1 likes · 0 reposts · 1 bookmarks
 - [Kling 歌舞伎剧场 45 秒手绘 2D 超自然对决（作者自回）](https://x.com/kojomojoworld/status/2132992709312786943) — @kojomojoworld · 18 likes · 2 reposts · 14 bookmarks
 - [30 秒 Vocaloid 风 MV 验证视频提示词（含 Suno 风格与歌词参考）](https://x.com/su_nagomi/status/2131177763164041439) — @su_nagomi · 1 likes · 0 reposts · 0 bookmarks
@@ -445,6 +462,7 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 
 ### <a id="tag-elevenlabs"></a>`elevenlabs`
 
+- [城市漫游视频可复用提示词：实时速度、六镜头硬切、多地点场景与备选 B-roll 模板](https://x.com/PrometheanAIX/status/2134919976905523477) — @PrometheanAIX · 35 likes · 1 reposts · 6 bookmarks
 - [10 秒竖屏运动服饰广告：Nano Banana 3 定妆图 + Kling 3 Pro 三镜头（作者自回）](https://x.com/MayAIUniverse/status/2131518875846230463) — @MayAIUniverse · 1 likes · 1 reposts · 0 bookmarks
 - [Midjourney 首帧 + Kling 推进：40 秒雾中沼泽长镜头工作流](https://x.com/Unnato_0x/status/2129671458997543222) — @Unnato_0x · 3 likes · 1 reposts · 0 bookmarks
 - [30 秒告别短片工作流（含 Veo / Kling 示例提示词）](https://x.com/AIPulseNewsX/status/2126020754160689611) — @AIPulseNewsX · 10 likes · 2 reposts · 5 bookmarks
@@ -482,6 +500,7 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 
 ### <a id="tag-higgsfield"></a>`higgsfield`
 
+- [超写实 AI UGC 角色替换：角色三视图设定表提示词 + Muse Video 2 整人替换提示词](https://x.com/simonecanciello/status/2134944096217141313) — @simonecanciello · 33 likes · 1 reposts · 31 bookmarks
 - [Higgsfield Anime Studio：PLANET GEM 45 秒 90 年代赛璐璐魔法少女追逐对决提示词（首尾帧控制）](https://x.com/crea_dei/status/2134483101715988507) — @crea_dei · 0 likes · 0 reposts · 1 bookmarks
 - [Kling 4.5 Preview：Minecraft Steve 对战宇智波斑的动漫风战斗提示词](https://x.com/solyatic/status/2134636938007285801) — @solyatic · 27 likes · 2 reposts · 9 bookmarks
 - [Muse Video 2（Higgsfield）：将人物角色卡无缝植入 1983 年洛杉矶夜街历史影像一镜到底提示词](https://x.com/maxescu/status/2133841979343802608) — @maxescu · 297 likes · 0 reposts · 221 bookmarks
@@ -490,6 +509,7 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 
 ### 未标注模型
 
+- [真人自拍感视频：略高于视线下倾 10-15 度的手机前置摄像头自拍提示词（作者自回，分两部分）](https://x.com/kevin_wu102/status/2134828287809720608) — @kevin_wu102 · 0 likes · 0 reposts · 0 bookmarks
 - [甩头变装转场：丸子头睡衣到海边红裙的 10 秒一镜到底视频提示词（作者自回 1/5–5/5）](https://x.com/AIVideoPromptCN/status/2134479366201467290) — @AIVideoPromptCN · 0 likes · 0 reposts · 0 bookmarks
 - [15 秒一镜到底韩系女团热舞：按时间点写死动作的竖屏视频提示词（作者自回 1/5–5/5）](https://x.com/ljlsky888/status/2134463654125015500) — @ljlsky888 · 2 likes · 0 reposts · 0 bookmarks
 - [MiniMax H3 风格八镜头对白场景：姜文式写实质感的煤油灯下对手戏](https://x.com/PixelAigc/status/2133183914168684908) — @PixelAigc · 3 likes · 0 reposts · 3 bookmarks
@@ -522,6 +542,7 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 
 ## 最新收集 / Latest collection
 
+- **[2026-12-22](archive/2026-12-22.md)** — 12 条
 - **[2026-12-21](archive/2026-12-21.md)** — 12 条
 - **[2026-12-20](archive/2026-12-20.md)** — 10 条
 - **[2026-12-19](archive/2026-12-19.md)** — 9 条
@@ -548,227 +569,303 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 - **[2026-11-28](archive/2026-11-28.md)** — 10 条
 - **[2026-11-27](archive/2026-11-27.md)** — 2 条
 
-### 2026-12-21 精选
+### 2026-12-22 精选
 
-完整正文、热度数字与原帖链接见 [archive/2026-12-21.md](archive/2026-12-21.md)。下方长提示词只展示节选。
+完整正文、热度数字与原帖链接见 [archive/2026-12-22.md](archive/2026-12-22.md)。下方长提示词只展示节选。
 
-本日共收录 12 条完整可复制的视频提示词，例如：Kling 4.5 Preview：Minecraft Steve 对战宇智波斑的动漫风战斗提示词、Veo 3：羊年主题白山羊与栗色马在红色圆顶中的鱼眼分时段视频提示词（作者自回）、Muse Video 2：以角色设定表为首帧、仅画框内照片动起来的 10 秒视频提示词（作者自回）。
+本日共收录 12 条完整可复制的视频提示词，例如：超写实 AI UGC 角色替换：角色三视图设定表提示词 + Muse Video 2 整人替换提示词、Seedance 2.6 图生视频：针织帽小鹿的温馨圣诞水彩动画（无对白、缓慢平移）、Kling 4.5 Preview 首尾帧动画：风之舞者与动能打击者在海岸风车山丘的追逐打斗分镜（作者自回）。
 
-### Kling 4.5 Preview：Minecraft Steve 对战宇智波斑的动漫风战斗提示词
+### 超写实 AI UGC 角色替换：角色三视图设定表提示词 + Muse Video 2 整人替换提示词
 
-- **模型 tags：** `kling` `higgsfield`
-- **来源：** [https://x.com/solyatic/status/2134636938007285801](https://x.com/solyatic/status/2134636938007285801)
-- **作者：** [@solyatic](https://x.com/solyatic)
-- **热度：** 27 likes · 2 reposts · 9 bookmarks
-- **发布时间：** 2026-12-20 21:08 CST (UTC+8)
-- **收集时间：** 2026-12-21 09:28 CST (UTC+8)
+- **模型 tags：** `muse` `higgsfield`
+- **来源：** [https://x.com/simonecanciello/status/2134944096217141313](https://x.com/simonecanciello/status/2134944096217141313)
+- **作者：** [@simonecanciello](https://x.com/simonecanciello)
+- **热度：** 33 likes · 1 reposts · 31 bookmarks
+- **发布时间：** 2026-12-21 17:28 CST (UTC+8)
+- **收集时间：** 2026-12-22 09:28 CST (UTC+8)
 
 **提示词正文：**
 
-> "Create a cinematic fight between Minecraft Steve and Madara Uchiha. Steve using all his features and appears with a glowing purple sword and overpowers Madara using fire, explosions, and blue energy effects. Madara’s Rinnegan is shown in a close-up looking defeated. Ends with Steve floating high in the sky above a dusty battlefield. Anime-style animation mixed with Minecraft aesthetics, dramatic and meme-like."
+> “Character turnaround sheet of the person from the reference photo, six views: full body front, side and back + super close-up front, side and back. Strictly keep 100% of face, hair, body, clothing and all details from the reference.
+> Clean gray background, consistent and natural lighting.”
+>
+> “Replace the man in <<<video_1>>> entirely with the man from <<<image_1>>>
+>
+> Perform a complete character replacement, NOT just a face swap. His face, hairstyle, skin tone, physique, body proportions, clothing, accessories and all identifying features must come exclusively from <<<image_1>>>
 
-### Veo 3：羊年主题白山羊与栗色马在红色圆顶中的鱼眼分时段视频提示词（作者自回）
+…（全文见 [archive/2026-12-22.md](archive/2026-12-22.md)）
+
+### Seedance 2.6 图生视频：针织帽小鹿的温馨圣诞水彩动画（无对白、缓慢平移）
+
+- **模型 tags：** `seedance` `gpt-image`
+- **来源：** [https://x.com/churvikv/status/2135052877953409479](https://x.com/churvikv/status/2135052877953409479)
+- **作者：** [@churvikv](https://x.com/churvikv)
+- **热度：** 55 likes · 10 reposts · 2 bookmarks
+- **发布时间：** 2026-12-22 00:40 CST (UTC+8)
+- **收集时间：** 2026-12-22 09:28 CST (UTC+8)
+
+**提示词正文：**
+
+> Spoken-language constraint: No dialogue, no voiceover. Cozy magical winter christmas scene, cute cartoon fawn in warm knitted hat and scarf, soft falling snow, warm glowing vintage street lamps, twinkling christmas lights on background, smooth slow panning camera, seamless natural transition between reference scenes, soft pastel pink and blue winter color palette, detailed watercolor illustration style, gentle slow motion, no artifacts, dreamy fairy tale atmosphere.
+
+### Kling 4.5 Preview 首尾帧动画：风之舞者与动能打击者在海岸风车山丘的追逐打斗分镜（作者自回）
+
+- **模型 tags：** `kling`
+- **来源：** [https://x.com/itsPixieVerse/status/2134996871945056757](https://x.com/itsPixieVerse/status/2134996871945056757)
+- **作者：** [@itsPixieVerse](https://x.com/itsPixieVerse)
+- 所属讨论串：完整提示词见作者自回 https://x.com/itsPixieVerse/status/2134997129836064963
+- **热度：** 27 likes · 3 reposts · 16 bookmarks
+- **发布时间：** 2026-12-21 20:58 CST (UTC+8)
+- **收集时间：** 2026-12-22 09:28 CST (UTC+8)
+
+**提示词正文：**
+
+> Cinematic Japanese semi-realistic 3D CG animated feature: luminous summer light, soft bloom, glossy hair strands, real cloth motion, vivid saturated summer colours, dynamic action animation with fast camera moves and motion blur. Animate from the start frame to the end frame and keep both characters, the coastal windmill hill, the red-and-white airship and the rendering style exactly as in the frames. Lira is the golden-blonde wind dancer with the side braid, flower-trimmed sky-blue cropped jacket and swirling translucent wind sleeves; Ren is the dark-haired kinetic striker in the billowing coral-red overshirt whose kicks erupt in crimson-orange shock-rings.
+
+…（全文见 [archive/2026-12-22.md](archive/2026-12-22.md)）
+
+### 城市漫游视频可复用提示词：实时速度、六镜头硬切、多地点场景与备选 B-roll 模板
+
+- **模型 tags：** `elevenlabs`
+- **来源：** [https://x.com/PrometheanAIX/status/2134919976905523477](https://x.com/PrometheanAIX/status/2134919976905523477)
+- **作者：** [@PrometheanAIX](https://x.com/PrometheanAIX)
+- **热度：** 35 likes · 1 reposts · 6 bookmarks
+- **发布时间：** 2026-12-21 15:52 CST (UTC+8)
+- **收集时间：** 2026-12-22 09:28 CST (UTC+8)
+
+**提示词正文：**
+
+> Reusable Video Prompt
+>
+> Motion & Pacing — Highest Priority
+>
+> Film entirely in real time at 1x speed. Every physical action must occur at authentic real-world speed, as if observing actual people in everyday life.
+>
+> Natural walking speeds, spontaneous gestures, realistic head movements, spontaneous facial expressions and immediate physical reactions.
+>
+> Background pedestrians, vehicles, hair and clothing must also move at normal real-world speeds.
+>
+> Absolutely no slow motion, speed ramps, prolonged gestures, artificially slowed expressions, floating movements or exaggerated pauses.
+>
+> Visual Direction
+
+…（全文见 [archive/2026-12-22.md](archive/2026-12-22.md)）
+
+### Kling 4.5 Preview 变身打斗长提示词：英雄 Lu Heng 化为「Azure-Abyss Bronze Law」青铜神像甲胄
+
+- **模型 tags：** `midjourney` `kling`
+- **来源：** [https://x.com/iamzvai/status/2134822067589787964](https://x.com/iamzvai/status/2134822067589787964)
+- **作者：** [@iamzvai](https://x.com/iamzvai)
+- **热度：** 7 likes · 1 reposts · 5 bookmarks
+- **发布时间：** 2026-12-21 09:23 CST (UTC+8)
+- **收集时间：** 2026-12-22 09:28 CST (UTC+8)
+
+**提示词正文：**
+
+> Prompt:@ Image1 → @ Image3 Hero · Lu Heng transforming into "Azure-Abyss Bronze Law" (Full-Coverage Ancient Ceremonial Idol Robe-Armor × Floating Segmented Facets): Male human @ Image1 wearing a midnight deep-blue asymmetrical architectural cropped outer shirt with distressed bronze clasps, deep charcoal-blue wide-pleated cropped structural trousers, square-toed heavy-soled combat boots, and a multi-faceted oxidized bronze acoustic resonance ring clasped around his left forearm; expanding and transforming via "Acoustic Standing-Wave × Floating-Block Suspension Assembly" into @ Image3—heavy, draping oxidized peacock-bronze layered ceremonial-robe armor resembling an ancient temple idol, a ful
+
+…（全文见 [archive/2026-12-22.md](archive/2026-12-22.md)）
+
+### Veo 3 竖屏手机实拍风：BMW M4 撞向藏着混凝土路桩的雪人，三段时间轴提示词
 
 - **模型 tags：** `veo`
-- **来源：** [https://x.com/Pavlove500/status/2134645940757889063](https://x.com/Pavlove500/status/2134645940757889063)
+- **来源：** [https://x.com/Pavlove500/status/2135046324466696585](https://x.com/Pavlove500/status/2135046324466696585)
 - **作者：** [@Pavlove500](https://x.com/Pavlove500)
-- 所属讨论串：完整提示词见作者自回 https://x.com/Pavlove500/status/2134646287777612034
-- **热度：** 15 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-20 21:43 CST (UTC+8)
-- **收集时间：** 2026-12-21 09:28 CST (UTC+8)
+- **热度：** 14 likes · 0 reposts · 0 bookmarks
+- **发布时间：** 2026-12-22 00:14 CST (UTC+8)
+- **收集时间：** 2026-12-22 09:28 CST (UTC+8)
 
 **提示词正文：**
 
-> 0–2.5s: Open on a fisheye macro close-up pushing rapidly toward the red mirrored sport sunglasses of the white goat from the reference image inside a glossy red dome. Overhead red reflections slide across the mirrored lenses, showing a startled chestnut horse wearing a shiny festive tinsel collar standing behind in the dome. We hear a sharp camera whoosh, soft breathing, and rustling metallic tinsel.
+> 0–3s: Open on a raw vertical 9:16 handheld smartphone video in flat overcast winter daylight at the slushy snowy edge of a quiet European shopping plaza driveway beside snow-dusted trees and storefronts. In the foreground stands a huge, wide, completely solid pure-white snowman packed thickly with snow all the way down to the wet pavement, with a carrot nose and two small dark eyes—nothing else is visible around or inside it. A young boy in a bright blue puffer jacket and dark beanie and a young girl in a burgundy winter parka and white knit scarf finish patting the snowman's side. Behind them, a brand-new glossy metallic dark-blue BMW M4 sports coupe pulls up facing the snowman, flashes its
 
-…（全文见 [archive/2026-12-21.md](archive/2026-12-21.md)）
+…（全文见 [archive/2026-12-22.md](archive/2026-12-22.md)）
 
-### Muse Video 2：以角色设定表为首帧、仅画框内照片动起来的 10 秒视频提示词（作者自回）
-
-- **模型 tags：** `muse`
-- **来源：** [https://x.com/Alex_TCTR/status/2134760133721006467](https://x.com/Alex_TCTR/status/2134760133721006467)
-- **作者：** [@Alex_TCTR](https://x.com/Alex_TCTR)
-- 所属讨论串：完整提示词见作者自回 https://x.com/Alex_TCTR/status/2134760144152199573
-- **热度：** 4 likes · 0 reposts · 4 bookmarks
-- **发布时间：** 2026-12-21 05:17 CST (UTC+8)
-- **收集时间：** 2026-12-21 09:28 CST (UTC+8)
-
-**提示词正文：**
-
-> The first frame is a printed character sheet page. The page itself never changes: the camera is locked and does not move, the grid, the thin dividing lines, every title, every label, the colour swatches and the grey background stay exactly as in the first frame, sharp and still, for the whole 10 seconds. Only the photographs inside the page come alive, each one inside its own panel, never crossing a dividing line. It is the same real woman in every panel, with the same face, hair, jacket, jeans and trainers.
-
-…（全文见 [archive/2026-12-21.md](archive/2026-12-21.md)）
-
-### Kling 4.5 Preview 关键帧模式：《The Lost Wind Chime》15 秒 3D 动画视频提示词
-
-- **模型 tags：** `kling`
-- **来源：** [https://x.com/HeyAbhishek/status/2134624236287492391](https://x.com/HeyAbhishek/status/2134624236287492391)
-- **作者：** [@HeyAbhishek](https://x.com/HeyAbhishek)
-- **热度：** 1 likes · 0 reposts · 5 bookmarks
-- **发布时间：** 2026-12-20 20:17 CST (UTC+8)
-- **收集时间：** 2026-12-21 09:28 CST (UTC+8)
-
-**提示词正文：**
-
-> "Create a 15-second horizontal landscape 16:9 video. TITLE: The Lost Wind Chime. REFERENCE: Begin directly from the uploaded first frame and preserve its exact visual identity throughout the entire sequence. Maintain consistent character designs, facial features, body proportions, clothing, kitten markings, wind chime design, architectural details and environmental geography across every shot. Create a continuous emotional story using multiple cinematic camera angles and natural cuts. SUBJECTS: The Girl: A cheerful 10-year-old girl with warm brown eyes, soft rounded cheeks, subtle freckles and black hair tied into a messy ponytail. She wears a pastel yellow summer dress, a small brown crossb
-
-…（全文见 [archive/2026-12-21.md](archive/2026-12-21.md)）
-
-### Grok Imagine 数学艺术：牛皮纸彭罗斯雕塑旋转的无缝循环视频提示词
+### Grok Imagine 房间/后院改造视频：从一张手机照片出发的 6 条分步提示词（作者自回）
 
 - **模型 tags：** `grok-imagine`
-- **来源：** [https://x.com/carolletta/status/2134725546257072457](https://x.com/carolletta/status/2134725546257072457)
-- **作者：** [@carolletta](https://x.com/carolletta)
-- **热度：** 6 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-21 03:00 CST (UTC+8)
-- **收集时间：** 2026-12-21 09:28 CST (UTC+8)
+- **来源：** [https://x.com/everyprompt_/status/2134830977738297366](https://x.com/everyprompt_/status/2134830977738297366)
+- **作者：** [@everyprompt_](https://x.com/everyprompt_)
+- 所属讨论串：完整提示词见作者自回 https://x.com/everyprompt_/status/2134830978568745369
+- **热度：** 4 likes · 0 reposts · 5 bookmarks
+- **发布时间：** 2026-12-21 09:59 CST (UTC+8)
+- **收集时间：** 2026-12-22 09:28 CST (UTC+8)
 
 **提示词正文：**
 
-> the kraft penrose sculpture rotates while raking light sweeps across the folded facets, seamless loop, static camera, soft cardboard creak sounds, no music
-
-### Grok Imagine：《The Fireplace at Midnight》圣诞阁楼壁炉图像提示词与 15 秒循环视频提示词（作者自回）
-
-- **模型 tags：** `grok-imagine`
-- **来源：** [https://x.com/DavidLi36143625/status/2134645081072345559](https://x.com/DavidLi36143625/status/2134645081072345559)
-- **作者：** [@DavidLi36143625](https://x.com/DavidLi36143625)
-- 所属讨论串：完整提示词见作者自回 https://x.com/DavidLi36143625/status/2134645486543909226
-- **热度：** 2 likes · 0 reposts · 1 bookmarks
-- **发布时间：** 2026-12-20 21:40 CST (UTC+8)
-- **收集时间：** 2026-12-21 09:28 CST (UTC+8)
-
-**提示词正文：**
-
-> ## Title
-> The Fireplace at Midnight
+> 1) Show the "before" room
 >
-> ## Image Prompt (1:1)
-> Camera Angle/Distance:
-> A sweeping wide-angle full-room perspective shot captured from one corner of the expansive studio loft, looking diagonally outward across the entire interior to reveal the whole space at once—from the dark wide-plank smoked oak flooring in the foreground to the tall coffered acoustic ceiling above, the full expanse of the opposite window wall, and every architectural zone and furnishing in balanced, grand scale.
+> "Animate this photo of [ROOM OR BACKYARD] with a slow, steady pan from left to right. Keep every wall, window, and piece of furniture exactly the same. Soft natural daylight drifting across the floor, gentle indoor silence with faint birds outside."
 >
-> Environment:
+> 2) Watch the makeover happen
+>
+> "Start from this exact photo of [ROOM OR BACKYARD]. Keep the walls, windows, and layout identical as the space smoothly transforms into a [DREAM STYLE] makeover with [KEY UPGRADE]. Realistic textures, warm daylight, soft whoosh sound on the change."
+>
+> 3) Walk through the finished space
 
-…（全文见 [archive/2026-12-21.md](archive/2026-12-21.md)）
+…（全文见 [archive/2026-12-22.md](archive/2026-12-22.md)）
 
-### Kling AI 产品展示：不锈钢水杯 15 秒旋转镜头的初版与修正版提示词对比
+### Kling 4.5 Preview 45 秒一镜到底产品片：手机、手表、相机与耳机在零重力中拆解再组装的 14 镜头提示词（作者自回）
 
 - **模型 tags：** `kling`
-- **来源：** [https://x.com/heyfionaai/status/2134489123260137657](https://x.com/heyfionaai/status/2134489123260137657)
-- **作者：** [@heyfionaai](https://x.com/heyfionaai)
-- **热度：** 1 likes · 0 reposts · 1 bookmarks
-- **发布时间：** 2026-12-20 11:20 CST (UTC+8)
-- **收集时间：** 2026-12-21 09:28 CST (UTC+8)
+- **来源：** [https://x.com/janmexico/status/2135072892421361799](https://x.com/janmexico/status/2135072892421361799)
+- **作者：** [@janmexico](https://x.com/janmexico)
+- 所属讨论串：完整提示词见作者自回 https://x.com/janmexico/status/2135072894992441605
+- **热度：** 2 likes · 1 reposts · 2 bookmarks
+- **发布时间：** 2026-12-22 02:00 CST (UTC+8)
+- **收集时间：** 2026-12-22 09:28 CST (UTC+8)
 
 **提示词正文：**
 
-> AI turned my water bottle into plastic. One detail brought it back to life. Goal: clean, cinematic 15s product reveal that feels premium. 
+> Arricam LT, Cooke S4/i primes, 35mm Kodak Vision3 500T, 1.85:1 spherical, T2.8, shallow depth of field, halation on highlights, fine organic grain, lifted milky blacks, low contrast, no sharpening, no HDR.
 >
-> Tool: Kling AI. First prompt: "A modern stainless steel water bottle rotating slowly on a white background, cinematic lighting, 4K, product commercial." 
->
-> Problem: looked generic and plastic, rotation was slightly jerky, lighting was flat. 
->
-> Fix: "premium brushed stainless steel water bottle with subtle condensation droplets, smooth 360° rotation, soft studio lighting with realistic reflections and rim light, minimal white background, high-end product commercial, 4K."
+> Liquid Titanium grade: graphite and deep charcoal void as the field, brushed titanium, gold circuitry and sapphire glass as the hero tones, cyan rim light carving every edge, warm amber key on metal, lifted shadows that never reach black, floating dust motes catching light. Zero-gravity product cinematography, every part drifting with real weight and inertia. Camera always moving, never locked off.
 
-…（全文见 [archive/2026-12-21.md](archive/2026-12-21.md)）
+…（全文见 [archive/2026-12-22.md](archive/2026-12-22.md)）
 
-### ChatGPT 直出 30 秒日系 Q 版动态漫画短视频的一套提示词
+### Grok Imagine 图生视频：15 秒 TRIGGER 剧场版动画质感的前卫街头时尚 MV 分镜提示词（作者自回）
 
-- **模型 tags：** `chatgpt`
-- **来源：** [https://x.com/clanhj611/status/2134801522571485688](https://x.com/clanhj611/status/2134801522571485688)
-- **作者：** [@clanhj611](https://x.com/clanhj611)
-- **热度：** 1 likes · 0 reposts · 1 bookmarks
-- **发布时间：** 2026-12-21 08:02 CST (UTC+8)
-- **收集时间：** 2026-12-21 09:28 CST (UTC+8)
+- **模型 tags：** `grok-imagine` `suno`
+- **来源：** [https://x.com/JettHuu/status/2134977527852773691](https://x.com/JettHuu/status/2134977527852773691)
+- **作者：** [@JettHuu](https://x.com/JettHuu)
+- 所属讨论串：完整提示词见作者自回 https://x.com/JettHuu/status/2134977531757605170
+- **热度：** 4 likes · 0 reposts · 2 bookmarks
+- **发布时间：** 2026-12-21 19:41 CST (UTC+8)
+- **收集时间：** 2026-12-22 09:28 CST (UTC+8)
 
 **提示词正文：**
 
-> 【根据你对我的理解，生成一份卡通IP角色。
+> 15秒，16:9。
 >
-> 根据我的日常经历，制作一条30秒的日系Q版二次元动态漫画短视频。
+> TRIGGER制作的剧场版动画品质。
+> 融合前卫街头时尚影片与刺激MV的影像作品。
 >
-> 要求画风精致、色彩明亮、表情夸张、动作灵动，采用双角色对话、幽默自嘲、反差喜剧的叙事方式，开头吸引人，结尾有反转。
+> 大胆无畏的表情、挑衅的眼神、俏皮的手势、极端透视、超近距离镜头、高速闪切。
 >
-> 加入中文配音、动态字幕、背景音乐和趣味音效。
+> 【输入图像・角色固定】
 >
-> 先让我确认IP形象和剧本，再通过代码逐帧渲染，直接交付1080P的MP4成片，拒绝PPT式动画。】
-
-### 15 秒一镜到底韩系女团热舞：按时间点写死动作的竖屏视频提示词（作者自回 1/5–5/5）
-
-- **来源：** [https://x.com/ljlsky888/status/2134463654125015500](https://x.com/ljlsky888/status/2134463654125015500)
-- **作者：** [@ljlsky888](https://x.com/ljlsky888)
-- 所属讨论串：完整提示词见作者自回 https://x.com/ljlsky888/status/2134463760656159185
-- **热度：** 2 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-20 09:39 CST (UTC+8)
-- **收集时间：** 2026-12-21 09:28 CST (UTC+8)
-
-**提示词正文：**
-
-> (1/5)15秒，9:16竖屏，8K超高清真人写实摄影，成年女性，优雅妩媚的韩系女团热舞，融合拉丁舞扭胯、交叉踩步、花手、甩发及模特走秀动作，强烈节奏卡点，一镜到底。
+> 将附件图像解读为角色设计的标准参考资料。
+> 从一开始就展开全新影像。
+> 不显示设定资料、网格线和白色背景。
 >
-> (2/5)严格锁定参考图人物五官、身材比例、发型、服饰及背景，黑色高开叉修身缎面长礼服，黑色细跟高跟鞋，长卷发自然飘动，高级酒店走廊，暖色灯光，大理石地面。0–3秒：单手扶墙，双腿交替屈膝踩点，连续左右大幅度扭胯，肩部与腰部协调律动，头部轻轻侧倾，微笑直视镜头。
+> 严格保持参考图像中的五官、发型、瞳孔、头身比例、服装、饰品、标志、配色、线稿和画风。
 >
-> (3/5)3–5秒：双臂从身体两侧抬起，在头顶交叉后向外展开，手腕灵活转动，配合连续摆胯和轻微屈膝。5–7秒：双手快速下落，身体侧转45度，交叉迈步，腰胯连续卡点，大幅度自然甩发，黑色缎面裙摆随转身自然飞舞。
+> 外观・服装补充说明：
+> （按需填写）
 >
-> (4/5)7–9秒：双手快速举过头顶，连续花手动作，随后沿肩部向身体两侧展开，配合肩腰波浪律动，眼神自信妩媚。9–12秒：向镜头交叉迈步，右手撩动长发，左手叉腰，连续左右摆胯，轻盈抬腿，展现模特走秀般的优雅姿态。
+> 【视觉】
 >
-> (5/5)12–15秒：侧身返回墙边，单手扶墙，另一只手叉腰，双腿自然交叉，连续两次扭胯，微微侧头，微笑凝视镜头，优雅定格。固定全身镜头，保持头部与高跟鞋完整入镜，动作流畅连贯，人体结构准确，裙摆与头发具有真实物理动态，背景稳定，无切镜，无闪烁，无肢体变形。
-
-### Higgsfield Anime Studio：PLANET GEM 45 秒 90 年代赛璐璐魔法少女追逐对决提示词（首尾帧控制）
-
-- **模型 tags：** `higgsfield`
-- **来源：** [https://x.com/crea_dei/status/2134483101715988507](https://x.com/crea_dei/status/2134483101715988507)
-- **作者：** [@crea_dei](https://x.com/crea_dei)
-- **热度：** 0 likes · 0 reposts · 1 bookmarks
-- **发布时间：** 2026-12-20 10:56 CST (UTC+8)
-- **收集时间：** 2026-12-21 09:28 CST (UTC+8)
-
-**提示词正文：**
-
-> PLANET GEM
-> DURATION 45 SECONDS. FIRST AND LAST FRAME CONTROL.
+> 以黑、白、青色、红色为主调的图形化影像空间。
 >
-> SCENE: Japanese theatrical 2D anime magical-girl battle with a 1990s cel anime feel. At an old seaside amusement park at sunset, a mischievous cat-power girl has stolen a planet guardian's glowing gem. A wild chase and duel along a rusty roller coaster, planets against claws, then a funny, warm ending.
+> 大胆的单色背景、几何图案、半调、印刷品纹理、锐利阴影、色差、正负片反转、剪影表现。
+>
+> 背景和图形随音乐节拍瞬间切换。
+> 不改变角色的五官和线稿。
+>
+> 【镜头】
+>
+> 超广角鱼眼、极端透视、荷兰角、急速推轨、瞬间变焦、高速环绕、甩镜。
+>
+> 角色探头看向镜头、伸手、改变镜头朝向的互动拍摄表现。
+>
+> 以面部特写为主。
+> 即使拍摄全身，也要让角色充满画面。
+> 不使用静态模特拍摄、单调的模特走秀和远距离拍摄。
+>
+> 【闪切】
+>
+> 配合音乐的重音，插入2～4帧的短促闪切。
+>
+> 瞳孔、无畏的笑容、指尖、发饰、服装图案、饰品、鞋子。
+>
+> 瞬间切换黑白、红黑二值化、青色剪影、正负片反转。
+>
+> 适时穿插清晰的常规动画面部画面。
+> 不使用连续剧烈闪烁，而是作为短促的影像重音使用。
+>
+> 【0～2秒】
+>
+> 黑色背景。
+> 突然将脸凑到镜头前。
+> 鱼眼带来的大胆透视。
+> 直视镜头，无畏地微笑。
+> 将食指伸向镜头。
+> 指尖触碰镜头的瞬间，红黑闪切。
+>
+> 【2～5秒】
+>
+> 白色和青色的图形化背景。
+> 大胆地改变身体朝向。
+> 配合用手指弹镜头的手势，镜头急剧倾斜。
 
-…（全文见 [archive/2026-12-21.md](archive/2026-12-21.md)）
+…（全文见 [archive/2026-12-22.md](archive/2026-12-22.md)）
 
-### 根据角色参考图定制 30 秒电影级短片分镜、生成 Muse 视频制作提示词的提示词
+### Kling 4.0 单条提示词：玻璃播放键爆开为专辑封面并循环回到播放键的音乐应用界面动画（作者自回，分两部分）
 
-- **模型 tags：** `muse`
-- **来源：** [https://x.com/nana_ai_diary/status/2134606197684629777](https://x.com/nana_ai_diary/status/2134606197684629777)
-- **作者：** [@nana_ai_diary](https://x.com/nana_ai_diary)
+- **模型 tags：** `kling`
+- **来源：** [https://x.com/tirthgorasiya4/status/2135036173466910764](https://x.com/tirthgorasiya4/status/2135036173466910764)
+- **作者：** [@tirthgorasiya4](https://x.com/tirthgorasiya4)
+- 所属讨论串：完整提示词见作者自回 https://x.com/tirthgorasiya4/status/2135036461439443198
 - **热度：** 1 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-20 19:05 CST (UTC+8)
-- **收集时间：** 2026-12-21 09:28 CST (UTC+8)
+- **发布时间：** 2026-12-21 23:34 CST (UTC+8)
+- **收集时间：** 2026-12-22 09:28 CST (UTC+8)
 
 **提示词正文：**
 
-> 你是一位拥有顶级电影导演、动画导演、编剧、摄影指导、视觉特效师和音乐制作人能力的创作者。  请根据我上传的原始参考图片和角色设定图，为这个角色量身定制一部30秒的电影级短片，并生成一份可以直接复制给 Muse 执行的完整视频制作提示词。  
-> 【第一步：分析角色】  深入分析图片中的角色形象、性格气质、服装设计、视觉符号、色彩语言、艺术风格及潜在故事背景。  根据角色自身的特点，推演最适合它的世界观、身份、能力、环境和剧情。  角色设定图的白色背景仅用于展示角色，不作为视频场景的依据。  
-> 【第二步：原创剧情】  根据参考图片独立构思剧情。  不预设题材，不限制世界观，不套用固定故事模板。  自动判断角色适合动作、科幻、奇幻、悬疑、治愈、浪漫、史诗、冒险或其他题材，也可以融合多种题材。  充分利用角色身上的独特元素，让服装、配饰、外貌特征或标志性物品参与剧情推进。  如果将主角替换成其他角色，故事依然完全成立，说明剧情缺乏针对性，需要重新构思。  
-> 【第三步：视频节奏】  视频总时长30秒。  前3秒必须出现极具吸引力的视觉钩子，让观众产生继续观看的欲望。  3—10秒快速建立世界观与核心事件。  10—20秒持续推进剧情，丰富场景、动作与视觉元素。  20—27秒进入情绪或视觉高潮。  27—30秒设计令人印象深刻的结尾，可以是反转、悬念、情绪爆发或首尾呼应。  根据具体剧情灵活调整节奏。
+> A glass play button bursts into flying album covers, a search field and keyboard type Dracula, and the result opens into a Now Playing screen for Dracula by Tame Impala and JENNIE with a lens-like glass bubble following the touch. A blue lyrics card scrolls line by line , the track lands in Liked Songs with a green check, and the Liked Songs list plays it. The covers get sucked back into the glass circle, which turns into the Spotify logo and then back into the play button for a perfect loop, with the original drawings shown beside each shot
 
-…（全文见 [archive/2026-12-21.md](archive/2026-12-21.md)）
+### Muse 咖啡店短剧复刻：额头奶油笑料的三镜头分镜提示词、逐镜生成版与负面提示词（作者自回）
 
-### 甩头变装转场：丸子头睡衣到海边红裙的 10 秒一镜到底视频提示词（作者自回 1/5–5/5）
-
-- **来源：** [https://x.com/AIVideoPromptCN/status/2134479366201467290](https://x.com/AIVideoPromptCN/status/2134479366201467290)
-- **作者：** [@AIVideoPromptCN](https://x.com/AIVideoPromptCN)
-- 所属讨论串：完整提示词见作者自回 https://x.com/AIVideoPromptCN/status/2134479591037366537
+- **模型 tags：** `muse`
+- **来源：** [https://x.com/Gotohong17/status/2134916187729674474](https://x.com/Gotohong17/status/2134916187729674474)
+- **作者：** [@Gotohong17](https://x.com/Gotohong17)
+- 所属讨论串：完整提示词见作者自回 https://x.com/Gotohong17/status/2134916338242249184
 - **热度：** 0 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-20 10:41 CST (UTC+8)
-- **收集时间：** 2026-12-21 09:28 CST (UTC+8)
+- **发布时间：** 2026-12-21 15:37 CST (UTC+8)
+- **收集时间：** 2026-12-22 09:28 CST (UTC+8)
 
 **提示词正文：**
 
-> 【提示词 1/5，复制就能用】竖屏9:16，10秒，一镜到底变装短片。人物：年轻成年东方女性，眉眼清透；松散丸子头利落干净，素颜，皮肤白皙细腻。
+> 竖屏 720×1280，约 13.87 秒，3 个镜头硬切，切点 3.367 秒、5.133 秒。
 >
-> 【2/5】0–2.5秒：Ins奶油风墙面，她侧面跪坐俯身，穿睡衣，丸子头利落，素颜，氛围干净。2.5–4秒：快速一甩头，乌黑长发瞬间散落，垂顺温柔。
+> 场景：咖啡店，砖墙、木柜台、磨豆机、货架、木天花吊灯、墙面世界地图装饰，暖色调，真实摄影质感。
 >
-> 【3/5】4–6秒：长发完全披散，妆容变精致浓妆，眼神惊艳，气场全开。6–7秒：换上红色亮片银链挂脖礼服裙，场景同步切换到海边。
+> 角色A店员：黑发齐肩，白色抹胸蝴蝶结连衣裙，白手套。全程同一张脸同一服装。
+> 角色B顾客：亚裔美女烟熏妆，灰色齐肩发，灰毛衣、绿条纹领带、百褶裙、黑长袍、黑过膝袜。全程同一张脸同一服装。
 >
-> 【4/5】7–10秒慢动作：海边半身写真，长发被海风吹得凌乱飘逸；胶片摄影、摇拍、淡彩低饱和、漏光、高噪点颗粒，远处海鸥飞过。
+> 镜1（0–3.37秒，近景手持微移，正对柜台内）：店员在柜台内做咖啡，手上沾了奶油，抬手抹额头，把一坨白奶油抹在额头正中，自己没发现，额头顶着奶油笑着把白马克杯递向镜头。
 >
-> 【5/5】整体有滤镜，结尾慢动作；变装前后同一人，五官不变；不要变形、比例变化、手指畸形、字幕水印。来源：
+> 镜2（3.37–5.13秒，近景，世界地图墙背景）：顾客端着白马克杯憋笑，另一手食指指自己额头，提醒店员额头有奶油。
+>
+> 镜3（5.13–13.87秒，双人广角固定机位）：顾客站柜台外左侧端杯，店员额头奶油还在，笑着探身越过柜台；顾客后退半步、微微后仰躲一下，不要主动靠过去；店员追着探身亲顾客额头一下，顾客惊讶，随后两人大笑到尾。
+>
+> 道具锁定：白马克杯一只，镜1递出，镜2、镜3在顾客手里；店员额头奶油从镜1抹上后全程保留。
+> 无字幕、无水印、无 logo。声音后期用原参考音轨，生成时无台词。
+>
+> ## 分镜生成版（逐镜生成再拼时用）
+>
+> 镜1（生成4秒，裁0–3.367秒）：咖啡店柜台内，黑发白裙蝴蝶结店员背对镜头做咖啡，转身时抬手抹额头，额头正中留一坨白奶油，自己没发现，笑着把白马克杯递向镜头。近景手持微移，砖墙磨豆机背景，暖色调，真实摄影，无字幕水印。
+
+…（全文见 [archive/2026-12-22.md](archive/2026-12-22.md)）
+
+### 真人自拍感视频：略高于视线下倾 10-15 度的手机前置摄像头自拍提示词（作者自回，分两部分）
+
+- **来源：** [https://x.com/kevin_wu102/status/2134828287809720608](https://x.com/kevin_wu102/status/2134828287809720608)
+- **作者：** [@kevin_wu102](https://x.com/kevin_wu102)
+- 所属讨论串：完整提示词见作者自回 https://x.com/kevin_wu102/status/2134828393149727064
+- **热度：** 0 likes · 0 reposts · 0 bookmarks
+- **发布时间：** 2026-12-21 09:48 CST (UTC+8)
+- **收集时间：** 2026-12-22 09:28 CST (UTC+8)
+
+**提示词正文：**
+
+> 🔥 提示词公开 (1/2)
+> 保持照片中的人物、服装、背景不变。
+> 自拍角度：略高于视线，向下倾斜 10-15 度，构图略偏中心，保留手持晃动。
+> 微笑 → 慢慢靠近镜头 → 特写对视（不要闭眼）→ 再拉远。
+>
+> (2/2)
+> 手机前置摄像头质感，美颜滤镜 + 轻微噪点和动态模糊，720p，无台词。
 
 ## 收录标准 / Criteria
 
