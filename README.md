@@ -8,18 +8,14 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 
 ## 今日热门模型 / Today's trending models
 
-统计仅来自 2026-12-23 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
+统计仅来自 2026-12-24 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
 
 | 模型 tag | 出现次数 |
 | --- | ---: |
-| [`kling`](#tag-kling) | 3 |
-| [`grok-imagine`](#tag-grok-imagine) | 2 |
-| [`seedance`](#tag-seedance) | 2 |
-| [`veo`](#tag-veo) | 2 |
-| [`minimax`](#tag-minimax) | 1 |
-| [`muse`](#tag-muse) | 1 |
+| [`grok-imagine`](#tag-grok-imagine) | 3 |
+| [`seedance`](#tag-seedance) | 3 |
+| [`gpt-image`](#tag-gpt-image) | 1 |
 | [`runway`](#tag-runway) | 1 |
-| [`wan`](#tag-wan) | 1 |
 
 ## 按模型浏览 / Browse by tag
 
@@ -111,6 +107,9 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 
 ### <a id="tag-grok-imagine"></a>`grok-imagine`
 
+- [Grok Imagine 竖屏手机随手拍午后打扫客厅一镜到底中文文生视频提示词](https://x.com/Danmo_lab/status/2135592513906078207) — @Danmo_lab · 1112 likes · 27 reposts · 527 bookmarks
+- [Grok Imagine 15 秒固定机位实拍质感桑拿房肖像长提示词（文生视频）](https://x.com/Danmo_lab/status/2135748493642019114) — @Danmo_lab · 12 likes · 1 reposts · 10 bookmarks
+- [Grok Imagine 黄昏雨洼纸船霓虹倒影贴水跟拍一镜到底提示词](https://x.com/abuafnaan_1/status/2135754722737062156) — @abuafnaan_1 · 1 likes · 0 reposts · 0 bookmarks
 - [Grok Imagine（Agent Mode）《Twilight Winter Lullaby》圣诞纯音乐 MV 完整分镜视频提示词](https://x.com/DavidLi36143625/status/2135272134784192787) — @DavidLi36143625 · 1 likes · 0 reposts · 1 bookmarks
 - [Grok Imagine《Columns of the Sunlit Sky》26 镜头 15 秒/段 MV 提示词（Part 1）](https://x.com/DavidLi36143625/status/2135387247998615674) — @DavidLi36143625 · 1 likes · 0 reposts · 1 bookmarks
 - [Grok Imagine 图生视频：15 秒 TRIGGER 剧场版动画质感的前卫街头时尚 MV 分镜提示词（作者自回）](https://x.com/JettHuu/status/2134977527852773691) — @JettHuu · 4 likes · 0 reposts · 2 bookmarks
@@ -167,6 +166,9 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 
 ### <a id="tag-seedance"></a>`seedance`
 
+- [Seedance 2.6 × Runway 雨夜车站父女重逢多镜头硬切电影感序列提示词（含自然环境音控制）](https://x.com/AIwithSynthia/status/2135718349069758915) — @AIwithSynthia · 123 likes · 40 reposts · 55 bookmarks
+- [GPT Image 2.6 × Seedance 2.6 圣诞雪人与小白兔魔法广告一镜环绕提示词](https://x.com/HitPawofficial/status/2135623185152499785) — @HitPawofficial · 6 likes · 2 reposts · 0 bookmarks
+- [Seedance 2.0 黄金时刻海滩黑裙时尚短片推进镜头提示词（含负向提示词）](https://x.com/AIwithMinal/status/2135617524100387019) — @AIwithMinal · 10 likes · 0 reposts · 0 bookmarks
 - [Seedance 2.6 15 秒牛仔品牌奢华商业广告分镜视频提示词（配合九宫格参考图）](https://x.com/HeyAbhishek/status/2135323243682935103) — @HeyAbhishek · 39 likes · 22 reposts · 17 bookmarks
 - [41 秒「金发女主 × 群兔共舞」逐段视频分镜表与画面提示词（Seedance / Kling / Veo）](https://x.com/nima2qisi2/status/2135337061401936315) — @nima2qisi2 · 5 likes · 0 reposts · 5 bookmarks
 - [Seedance 2.6 图生视频：针织帽小鹿的温馨圣诞水彩动画（无对白、缓慢平移）](https://x.com/churvikv/status/2135052877953409479) — @churvikv · 55 likes · 10 reposts · 2 bookmarks
@@ -313,6 +315,7 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 
 ### <a id="tag-gpt-image"></a>`gpt-image`
 
+- [GPT Image 2.6 × Seedance 2.6 圣诞雪人与小白兔魔法广告一镜环绕提示词](https://x.com/HitPawofficial/status/2135623185152499785) — @HitPawofficial · 6 likes · 2 reposts · 0 bookmarks
 - [Seedance 2.6 图生视频：针织帽小鹿的温馨圣诞水彩动画（无对白、缓慢平移）](https://x.com/churvikv/status/2135052877953409479) — @churvikv · 55 likes · 10 reposts · 2 bookmarks
 - [Seedance 2.5 + GPT Image 2.6：浣熊飙车躲避直升机与坦克追击的 3D 动画分镜提示词](https://x.com/_YasirNFT/status/2133459726054625317) — @_YasirNFT · 32 likes · 9 reposts · 9 bookmarks
 - [Seedance 2.5 + GPT Image 2 皮克斯风 3D 动画：浣熊开车追逐片段（作者自回）](https://x.com/_YasirNFT/status/2133114191351279982) — @_YasirNFT · 56 likes · 5 reposts · 18 bookmarks
@@ -356,6 +359,7 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 
 ### <a id="tag-runway"></a>`runway`
 
+- [Seedance 2.6 × Runway 雨夜车站父女重逢多镜头硬切电影感序列提示词（含自然环境音控制）](https://x.com/AIwithSynthia/status/2135718349069758915) — @AIwithSynthia · 123 likes · 40 reposts · 55 bookmarks
 - [蓝调时刻沿海公路暗绿色双门跑车电影感汽车广告视频提示词（Veo / Runway / Kling）](https://x.com/promptdig/status/2135494151663964373) — @promptdig · 0 likes · 0 reposts · 0 bookmarks
 - [MR.PROMPT Studio 竖屏短剧《超強颱風「張桂蘭」》分镜提示词表](https://x.com/MrPromptStudio/status/2132516824638251152) — @MrPromptStudio · 0 likes · 0 reposts · 0 bookmarks
 - [竖屏短剧《我家小狗和前男友互換身體了》可直接渲染的分镜提示词表](https://x.com/MrPromptStudio/status/2131736473330450811) — @MrPromptStudio · 7 likes · 1 reposts · 2 bookmarks
@@ -553,6 +557,7 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 
 ## 最新收集 / Latest collection
 
+- **[2026-12-24](archive/2026-12-24.md)** — 6 条
 - **[2026-12-23](archive/2026-12-23.md)** — 9 条
 - **[2026-12-22](archive/2026-12-22.md)** — 12 条
 - **[2026-12-21](archive/2026-12-21.md)** — 12 条
@@ -581,228 +586,99 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 - **[2026-11-28](archive/2026-11-28.md)** — 10 条
 - **[2026-11-27](archive/2026-11-27.md)** — 2 条
 
-### 2026-12-23 精选
+### Grok Imagine 竖屏手机随手拍午后打扫客厅一镜到底中文文生视频提示词
 
-完整正文、热度数字与原帖链接见 [archive/2026-12-23.md](archive/2026-12-23.md)。下方长提示词只展示节选。
+- **模型 tags：** `grok-imagine`
+- **来源：** [https://x.com/Danmo_lab/status/2135592513906078207](https://x.com/Danmo_lab/status/2135592513906078207)（提示词正文见作者回复：[https://x.com/Danmo_lab/status/2135592602867228933](https://x.com/Danmo_lab/status/2135592602867228933)）
+- **作者：** [@Danmo_lab](https://x.com/Danmo_lab)
+- **热度：** 1112 likes · 27 reposts · 527 bookmarks
+- **发布时间：** 2026-12-23 12:25 CST (UTC+8)
+- **收集时间：** 2026-12-24 09:30 CST (UTC+8)
 
-本日共收录 9 条完整可复制的视频与分镜提示词，例如：Seedance 2.6 15 秒牛仔品牌奢华商业广告分镜视频提示词（配合九宫格参考图）；HappyWan / Dreamina 角色一致性多镜头视频完整提示词。
+**提示词正文：**
 
-### Seedance 2.6 15 秒牛仔品牌奢华商业广告分镜视频提示词（配合九宫格参考图）
+> 竖屏手机随手拍的生活片段，一镜到底，没有剪辑。一台手机放在很低的位置，镜头从下往上近距离拍摄，她的脸和上半身占画面大部分。一位二十多岁的东亚年轻女性，齐刘海，及肩的深棕色头发，戴小耳钉，穿着浅蓝色缎面细肩带居家吊带裙。
+>
+> 她全程深深向前弯腰，上半身几乎接近水平，俯身在镜头上方，低头看着镜头下方的桌面，双手在画面下方来回轻轻擦拭、整理东西，像是在午后打扫客厅。柔软的缎面顺着身体自然垂坠，随着她擦拭的动作轻微自然晃动。动作幅度小、缓慢、随意，头发垂下来。她的眼神一直看着自己手里的活，神情放松、平静，嘴唇微微张开，像没注意到镜头，不对着镜头摆姿势，不跳舞。
+>
+> 背景是普通的现代客厅：白色天花板上的嵌入式筒灯，浅色沙发，木质茶几，均匀略暖的室内自然光。画面质感像普通手机录像：轻微手持晃动，轻微压缩噪点和柔和模糊，皮肤有真实纹理，不磨皮，不过度锐化。声音是安静的室内环境声和轻轻擦拭的声音。
+
+### Seedance 2.6 × Runway 雨夜车站父女重逢多镜头硬切电影感序列提示词（含自然环境音控制）
+
+- **模型 tags：** `seedance` · `runway`
+- **来源：** [https://x.com/AIwithSynthia/status/2135718349069758915](https://x.com/AIwithSynthia/status/2135718349069758915)
+- **作者：** [@AIwithSynthia](https://x.com/AIwithSynthia)
+- **热度：** 123 likes · 40 reposts · 55 bookmarks
+- **发布时间：** 2026-12-23 20:45 CST (UTC+8)
+- **收集时间：** 2026-12-24 09:30 CST (UTC+8)
+
+**提示词正文：**
+
+> A cinematic multi-shot sequence with hard cuts and consistent characters throughout.
+>
+> A young woman in her mid-20s, wearing a beige sweater and blue jeans, stands alone at a rainy railway station holding an old childhood photograph of herself with her father. She suddenly spots her elderly father at the opposite end of the platform. Their eyes meet, both become emotional, and they rush toward each other for a heartfelt embrace. He gives her an old silver pendant, bringing a smile through her tears. They finally wal
+> ...
+> （完整全文见 [archive/2026-12-24.md](archive/2026-12-24.md)）
+
+### Grok Imagine 15 秒固定机位实拍质感桑拿房肖像长提示词（文生视频）
+
+- **模型 tags：** `grok-imagine`
+- **来源：** [https://x.com/Danmo_lab/status/2135748493642019114](https://x.com/Danmo_lab/status/2135748493642019114)（提示词正文见作者回复：[https://x.com/Danmo_lab/status/2135748593835548871](https://x.com/Danmo_lab/status/2135748593835548871)）
+- **作者：** [@Danmo_lab](https://x.com/Danmo_lab)
+- **热度：** 12 likes · 1 reposts · 10 bookmarks
+- **发布时间：** 2026-12-23 22:44 CST (UTC+8)
+- **收集时间：** 2026-12-24 09:30 CST (UTC+8)
+
+**提示词正文：**
+
+> Realistic live-action text-to-video. No reference image. An adult East Asian woman in her twenties, oval face, fair natural skin, dark brown hair in a soft messy updo with wispy center-parted bangs and loose face-framing strands, pearl drop earrings, a fine pendant necklace, wearing a lavender-silver glitter spaghetti-strap mini dress with two thin straps. Natural body proportions. She sits on a light wooden sauna bench inside a hot sauna room. Her skin is naturally warm and slightly damp from the heat, with a soft
+> ...
+> （完整全文见 [archive/2026-12-24.md](archive/2026-12-24.md)）
+
+### GPT Image 2.6 × Seedance 2.6 圣诞雪人与小白兔魔法广告一镜环绕提示词
+
+- **模型 tags：** `gpt-image` · `seedance`
+- **来源：** [https://x.com/HitPawofficial/status/2135623185152499785](https://x.com/HitPawofficial/status/2135623185152499785)（提示词正文见作者回复：[https://x.com/HitPawofficial/status/2135623323660996655](https://x.com/HitPawofficial/status/2135623323660996655)）
+- **作者：** [@HitPawofficial](https://x.com/HitPawofficial)
+- **热度：** 6 likes · 2 reposts · 0 bookmarks
+- **发布时间：** 2026-12-23 14:26 CST (UTC+8)
+- **收集时间：** 2026-12-24 09:30 CST (UTC+8)
+
+**提示词正文：**
+
+> Cinematic winter holiday commercial, photorealistic live-action with subtle magical VFX. Golden hour low-angle sunlight sparkling across fresh snow. A cheerful snowman @image1 wearing a dark hat, black coal/button eyes, a carrot nose, a chunky mustard-yellow knitted scarf with white fringe, wooden branch arms, and fuzzy blue knitted mittens interacts with a young girl @image3 in a berry-magenta winter coat and matching fuzzy pink mittens. Smooth tracking and whip-pan camera movements: starting on the yellow scarf o
+> ...
+> （完整全文见 [archive/2026-12-24.md](archive/2026-12-24.md)）
+
+### Seedance 2.0 黄金时刻海滩黑裙时尚短片推进镜头提示词（含负向提示词）
 
 - **模型 tags：** `seedance`
-- **来源：** [https://x.com/HeyAbhishek/status/2135323243682935103](https://x.com/HeyAbhishek/status/2135323243682935103)（提示词正文见作者回复：[https://x.com/HeyAbhishek/status/2135323355754717479](https://x.com/HeyAbhishek/status/2135323355754717479)）
-- **作者：** [@HeyAbhishek](https://x.com/HeyAbhishek)
-- **热度：** 39 likes · 22 reposts · 17 bookmarks
-- **发布时间：** 2026-12-22 18:35 CST (UTC+8)
-- **收集时间：** 2026-12-23 09:26 CST (UTC+8)
+- **来源：** [https://x.com/AIwithMinal/status/2135617524100387019](https://x.com/AIwithMinal/status/2135617524100387019)
+- **作者：** [@AIwithMinal](https://x.com/AIwithMinal)
+- **热度：** 10 likes · 0 reposts · 0 bookmarks
+- **发布时间：** 2026-12-23 14:04 CST (UTC+8)
+- **收集时间：** 2026-12-24 09:30 CST (UTC+8)
 
 **提示词正文：**
 
-> Seedance 2.6 Prompt:
+> Ultra-realistic cinematic fashion film of a beautiful young woman in a flowing black maxi dress, standing barefoot on a peaceful beach at golden-hour sunset. Her long wavy hair moves gently in the ocean breeze. Smooth camera dolly-in from full-body shot to emotional close-up, warm golden lighting, realistic expressions, luxury editorial style, 8K HDR.
 >
-> Create a 15-second cinematic luxury denim commercial using @ Image1 as the visual storyboard reference. Interpret the nine panels as consecutive shots in a single professionally edited fashion advertisement, following their order from left to right and top to bottom. Use the storyboard exclusively for visual direction, product identity, wardrobe, lighting, composition and shot sequencing. Begin immediately with a full-screen live-action cinematic shot. Never display the storyboard itself, grid layout, panel borders, frame numbers, reference image, captions or annotations
-> ...
-> （完整全文见 [archive/2026-12-23.md](archive/2026-12-23.md)）
-
-### HappyWan / Dreamina 角色一致性多镜头视频完整提示词
-
-- **模型 tags：** `wan`
-- **来源：** [https://x.com/cipherr_exe/status/2135188185483534443](https://x.com/cipherr_exe/status/2135188185483534443)（提示词正文见作者回复：[https://x.com/cipherr_exe/status/2135188194002100639](https://x.com/cipherr_exe/status/2135188194002100639)）
-- **作者：** [@cipherr_exe](https://x.com/cipherr_exe)
-- **热度：** 28 likes · 4 reposts · 16 bookmarks
-- **发布时间：** 2026-12-22 09:38 CST (UTC+8)
-- **收集时间：** 2026-12-23 09:26 CST (UTC+8)
-
-**提示词正文：**
-
-> Then, we goes to the prompt for the video generation, here is the prompt fo rthe  first scene : 
+> Duration: 10 seconds | Ratio: 9:16
 >
-> <<<image_1>>> = ABSOLUTE facial identity, hairstyle, body proportions and uniform reference for White Team's ace #9.
-> <<<image_2>>> = ABSOLUTE character and uniform reference for White Team's setter #1.
-> <<<image_3>>> = ABSOLUTE character and uniform reference for Purple Team's red libero #5.
-> <<<image_4>>> = ABSOLUTE gymnasium, court geometry, architecture, floor colors and lighting reference.
-> <<<image_5>>> = ABSOLUTE yellow-and-blue volleyball design, deformation, rotation and impact effects refere
-> ...
-> （完整全文见 [archive/2026-12-23.md](archive/2026-12-23.md)）
+> Negative: No face distortion, no flickering, no extra limbs, no camera shake, no text, no watermark.
 
-### 41 秒「金发女主 × 群兔共舞」逐段视频分镜表与画面提示词（Seedance / Kling / Veo）
-
-- **模型 tags：** `seedance` · `kling` · `veo`
-- **来源：** [https://x.com/nima2qisi2/status/2135337061401936315](https://x.com/nima2qisi2/status/2135337061401936315)
-- **作者：** [@nima2qisi2](https://x.com/nima2qisi2)
-- **热度：** 5 likes · 0 reposts · 5 bookmarks
-- **发布时间：** 2026-12-22 19:30 CST (UTC+8)
-- **收集时间：** 2026-12-23 09:26 CST (UTC+8)
-
-**提示词正文：**
-
-> 41 秒“金发女主 × 群兔共舞”逐段分镜表
->
-> | 时间轴 | 景别与运镜 | 替换后的画面动作与人兔共舞编排 | 节奏与视觉作用 |
->
-> | --- | --- | --- | --- |
->
-> | **00:00–00:02** | 侧脸耳廓微距 → 双眼特写 → 胸上近景 | 镜头从女主右耳、淡金卷发与蓝灰宝石瞳孔极近微距切至正面双瞳眨眼特写（头顶弯曲呆毛轻弹），迅速拉至胸上近景，女主右手食指轻点脸颊甜笑。 | **黄金前 3 秒钩子**：高精细眼部微距与标志性呆毛瞬间建立角色辨识度。 |
->
-> | **00:03–00:04** | 浅景深前景特写 | 女主突然将右手伸向镜头前景比出指向/L形手势，指尖清晰锐利，身后灰蓝外套肩线与淡金长发柔和虚化。 | 制造强烈 3D 纵深与“打破第四面墙”的互动感。 |
->
-> | **00:05–00:07** | 全身大远景 → 贴地兔视角低仰拍 | 纯白空间中女主站立中央，六七只小兔子在脚边蹦跳环绕；硬切至**前景雪白兔子毛绒圆尾与长耳虚化遮挡的贴地低机位**，仰拍女主棕色翻边短靴与小兔脚丫。 | 交代纯白留白全貌，用兔子毛绒尾巴替代猫尾做天然前景遮挡。 |
->
-> | **00:08–00:09** | 胸上近景 → 前景伸手怼镜 | 女主双手举至头顶两侧比出“长兔耳”摇摆手势俏皮歪头，头顶呆毛与指尖兔耳同步摇晃；紧接着单手五指张开朝镜头猛然前伸。 |
-> ...
-> （完整全文见 [archive/2026-12-23.md](archive/2026-12-23.md)）
-
-### 可灵 Kling 4.5 2D 手绘日漫（咒术回战作画风）完整视频提示词结构
-
-- **模型 tags：** `kling`
-- **来源：** [https://x.com/alice_showmore/status/2135350690235224076](https://x.com/alice_showmore/status/2135350690235224076)
-- **作者：** [@alice_showmore](https://x.com/alice_showmore)
-- **热度：** 3 likes · 0 reposts · 2 bookmarks
-- **发布时间：** 2026-12-22 20:24 CST (UTC+8)
-- **收集时间：** 2026-12-23 09:26 CST (UTC+8)
-
-**提示词正文：**
-
-> 风格锁定：
-> 2D hand-drawn Japanese anime, Jujutsu Kaisen style, clean ink line art, flat cel shading with hard shadows, cinematic dark blue night lighting, high-quality sakuga animation, fluid motion, no 3D, no photoreal.
-> 角色描述：
->
-> Ryomen Sukuna: pink spiky hair, facial tattoos, red hoodie/scarf, dark clothes, malevolent grin, glowing eyes.
->
-> Toji Fushiguro: black hair, white long-sleeve shirt, dark pants, muscular build, intense expression, no cursed energy.
-> 场景与动作（按镜头节奏）：
-> Nighttime modern city high-rise, glass corridor interior transitioning to aerial combat between skyscrapers. Dynamic close-quarters
-> ...
-> （完整全文见 [archive/2026-12-23.md](archive/2026-12-23.md)）
-
-### Grok Imagine（Agent Mode）《Twilight Winter Lullaby》圣诞纯音乐 MV 完整分镜视频提示词
+### Grok Imagine 黄昏雨洼纸船霓虹倒影贴水跟拍一镜到底提示词
 
 - **模型 tags：** `grok-imagine`
-- **来源：** [https://x.com/DavidLi36143625/status/2135272134784192787](https://x.com/DavidLi36143625/status/2135272134784192787)
-- **作者：** [@DavidLi36143625](https://x.com/DavidLi36143625)
-- **热度：** 1 likes · 0 reposts · 1 bookmarks
-- **发布时间：** 2026-12-22 15:12 CST (UTC+8)
-- **收集时间：** 2026-12-23 09:26 CST (UTC+8)
-
-**提示词正文：**
-
-> ## Full Grok Imagine (Agent Mode) Prompt Set
->
-> Use the following scene prompts to generate content.
->
-> For each scene:
-> 1. Generate the image using the Image Prompt
-> 2. Then generate a 15-second video from that image using the Video Prompt
->
-> Important:
-> - Create individual image + video pairs only
-> - Do NOT stitch the videos together
-> - Do NOT create a final combined video
-> - Just generate the separate image and video clips for each scene
->
-> CLIP 1 - Giant Bauble Harbor
->
-> IMAGE PROMPT
-> Surrealist artwork with impossible proportions and realistic details, 1:1 square aspect ratio. A colossal transparent glass
-> ...
-> （完整全文见 [archive/2026-12-23.md](archive/2026-12-23.md)）
-
-### Grok Imagine《Columns of the Sunlit Sky》26 镜头 15 秒/段 MV 提示词（Part 1）
-
-- **模型 tags：** `grok-imagine`
-- **来源：** [https://x.com/DavidLi36143625/status/2135387247998615674](https://x.com/DavidLi36143625/status/2135387247998615674)
-- **作者：** [@DavidLi36143625](https://x.com/DavidLi36143625)
-- **热度：** 1 likes · 0 reposts · 1 bookmarks
-- **发布时间：** 2026-12-22 22:49 CST (UTC+8)
-- **收集时间：** 2026-12-23 09:26 CST (UTC+8)
-
-**提示词正文：**
-
-> # Part 1 - Grok Imagine
->
-> 26 Clips (15s per clip)
->
-> ## Section 1 - Intro (Violet / Platinum)
->
-> CLIP 1.1
-> IMAGE PROMPT
-> Square 1:1 editorial fine-art photograph of the same poised female singer in her late 20s with warm olive skin, high cheekbones, expressive dark hazel eyes, and long dark chestnut hair swept back into a sleek minimalist chignon, wearing a tailored brushed-platinum metallic brocade couture gown with sharp architectural shoulders and long trailing charcoal-violet silk chiffon panels draping to the stone floor. Captured slightly angled away and turning gracefully in profile toward dis
-> ...
-> （完整全文见 [archive/2026-12-23.md](archive/2026-12-23.md)）
-
-### Muse Video 2 歌唱口型同步（Lip Sync）8 镜头表演视频提示词（Part 2）
-
-- **模型 tags：** `muse`
-- **来源：** [https://x.com/DavidLi36143625/status/2135387866771705877](https://x.com/DavidLi36143625/status/2135387866771705877)
-- **作者：** [@DavidLi36143625](https://x.com/DavidLi36143625)
-- **热度：** 1 likes · 0 reposts · 1 bookmarks
-- **发布时间：** 2026-12-22 22:51 CST (UTC+8)
-- **收集时间：** 2026-12-23 09:26 CST (UTC+8)
-
-**提示词正文：**
-
-> # Part 2 - Muse Video 2 (for Singing Lip Sync only)
->
-> 8 clips, using image01.jpg as the singer reference image and the line-sliced music track (Suno) audio file as the audio reference to create lip sync videos.
->
-> # Performance Clips (Lip Sync with Lyrics)
->
-> Video Model:    meta/muse-video-2.0
-> Generation:     API via AI Gateway
-> Aspect Ratio:   1:1 (720x720)
-> Seed Image:     image01.jpg
-> Lines:          8
-> Total Duration: 67s
->
-> ## Line 01
-> Input image:  image01.jpg
-> Input audio:  line-01.mp3
-> Duration:     6s
-> Time range:   00:00:43 --> 00:00:49, 6s
->
-> Video Prompt:
-> The singer from @Image1 performs with the
-> ...
-> （完整全文见 [archive/2026-12-23.md](archive/2026-12-23.md)）
-
-### MiniMax-H3 双胞胎同框防串脸 8 秒 POV 图生视频中英文提示词
-
-- **模型 tags：** `minimax`
-- **来源：** [https://x.com/lgwny0120/status/2135523697138221140](https://x.com/lgwny0120/status/2135523697138221140)（提示词正文见作者回复：[https://x.com/lgwny0120/status/2135523908707295389](https://x.com/lgwny0120/status/2135523908707295389)）
-- **作者：** [@lgwny0120](https://x.com/lgwny0120)
+- **来源：** [https://x.com/abuafnaan_1/status/2135754722737062156](https://x.com/abuafnaan_1/status/2135754722737062156)
+- **作者：** [@abuafnaan_1](https://x.com/abuafnaan_1)
 - **热度：** 1 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-23 07:51 CST (UTC+8)
-- **收集时间：** 2026-12-23 09:26 CST (UTC+8)
+- **发布时间：** 2026-12-23 23:09 CST (UTC+8)
+- **收集时间：** 2026-12-24 09:30 CST (UTC+8)
 
 **提示词正文：**
 
-> 中文提示词（AMD 创意工场 MiniMax-H3 图生视频，首帧用定妆图，16:9，8 秒；生成后剪掉开头约 0.8 秒清晰首帧）：
->
-> 镜头：刚睡醒的人视角，手持放在床上低角度仰拍。开头 0–2 秒画面朦胧失焦、轻微晃动，像睁不开眼，只看到两个模糊身影俯身凑近；2 秒后焦点慢慢拉实变清晰。之后镜头保持手持呼吸感微晃，不固定、不匀速推近，人物自己凑近镜头。画面底部保留白色被子边缘。
-> 人物：双胞胎少女，同一张千金淑猫的脸全程不变，金色双丸子头、粉蝴蝶结、珍珠链。左边穿白色樱花和服，右边穿粉色和服，左右不许换位。
-> 动作时序：0–2 秒两人模糊身影俯身探头，左右晃动找角度。2–4 秒画面清晰，左边探头进来，笑着说「早上好呀」。4–6 秒右边挤进来，挑眉撇嘴撒娇说「还不起床？」，两人对视笑出声，头发垂下晃动。6–8 秒一起凑到镜头前，脸贴满画面，眨眼笑着说「快起来啦」。
-> 表情：有变化过程，好奇探头 → 眼睛亮起来 → 憋笑 → 笑开。不要全程一个微笑，不要木讷，不要瞪眼惊讶过头。
-> 声音：只说上面三句中文台词，年轻女声，语气自然像真人说话。不要背景音乐盖过人声，不要说台词以外的话。
-> 禁止：不要切镜，不要拉远，不要俯拍，不要第三个人，不要换脸，不要和服颜色互换。
->
-> AMD 入口：https://t.co/ox5KZnM2Uh
->
-> English prompt (AMD Creative Work
-> ...
-> （完整全文见 [archive/2026-12-23.md](archive/2026-12-23.md)）
-
-### 蓝调时刻沿海公路暗绿色双门跑车电影感汽车广告视频提示词（Veo / Runway / Kling）
-
-- **模型 tags：** `veo` · `runway` · `kling`
-- **来源：** [https://x.com/promptdig/status/2135494151663964373](https://x.com/promptdig/status/2135494151663964373)
-- **作者：** [@promptdig](https://x.com/promptdig)
-- **热度：** 0 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-23 05:54 CST (UTC+8)
-- **收集时间：** 2026-12-23 09:26 CST (UTC+8)
-
-**提示词正文：**
-
-> Dark green two-door coupe, gloss paint, black wheels, square LED headlights on, no badges, driving a wet coastal road at blue hour. Misty cliffs, breaking ocean waves, wet asphalt reflections.
+> One continuous shot. A paper boat drifts across a rain puddle at dusk. Track it at water level as neon signs ripple in the reflection. No cuts or text.
 
 ## 收录标准 / Criteria
 
