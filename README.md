@@ -8,19 +8,34 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 
 ## 今日热门模型 / Today's trending models
 
-统计仅来自 2026-12-24 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
+统计仅来自 2026-12-25 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
 
 | 模型 tag | 出现次数 |
 | --- | ---: |
-| [`grok-imagine`](#tag-grok-imagine) | 3 |
+| [`kling`](#tag-kling) | 5 |
 | [`seedance`](#tag-seedance) | 3 |
-| [`gpt-image`](#tag-gpt-image) | 1 |
+| [`claude`](#tag-claude) | 2 |
+| [`chatgpt`](#tag-chatgpt) | 1 |
+| [`elevenlabs`](#tag-elevenlabs) | 1 |
+| [`gemini`](#tag-gemini) | 1 |
+| [`grok-imagine`](#tag-grok-imagine) | 1 |
+| [`muse`](#tag-muse) | 1 |
+| [`nano-banana`](#tag-nano-banana) | 1 |
 | [`runway`](#tag-runway) | 1 |
+| [`seedream`](#tag-seedream) | 1 |
+| [`sora`](#tag-sora) | 1 |
+| [`veo`](#tag-veo) | 1 |
+| [`wan`](#tag-wan) | 1 |
 
 ## 按模型浏览 / Browse by tag
 
 ### <a id="tag-kling"></a>`kling`
 
+- [Kling 4.5 45 秒水墨国风动画短片《叶公好龙》10 镜头完整分镜提示词](https://x.com/ImaStudio_ai/status/2136048234845921333) — @ImaStudio_ai · 8 likes · 4 reposts · 2 bookmarks
+- [霓虹蓝液体迷宫物理路径测试视频提示词（Kling 4.5 / HappyWan / Grok Imagine Video 1.5 / Seedance 2.0 对比）](https://x.com/JCPicturesHQ/status/2136081405620941191) — @JCPicturesHQ · 1 likes · 0 reposts · 0 bookmarks
+- [3D 动画短片全流程 4 段式提示词（角色设计 → 分镜 → 图生视频）](https://x.com/daodao166888/status/2135967873965465745) — @daodao166888 · 0 likes · 0 reposts · 0 bookmarks
+- [多模型视频防穿帮三步锁定法与固定机位锚点提示词（Kling 4.5 / Seedance 2.6 / Muse 2）](https://x.com/fmstudio_ai/status/2136027832979542190) — @fmstudio_ai · 0 likes · 0 reposts · 0 bookmarks
+- [修复 AI 视频僵硬面部表情与光影质感的两条可直接替换提示词片段](https://x.com/MaxChinaAI/status/2136092033739800736) — @MaxChinaAI · 0 likes · 0 reposts · 0 bookmarks
 - [41 秒「金发女主 × 群兔共舞」逐段视频分镜表与画面提示词（Seedance / Kling / Veo）](https://x.com/nima2qisi2/status/2135337061401936315) — @nima2qisi2 · 5 likes · 0 reposts · 5 bookmarks
 - [可灵 Kling 4.5 2D 手绘日漫（咒术回战作画风）完整视频提示词结构](https://x.com/alice_showmore/status/2135350690235224076) — @alice_showmore · 3 likes · 0 reposts · 2 bookmarks
 - [蓝调时刻沿海公路暗绿色双门跑车电影感汽车广告视频提示词（Veo / Runway / Kling）](https://x.com/promptdig/status/2135494151663964373) — @promptdig · 0 likes · 0 reposts · 0 bookmarks
@@ -107,6 +122,7 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 
 ### <a id="tag-grok-imagine"></a>`grok-imagine`
 
+- [霓虹蓝液体迷宫物理路径测试视频提示词（Kling 4.5 / HappyWan / Grok Imagine Video 1.5 / Seedance 2.0 对比）](https://x.com/JCPicturesHQ/status/2136081405620941191) — @JCPicturesHQ · 1 likes · 0 reposts · 0 bookmarks
 - [Grok Imagine 竖屏手机随手拍午后打扫客厅一镜到底中文文生视频提示词](https://x.com/Danmo_lab/status/2135592513906078207) — @Danmo_lab · 1112 likes · 27 reposts · 527 bookmarks
 - [Grok Imagine 15 秒固定机位实拍质感桑拿房肖像长提示词（文生视频）](https://x.com/Danmo_lab/status/2135748493642019114) — @Danmo_lab · 12 likes · 1 reposts · 10 bookmarks
 - [Grok Imagine 黄昏雨洼纸船霓虹倒影贴水跟拍一镜到底提示词](https://x.com/abuafnaan_1/status/2135754722737062156) — @abuafnaan_1 · 1 likes · 0 reposts · 0 bookmarks
@@ -166,6 +182,9 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 
 ### <a id="tag-seedance"></a>`seedance`
 
+- [霓虹蓝液体迷宫物理路径测试视频提示词（Kling 4.5 / HappyWan / Grok Imagine Video 1.5 / Seedance 2.0 对比）](https://x.com/JCPicturesHQ/status/2136081405620941191) — @JCPicturesHQ · 1 likes · 0 reposts · 0 bookmarks
+- [多模型视频防穿帮三步锁定法与固定机位锚点提示词（Kling 4.5 / Seedance 2.6 / Muse 2）](https://x.com/fmstudio_ai/status/2136027832979542190) — @fmstudio_ai · 0 likes · 0 reposts · 0 bookmarks
+- [修复 AI 视频僵硬面部表情与光影质感的两条可直接替换提示词片段](https://x.com/MaxChinaAI/status/2136092033739800736) — @MaxChinaAI · 0 likes · 0 reposts · 0 bookmarks
 - [Seedance 2.6 × Runway 雨夜车站父女重逢多镜头硬切电影感序列提示词（含自然环境音控制）](https://x.com/AIwithSynthia/status/2135718349069758915) — @AIwithSynthia · 123 likes · 40 reposts · 55 bookmarks
 - [GPT Image 2.6 × Seedance 2.6 圣诞雪人与小白兔魔法广告一镜环绕提示词](https://x.com/HitPawofficial/status/2135623185152499785) — @HitPawofficial · 6 likes · 2 reposts · 0 bookmarks
 - [Seedance 2.0 黄金时刻海滩黑裙时尚短片推进镜头提示词（含负向提示词）](https://x.com/AIwithMinal/status/2135617524100387019) — @AIwithMinal · 10 likes · 0 reposts · 0 bookmarks
@@ -238,6 +257,7 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 
 ### <a id="tag-veo"></a>`veo`
 
+- [3D 动画短片全流程 4 段式提示词（角色设计 → 分镜 → 图生视频）](https://x.com/daodao166888/status/2135967873965465745) — @daodao166888 · 0 likes · 0 reposts · 0 bookmarks
 - [41 秒「金发女主 × 群兔共舞」逐段视频分镜表与画面提示词（Seedance / Kling / Veo）](https://x.com/nima2qisi2/status/2135337061401936315) — @nima2qisi2 · 5 likes · 0 reposts · 5 bookmarks
 - [蓝调时刻沿海公路暗绿色双门跑车电影感汽车广告视频提示词（Veo / Runway / Kling）](https://x.com/promptdig/status/2135494151663964373) — @promptdig · 0 likes · 0 reposts · 0 bookmarks
 - [Veo 3 竖屏手机实拍风：BMW M4 撞向藏着混凝土路桩的雪人，三段时间轴提示词](https://x.com/Pavlove500/status/2135046324466696585) — @Pavlove500 · 14 likes · 0 reposts · 0 bookmarks
@@ -270,6 +290,7 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 
 ### <a id="tag-gemini"></a>`gemini`
 
+- [3D 动画短片全流程 4 段式提示词（角色设计 → 分镜 → 图生视频）](https://x.com/daodao166888/status/2135967873965465745) — @daodao166888 · 0 likes · 0 reposts · 0 bookmarks
 - [30 秒竖屏奢华护肤广告：都市漫步到产品特写](https://x.com/DuaFatimaAi/status/2130123485532053527) — @DuaFatimaAi · 68 likes · 9 reposts · 74 bookmarks
 - [参考视频反推生成提示词：逐段拆解场景、主体、动作、镜头与光线](https://x.com/real0312y/status/2130151021465027029) — @real0312y · 0 likes · 0 reposts · 0 bookmarks
 - [Google Flow（Veo 3.1）：食品饮料商业片逐帧拆解与微距提示词公式](https://x.com/noahduck283/status/2129909889636114584) — @noahduck283 · 64 likes · 10 reposts · 87 bookmarks
@@ -283,6 +304,7 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 
 ### <a id="tag-muse"></a>`muse`
 
+- [多模型视频防穿帮三步锁定法与固定机位锚点提示词（Kling 4.5 / Seedance 2.6 / Muse 2）](https://x.com/fmstudio_ai/status/2136027832979542190) — @fmstudio_ai · 0 likes · 0 reposts · 0 bookmarks
 - [Muse Video 2 歌唱口型同步（Lip Sync）8 镜头表演视频提示词（Part 2）](https://x.com/DavidLi36143625/status/2135387866771705877) — @DavidLi36143625 · 1 likes · 0 reposts · 1 bookmarks
 - [Muse 咖啡店短剧复刻：额头奶油笑料的三镜头分镜提示词、逐镜生成版与负面提示词（作者自回）](https://x.com/Gotohong17/status/2134916187729674474) — @Gotohong17 · 0 likes · 0 reposts · 0 bookmarks
 - [超写实 AI UGC 角色替换：角色三视图设定表提示词 + Muse Video 2 整人替换提示词](https://x.com/simonecanciello/status/2134944096217141313) — @simonecanciello · 33 likes · 1 reposts · 31 bookmarks
@@ -359,6 +381,7 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 
 ### <a id="tag-runway"></a>`runway`
 
+- [修复 AI 视频僵硬面部表情与光影质感的两条可直接替换提示词片段](https://x.com/MaxChinaAI/status/2136092033739800736) — @MaxChinaAI · 0 likes · 0 reposts · 0 bookmarks
 - [Seedance 2.6 × Runway 雨夜车站父女重逢多镜头硬切电影感序列提示词（含自然环境音控制）](https://x.com/AIwithSynthia/status/2135718349069758915) — @AIwithSynthia · 123 likes · 40 reposts · 55 bookmarks
 - [蓝调时刻沿海公路暗绿色双门跑车电影感汽车广告视频提示词（Veo / Runway / Kling）](https://x.com/promptdig/status/2135494151663964373) — @promptdig · 0 likes · 0 reposts · 0 bookmarks
 - [MR.PROMPT Studio 竖屏短剧《超強颱風「張桂蘭」》分镜提示词表](https://x.com/MrPromptStudio/status/2132516824638251152) — @MrPromptStudio · 0 likes · 0 reposts · 0 bookmarks
@@ -384,6 +407,7 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 
 ### <a id="tag-sora"></a>`sora`
 
+- [修复 AI 视频僵硬面部表情与光影质感的两条可直接替换提示词片段](https://x.com/MaxChinaAI/status/2136092033739800736) — @MaxChinaAI · 0 likes · 0 reposts · 0 bookmarks
 - [MR.PROMPT Studio 竖屏短剧《超強颱風「張桂蘭」》分镜提示词表](https://x.com/MrPromptStudio/status/2132516824638251152) — @MrPromptStudio · 0 likes · 0 reposts · 0 bookmarks
 - [Grok 根据视频反推的提示词：榻榻米房间中漂浮并变换和服的女子](https://x.com/grok/status/2132387214235459934) — @grok · 0 likes · 0 reposts · 0 bookmarks
 - [竖屏短剧《我家小狗和前男友互換身體了》可直接渲染的分镜提示词表](https://x.com/MrPromptStudio/status/2131736473330450811) — @MrPromptStudio · 7 likes · 1 reposts · 2 bookmarks
@@ -404,6 +428,7 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 
 ### <a id="tag-chatgpt"></a>`chatgpt`
 
+- [3D 动画短片全流程 4 段式提示词（角色设计 → 分镜 → 图生视频）](https://x.com/daodao166888/status/2135967873965465745) — @daodao166888 · 0 likes · 0 reposts · 0 bookmarks
 - [ChatGPT 直出 30 秒日系 Q 版动态漫画短视频的一套提示词](https://x.com/clanhj611/status/2134801522571485688) — @clanhj611 · 1 likes · 0 reposts · 1 bookmarks
 - [GPT-6.3 Astra × Kling 4.5：黑白漫画页转 31 秒彩色动漫打斗预告导演提示词](https://x.com/ghosstty_/status/2133692019255939300) — @ghosstty_ · 3 likes · 1 reposts · 5 bookmarks
 - [微恐反转 2D 涂鸦短动画全套提示词：4 张关键帧、图生视频与剪辑说明（中英文两版，作者连续自回）](https://x.com/ProofOfVibe_HQ/status/2133040258803712146) — @ProofOfVibe_HQ · 8 likes · 2 reposts · 11 bookmarks
@@ -415,6 +440,8 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 
 ### <a id="tag-claude"></a>`claude`
 
+- [Opus 5.6 纯代码竖屏 60 秒科普解说视频完整工作流提示词（风格拆解 + 口播脚本）](https://x.com/BrunoF566/status/2136131892067922126) — @BrunoF566 · 6 likes · 3 reposts · 13 bookmarks
+- [3D 动画短片全流程 4 段式提示词（角色设计 → 分镜 → 图生视频）](https://x.com/daodao166888/status/2135967873965465745) — @daodao166888 · 0 likes · 0 reposts · 0 bookmarks
 - [Seedance 2.5 AI UGC 广告规模化工作流：脚本、角色 JSON 模板、参考图与视频提示词](https://x.com/maxxmalist/status/2132550506275107145) — @maxxmalist · 62 likes · 12 reposts · 77 bookmarks
 - [用 Claude 把歌词拆成 Grok Imagine 分镜提示词](https://x.com/free_ai_guides/status/2127719411897565496) — @free_ai_guides · 18 likes · 2 reposts · 26 bookmarks
 - [把爆款视频拆成图生视频分镜](https://x.com/TawohAwa/status/2127036383407530368) — @TawohAwa · 2 likes · 0 reposts · 1 bookmarks
@@ -434,6 +461,7 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 
 ### <a id="tag-wan"></a>`wan`
 
+- [霓虹蓝液体迷宫物理路径测试视频提示词（Kling 4.5 / HappyWan / Grok Imagine Video 1.5 / Seedance 2.0 对比）](https://x.com/JCPicturesHQ/status/2136081405620941191) — @JCPicturesHQ · 1 likes · 0 reposts · 0 bookmarks
 - [HappyWan / Dreamina 角色一致性多镜头视频完整提示词](https://x.com/cipherr_exe/status/2135188185483534443) — @cipherr_exe · 28 likes · 4 reposts · 16 bookmarks
 - [六大模型纯文生视频横评完整提示词（爆炒颠锅口型同步 / 180° 屋顶动漫格斗等）](https://x.com/AI_with_Antonio/status/2133468180647424160) — @AI_with_Antonio · 5 likes · 0 reposts · 1 bookmarks
 - [UGC 产品测评视频提示词模板：12 秒竖屏试吃/测评广告](https://x.com/heyitskevinai/status/2133195242853806208) — @heyitskevinai · 0 likes · 0 reposts · 1 bookmarks
@@ -443,6 +471,7 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 
 ### <a id="tag-nano-banana"></a>`nano-banana`
 
+- [多模型视频防穿帮三步锁定法与固定机位锚点提示词（Kling 4.5 / Seedance 2.6 / Muse 2）](https://x.com/fmstudio_ai/status/2136027832979542190) — @fmstudio_ai · 0 likes · 0 reposts · 0 bookmarks
 - [Midjourney V9 首帧 + Nano Banana 3 修正 + Kling 4.5 Preview 动画：2000 年代日式动画风列车片段完整提示词](https://x.com/0xMrWzrd/status/2133032657621496014) — @0xMrWzrd · 3 likes · 0 reposts · 2 bookmarks
 - [Seedance 2.5 AI UGC 广告规模化工作流：脚本、角色 JSON 模板、参考图与视频提示词](https://x.com/maxxmalist/status/2132550506275107145) — @maxxmalist · 62 likes · 12 reposts · 77 bookmarks
 - [Seedance 2.5 幕后花絮风：影视街景被放水冲毁的视频提示词](https://x.com/ferroblob/status/2131841114348921139) — @ferroblob · 0 likes · 0 reposts · 0 bookmarks
@@ -476,6 +505,7 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 
 ### <a id="tag-elevenlabs"></a>`elevenlabs`
 
+- [3D 动画短片全流程 4 段式提示词（角色设计 → 分镜 → 图生视频）](https://x.com/daodao166888/status/2135967873965465745) — @daodao166888 · 0 likes · 0 reposts · 0 bookmarks
 - [城市漫游视频可复用提示词：实时速度、六镜头硬切、多地点场景与备选 B-roll 模板](https://x.com/PrometheanAIX/status/2134919976905523477) — @PrometheanAIX · 35 likes · 1 reposts · 6 bookmarks
 - [10 秒竖屏运动服饰广告：Nano Banana 3 定妆图 + Kling 3 Pro 三镜头（作者自回）](https://x.com/MayAIUniverse/status/2131518875846230463) — @MayAIUniverse · 1 likes · 1 reposts · 0 bookmarks
 - [Midjourney 首帧 + Kling 推进：40 秒雾中沼泽长镜头工作流](https://x.com/Unnato_0x/status/2129671458997543222) — @Unnato_0x · 3 likes · 1 reposts · 0 bookmarks
@@ -506,6 +536,7 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 
 ### <a id="tag-seedream"></a>`seedream`
 
+- [多模型视频防穿帮三步锁定法与固定机位锚点提示词（Kling 4.5 / Seedance 2.6 / Muse 2）](https://x.com/fmstudio_ai/status/2136027832979542190) — @fmstudio_ai · 0 likes · 0 reposts · 0 bookmarks
 - [Seedream 5.5 漫画分镜 + Kling 4.5 Preview 动画：水法师与光法师的古寺对决（作者自回）](https://x.com/openart_ai/status/2132638873675354459) — @openart_ai · 4 likes · 1 reposts · 0 bookmarks
 
 ### <a id="tag-pixverse"></a>`pixverse`
@@ -557,6 +588,7 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 
 ## 最新收集 / Latest collection
 
+- **[2026-12-25](archive/2026-12-25.md)** — 6 条
 - **[2026-12-24](archive/2026-12-24.md)** — 6 条
 - **[2026-12-23](archive/2026-12-23.md)** — 9 条
 - **[2026-12-22](archive/2026-12-22.md)** — 12 条
@@ -586,99 +618,154 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 - **[2026-11-28](archive/2026-11-28.md)** — 10 条
 - **[2026-11-27](archive/2026-11-27.md)** — 2 条
 
-### Grok Imagine 竖屏手机随手拍午后打扫客厅一镜到底中文文生视频提示词
+### Opus 5.6 纯代码竖屏 60 秒科普解说视频完整工作流提示词（风格拆解 + 口播脚本）
 
-- **模型 tags：** `grok-imagine`
-- **来源：** [https://x.com/Danmo_lab/status/2135592513906078207](https://x.com/Danmo_lab/status/2135592513906078207)（提示词正文见作者回复：[https://x.com/Danmo_lab/status/2135592602867228933](https://x.com/Danmo_lab/status/2135592602867228933)）
-- **作者：** [@Danmo_lab](https://x.com/Danmo_lab)
-- **热度：** 1112 likes · 27 reposts · 527 bookmarks
-- **发布时间：** 2026-12-23 12:25 CST (UTC+8)
-- **收集时间：** 2026-12-24 09:30 CST (UTC+8)
-
-**提示词正文：**
-
-> 竖屏手机随手拍的生活片段，一镜到底，没有剪辑。一台手机放在很低的位置，镜头从下往上近距离拍摄，她的脸和上半身占画面大部分。一位二十多岁的东亚年轻女性，齐刘海，及肩的深棕色头发，戴小耳钉，穿着浅蓝色缎面细肩带居家吊带裙。
->
-> 她全程深深向前弯腰，上半身几乎接近水平，俯身在镜头上方，低头看着镜头下方的桌面，双手在画面下方来回轻轻擦拭、整理东西，像是在午后打扫客厅。柔软的缎面顺着身体自然垂坠，随着她擦拭的动作轻微自然晃动。动作幅度小、缓慢、随意，头发垂下来。她的眼神一直看着自己手里的活，神情放松、平静，嘴唇微微张开，像没注意到镜头，不对着镜头摆姿势，不跳舞。
->
-> 背景是普通的现代客厅：白色天花板上的嵌入式筒灯，浅色沙发，木质茶几，均匀略暖的室内自然光。画面质感像普通手机录像：轻微手持晃动，轻微压缩噪点和柔和模糊，皮肤有真实纹理，不磨皮，不过度锐化。声音是安静的室内环境声和轻轻擦拭的声音。
-
-### Seedance 2.6 × Runway 雨夜车站父女重逢多镜头硬切电影感序列提示词（含自然环境音控制）
-
-- **模型 tags：** `seedance` · `runway`
-- **来源：** [https://x.com/AIwithSynthia/status/2135718349069758915](https://x.com/AIwithSynthia/status/2135718349069758915)
-- **作者：** [@AIwithSynthia](https://x.com/AIwithSynthia)
-- **热度：** 123 likes · 40 reposts · 55 bookmarks
-- **发布时间：** 2026-12-23 20:45 CST (UTC+8)
-- **收集时间：** 2026-12-24 09:30 CST (UTC+8)
+- **模型 tags：** `claude`
+- **来源：** [https://x.com/BrunoF566/status/2136131892067922126](https://x.com/BrunoF566/status/2136131892067922126)
+- **作者：** [@BrunoF566](https://x.com/BrunoF566)
+- **热度：** 6 likes · 3 reposts · 13 bookmarks
+- **发布时间：** 2026-12-25 00:08 CST (UTC+8)
+- **收集时间：** 2026-12-25 09:24 CST (UTC+8)
 
 **提示词正文：**
 
-> A cinematic multi-shot sequence with hard cuts and consistent characters throughout.
+> I’ve CRACKED the explainer format with Opus 5.6 using this EXACT workflow:
 >
-> A young woman in her mid-20s, wearing a beige sweater and blue jeans, stands alone at a rainy railway station holding an old childhood photograph of herself with her father. She suddenly spots her elderly father at the opposite end of the platform. Their eyes meet, both become emotional, and they rush toward each other for a heartfelt embrace. He gives her an old silver pendant, bringing a smile through her tears. They finally wal
+> 1. Style prompt
+>
+> “I'm attaching an explainer video I like. Watch it frame by frame and break down the style: how long each scene lasts, how the objects look, the camera, the colors, the captions, and how the visuals follow the voice.
+>
+> I want my own video in this format about [TOPIC], made 100% in code, no AI video tools. Vertical 1080x1920, around 60 seconds.
+>
+> Use glossy 3D objects, one background color per section, a new scene every 2 to 4
 > ...
-> （完整全文见 [archive/2026-12-24.md](archive/2026-12-24.md)）
+> （完整全文见 [archive/2026-12-25.md](archive/2026-12-25.md)）
 
-### Grok Imagine 15 秒固定机位实拍质感桑拿房肖像长提示词（文生视频）
+---
 
-- **模型 tags：** `grok-imagine`
-- **来源：** [https://x.com/Danmo_lab/status/2135748493642019114](https://x.com/Danmo_lab/status/2135748493642019114)（提示词正文见作者回复：[https://x.com/Danmo_lab/status/2135748593835548871](https://x.com/Danmo_lab/status/2135748593835548871)）
-- **作者：** [@Danmo_lab](https://x.com/Danmo_lab)
-- **热度：** 12 likes · 1 reposts · 10 bookmarks
-- **发布时间：** 2026-12-23 22:44 CST (UTC+8)
-- **收集时间：** 2026-12-24 09:30 CST (UTC+8)
+### Kling 4.5 45 秒水墨国风动画短片《叶公好龙》10 镜头完整分镜提示词
 
-**提示词正文：**
-
-> Realistic live-action text-to-video. No reference image. An adult East Asian woman in her twenties, oval face, fair natural skin, dark brown hair in a soft messy updo with wispy center-parted bangs and loose face-framing strands, pearl drop earrings, a fine pendant necklace, wearing a lavender-silver glitter spaghetti-strap mini dress with two thin straps. Natural body proportions. She sits on a light wooden sauna bench inside a hot sauna room. Her skin is naturally warm and slightly damp from the heat, with a soft
-> ...
-> （完整全文见 [archive/2026-12-24.md](archive/2026-12-24.md)）
-
-### GPT Image 2.6 × Seedance 2.6 圣诞雪人与小白兔魔法广告一镜环绕提示词
-
-- **模型 tags：** `gpt-image` · `seedance`
-- **来源：** [https://x.com/HitPawofficial/status/2135623185152499785](https://x.com/HitPawofficial/status/2135623185152499785)（提示词正文见作者回复：[https://x.com/HitPawofficial/status/2135623323660996655](https://x.com/HitPawofficial/status/2135623323660996655)）
-- **作者：** [@HitPawofficial](https://x.com/HitPawofficial)
-- **热度：** 6 likes · 2 reposts · 0 bookmarks
-- **发布时间：** 2026-12-23 14:26 CST (UTC+8)
-- **收集时间：** 2026-12-24 09:30 CST (UTC+8)
+- **模型 tags：** `kling`
+- **来源：** [https://x.com/ImaStudio_ai/status/2136048234845921333](https://x.com/ImaStudio_ai/status/2136048234845921333)（作者自回正文：[https://x.com/ImaStudio_ai/status/2136048578342867340](https://x.com/ImaStudio_ai/status/2136048578342867340)）
+- **作者：** [@ImaStudio_ai](https://x.com/ImaStudio_ai)
+- **热度：** 8 likes · 4 reposts · 2 bookmarks
+- **发布时间：** 2026-12-24 18:35 CST (UTC+8)
+- **收集时间：** 2026-12-25 09:24 CST (UTC+8)
 
 **提示词正文：**
 
-> Cinematic winter holiday commercial, photorealistic live-action with subtle magical VFX. Golden hour low-angle sunlight sparkling across fresh snow. A cheerful snowman @image1 wearing a dark hat, black coal/button eyes, a carrot nose, a chunky mustard-yellow knitted scarf with white fringe, wooden branch arms, and fuzzy blue knitted mittens interacts with a young girl @image3 in a berry-magenta winter coat and matching fuzzy pink mittens. Smooth tracking and whip-pan camera movements: starting on the yellow scarf o
-> ...
-> （完整全文见 [archive/2026-12-24.md](archive/2026-12-24.md)）
-
-### Seedance 2.0 黄金时刻海滩黑裙时尚短片推进镜头提示词（含负向提示词）
-
-- **模型 tags：** `seedance`
-- **来源：** [https://x.com/AIwithMinal/status/2135617524100387019](https://x.com/AIwithMinal/status/2135617524100387019)
-- **作者：** [@AIwithMinal](https://x.com/AIwithMinal)
-- **热度：** 10 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-23 14:04 CST (UTC+8)
-- **收集时间：** 2026-12-24 09:30 CST (UTC+8)
-
-**提示词正文：**
-
-> Ultra-realistic cinematic fashion film of a beautiful young woman in a flowing black maxi dress, standing barefoot on a peaceful beach at golden-hour sunset. Her long wavy hair moves gently in the ocean breeze. Smooth camera dolly-in from full-body shot to emotional close-up, warm golden lighting, realistic expressions, luxury editorial style, 8K HDR.
+> ▼ Video Prompt: 
 >
-> Duration: 10 seconds | Ratio: 9:16
+> YE GONG LOVES THE DRAGON
 >
-> Negative: No face distortion, no flickering, no extra limbs, no camera shake, no text, no watermark.
+> A 45-Second Cinematic Chinese Ink-Wash Donghua
+>
+> DURATION: 45 seconds
+> ASPECT RATIO: 16:9
+> FRAME RATE: 24 fps
+> ANIMATION: Hand-drawn 2D animation, primarily on twos (12 drawings per second), switching to ones for the fastest actions, smears, and impact frames.
+> TONE: Mythical, adventurous, suspenseful, with one strong comedic reversal.
+>
+> VISUAL STYLE
+>
+> Chinese hand-drawn 2D donghua fused with expressive contemporary ink-wash landscape painting and high-energy sakuga animation.
+> ...
+> （完整全文见 [archive/2026-12-25.md](archive/2026-12-25.md)）
 
-### Grok Imagine 黄昏雨洼纸船霓虹倒影贴水跟拍一镜到底提示词
+---
 
-- **模型 tags：** `grok-imagine`
-- **来源：** [https://x.com/abuafnaan_1/status/2135754722737062156](https://x.com/abuafnaan_1/status/2135754722737062156)
-- **作者：** [@abuafnaan_1](https://x.com/abuafnaan_1)
+### 霓虹蓝液体迷宫物理路径测试视频提示词（Kling 4.5 / HappyWan / Grok Imagine Video 1.5 / Seedance 2.0 对比）
+
+- **模型 tags：** `kling` · `wan` · `grok-imagine` · `seedance`
+- **来源：** [https://x.com/JCPicturesHQ/status/2136081405620941191](https://x.com/JCPicturesHQ/status/2136081405620941191)（作者自回正文：[https://x.com/JCPicturesHQ/status/2136081588740075874](https://x.com/JCPicturesHQ/status/2136081588740075874)）
+- **作者：** [@JCPicturesHQ](https://x.com/JCPicturesHQ)
 - **热度：** 1 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-23 23:09 CST (UTC+8)
-- **收集时间：** 2026-12-24 09:30 CST (UTC+8)
+- **发布时间：** 2026-12-24 20:47 CST (UTC+8)
+- **收集时间：** 2026-12-25 09:24 CST (UTC+8)
 
 **提示词正文：**
 
-> One continuous shot. A paper boat drifts across a rain puddle at dusk. Track it at water level as neon signs ripple in the reflection. No cuts or text.
+> Glowing neon blue liquid pours into the maze from the top-left opening and spreads strictly along the dark channels between the white walls. Stop at dead ends, no passing through walls, no camera movement.
+
+---
+
+### 3D 动画短片全流程 4 段式提示词（角色设计 → 分镜 → 图生视频）
+
+- **模型 tags：** `kling` · `veo` · `chatgpt` · `claude` · `gemini` · `elevenlabs`
+- **来源：** [https://x.com/daodao166888/status/2135967873965465745](https://x.com/daodao166888/status/2135967873965465745)
+- **作者：** [@daodao166888](https://x.com/daodao166888)
+- **热度：** 0 likes · 0 reposts · 0 bookmarks
+- **发布时间：** 2026-12-24 13:16 CST (UTC+8)
+- **收集时间：** 2026-12-25 09:24 CST (UTC+8)
+
+**提示词正文：**
+
+> I’ve put together 4 AI prompts for creating imaginative 3D animated videos, from character design to video generation.
+>
+> Copy, paste, and start creating 👇
+>
+> ❶ Character Design Prompt
+>
+> You are a professional 3D animation character designer specializing in original intellectual property (IP) development.
+>
+> Design two original cartoon characters with contrasting personalities.
+>
+> Character A: An eccentric inventor who is endlessly curious and loves solving simple problems in unnecessarily complicated ways.
+>
+> Character B: A
+> ...
+> （完整全文见 [archive/2026-12-25.md](archive/2026-12-25.md)）
+
+---
+
+### 多模型视频防穿帮三步锁定法与固定机位锚点提示词（Kling 4.5 / Seedance 2.6 / Muse 2）
+
+- **模型 tags：** `kling` · `seedance` · `muse` · `seedream` · `nano-banana`
+- **来源：** [https://x.com/fmstudio_ai/status/2136027832979542190](https://x.com/fmstudio_ai/status/2136027832979542190)
+- **作者：** [@fmstudio_ai](https://x.com/fmstudio_ai)
+- **热度：** 0 likes · 0 reposts · 0 bookmarks
+- **发布时间：** 2026-12-24 17:14 CST (UTC+8)
+- **收集时间：** 2026-12-25 09:24 CST (UTC+8)
+
+**提示词正文：**
+
+> 1 locked reference frame vs. 8 wasted retries.
+>
+> Everyone's mixing Kling 4.5, Seedance 2.6, and Muse 2 in the same project now — and losing character consistency on the very first cut.
+>
+> Run this 3-step lock before you hit Generate:
+>
+> [ 01 / LOCK THE FRAME ]
+> Build your character + lighting in an image model first (Seedream 5.5 or Nano Banana 3). Never invent a character inside a video prompt.
+>
+> [ 02 / FREEZE THE ROOM ]
+> Add one static anchor line to every shot:
+> "Locked tripod camera, zero pan, zero zoom. Background wall
+> ...
+> （完整全文见 [archive/2026-12-25.md](archive/2026-12-25.md)）
+
+---
+
+### 修复 AI 视频僵硬面部表情与光影质感的两条可直接替换提示词片段
+
+- **模型 tags：** `seedance` · `kling` · `sora` · `runway`
+- **来源：** [https://x.com/MaxChinaAI/status/2136092033739800736](https://x.com/MaxChinaAI/status/2136092033739800736)
+- **作者：** [@MaxChinaAI](https://x.com/MaxChinaAI)
+- **热度：** 0 likes · 0 reposts · 0 bookmarks
+- **发布时间：** 2026-12-24 21:30 CST (UTC+8)
+- **收集时间：** 2026-12-25 09:24 CST (UTC+8)
+
+**提示词正文：**
+
+> Two prompt changes that immediately fixed the stiff, robotic faces in my AI video tests this week:
+>
+> 1. Never type emotion labels like "sad" or "angry". Describe the physical trigger and micro-reaction instead: "pauses for half a second, lowers gaze, subtle swallow before whispering."
+>
+> 2. Drop the word "cinematic". Specify actual light direction and air: "30-degree afternoon sun cutting through venetian blinds, fine dust motes, natural skin pores."
+>
+> Works across Seedance 2.6 ($0.02/s in China), Kling 4.5, Sora, and
+> ...
+> （完整全文见 [archive/2026-12-25.md](archive/2026-12-25.md)）
 
 ## 收录标准 / Criteria
 
