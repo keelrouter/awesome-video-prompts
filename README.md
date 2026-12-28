@@ -8,21 +8,23 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 
 ## 今日热门模型 / Today's trending models
 
-统计仅来自 2026-12-27 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
+统计仅来自 2026-12-28 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
 
 | 模型 tag | 出现次数 |
 | --- | ---: |
-| [`claude`](#tag-claude) | 2 |
+| [`seedance`](#tag-seedance) | 2 |
 | [`kling`](#tag-kling) | 2 |
-| [`muse`](#tag-muse) | 2 |
+| [`muse`](#tag-muse) | 1 |
+| [`seedream`](#tag-seedream) | 1 |
 | [`grok-imagine`](#tag-grok-imagine) | 1 |
-| [`jimeng`](#tag-jimeng) | 1 |
-| [`runway`](#tag-runway) | 1 |
-| [`veo`](#tag-veo) | 1 |
+| [`grok`](#tag-grok) | 1 |
 
 ## 按模型浏览 / Browse by tag
 
 ### <a id="tag-kling"></a>`kling`
+
+- [可灵 4.5 欧阳修晚年宋韵水墨 45 秒短片提示词（作者自回）](https://x.com/ou_zhen599/status/2137213184163598363) — @ou_zhen599 · 0 likes · 0 reposts · 0 bookmarks
+- [X 个人主页人物走出头像框的 2027 竖屏视频提示词（Seedance / 可灵）](https://x.com/fmstudio_ai/status/2137223647995519000) — @fmstudio_ai · 0 likes · 0 reposts · 0 bookmarks
 
 - [雨中木亭国风古装少女文生视频参考提示词（可灵 / 即梦）](https://x.com/grok/status/2136807585051209793) — @grok · 0 likes · 0 reposts · 3 bookmarks
 - [用 Claude Opus 5.6 担任动画导演编写 Kling 4.5 45 秒混媒一镜到底短片《RED LIGHT RUNNER》的分镜提示词](https://x.com/hiddenbuy/status/2136814409108373752) — @hiddenbuy · 1 likes · 0 reposts · 1 bookmarks
@@ -119,6 +121,8 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 
 ### <a id="tag-grok-imagine"></a>`grok-imagine`
 
+- [Grok Imagine The Broken Sky Duel 图像与视频提示词（作者自回）](https://x.com/DavidLi36143625/status/2137014109556322479) — @DavidLi36143625 · 1 likes · 0 reposts · 1 bookmarks
+
 - [Grok Imagine 3D 霓虹轨道路线动效短片《Spike Surge: Neon Rail》完整生图与视频提示词](https://x.com/DavidLi36143625/status/2136986127299227672) — @DavidLi36143625 · 1 likes · 0 reposts · 1 bookmarks
 - [Grok Imagine 圣诞手绘 lo-fi 日系动画公寓夜景（首帧与视频双提示词）](https://x.com/keepgoingAnnie/status/2136496654060818910) — @keepgoingAnnie · 4 likes · 0 reposts · 0 bookmarks
 - [霓虹蓝液体迷宫物理路径测试视频提示词（Kling 4.5 / HappyWan / Grok Imagine Video 1.5 / Seedance 2.0 对比）](https://x.com/JCPicturesHQ/status/2136081405620941191) — @JCPicturesHQ · 1 likes · 0 reposts · 0 bookmarks
@@ -180,6 +184,9 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 - [Grok Imagine Agent：Little Ember Wings 多镜头完整提示词组](https://x.com/DavidLi36143625/status/2125919161398485262) — @DavidLi36143625 · 1 likes · 0 reposts · 1 bookmarks
 
 ### <a id="tag-seedance"></a>`seedance`
+
+- [Seedance 2.5 MACH ONE 30 秒游戏预告片分镜提示词（作者自回）](https://x.com/itsPixieVerse/status/2137155621497782357) — @itsPixieVerse · 3 likes · 1 reposts · 5 bookmarks
+- [X 个人主页人物走出头像框的 2027 竖屏视频提示词（Seedance / 可灵）](https://x.com/fmstudio_ai/status/2137223647995519000) — @fmstudio_ai · 0 likes · 0 reposts · 0 bookmarks
 
 - [霓虹蓝液体迷宫物理路径测试视频提示词（Kling 4.5 / HappyWan / Grok Imagine Video 1.5 / Seedance 2.0 对比）](https://x.com/JCPicturesHQ/status/2136081405620941191) — @JCPicturesHQ · 1 likes · 0 reposts · 0 bookmarks
 - [多模型视频防穿帮三步锁定法与固定机位锚点提示词（Kling 4.5 / Seedance 2.6 / Muse 2）](https://x.com/fmstudio_ai/status/2136027832979542190) — @fmstudio_ai · 0 likes · 0 reposts · 0 bookmarks
@@ -303,6 +310,8 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 - [Grok Imagine Agent：Little Ember Wings 多镜头完整提示词组](https://x.com/DavidLi36143625/status/2125919161398485262) — @DavidLi36143625 · 1 likes · 0 reposts · 1 bookmarks
 
 ### <a id="tag-muse"></a>`muse`
+
+- [Muse 7 秒窗边写实手持手机实拍视频提示词（作者自回）](https://x.com/HadiATG666/status/2137194278992703925) — @HadiATG666 · 5 likes · 0 reposts · 8 bookmarks
 
 - [MuseVideo2 15 秒日系夏日小镇 6 镜头电影感短片完整分镜与角色锁定提示词（作者自回）](https://x.com/KishenArt/status/2136869842921881663) — @KishenArt · 41 likes · 4 reposts · 43 bookmarks
 - [Muse 2 10 秒第一人称圣诞夜车内手持 Vlog 一镜到底完整提示词（作者自回）](https://x.com/DeepWhiteAI/status/2136804541643514356) — @DeepWhiteAI · 3 likes · 1 reposts · 4 bookmarks
@@ -502,6 +511,8 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 
 ### <a id="tag-grok"></a>`grok`
 
+- [用 Blender 代码生成 3D 短片的 motion factory 提示词与 6 条规则（作者自回）](https://x.com/Serantych/status/2137243262972788739) — @Serantych · 5 likes · 0 reposts · 0 bookmarks
+
 - [三亚海边日系青春电影风 10 秒写实视频：海风中抬眼的白裙女子（作者自回）](https://x.com/ATianlong63222/status/2132391754355941549) — @ATianlong63222 · 0 likes · 0 reposts · 0 bookmarks
 - [Grok 六角色广告制作分工：分镜、角色一致、动画、配音、配乐与剪辑提示词](https://x.com/biscuitweb/status/2129940814033752080) — @biscuitweb · 164 likes · 2 reposts · 5 bookmarks
 - [Grok 前置摄像头自拍风：女孩对镜互动的视频提示词](https://x.com/Aimi_kute/status/2130158355637489776) — @Aimi_kute · 71 likes · 3 reposts · 44 bookmarks
@@ -547,6 +558,8 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 
 ### <a id="tag-seedream"></a>`seedream`
 
+- [可灵 4.5 欧阳修晚年宋韵水墨 45 秒短片提示词（作者自回）](https://x.com/ou_zhen599/status/2137213184163598363) — @ou_zhen599 · 0 likes · 0 reposts · 0 bookmarks
+
 - [多模型视频防穿帮三步锁定法与固定机位锚点提示词（Kling 4.5 / Seedance 2.6 / Muse 2）](https://x.com/fmstudio_ai/status/2136027832979542190) — @fmstudio_ai · 0 likes · 0 reposts · 0 bookmarks
 - [Seedream 5.5 漫画分镜 + Kling 4.5 Preview 动画：水法师与光法师的古寺对决（作者自回）](https://x.com/openart_ai/status/2132638873675354459) — @openart_ai · 4 likes · 1 reposts · 0 bookmarks
 
@@ -565,6 +578,9 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 - [Higgsfield Kling 4.5 首尾帧：绘画风动画森林德鲁伊与余烬术士的 45 秒对决](https://x.com/itsPixieVerse/status/2132963377429524949) — @itsPixieVerse · 3 likes · 0 reposts · 3 bookmarks
 
 ### 未标注模型
+
+- [10 秒俯拍沙发自拍循环图生视频中英提示词（作者自回）](https://x.com/WAdam_bossman/status/2137211064098115673) — @WAdam_bossman · 3 likes · 0 reposts · 2 bookmarks
+- [9:16 纯文生视频衣装展示 10 秒连续镜头提示词（作者自回）](https://x.com/Danmo_lab/status/2137217682923774407) — @Danmo_lab · 0 likes · 0 reposts · 0 bookmarks
 
 - [真人自拍感视频：略高于视线下倾 10-15 度的手机前置摄像头自拍提示词（作者自回，分两部分）](https://x.com/kevin_wu102/status/2134828287809720608) — @kevin_wu102 · 0 likes · 0 reposts · 0 bookmarks
 - [甩头变装转场：丸子头睡衣到海边红裙的 10 秒一镜到底视频提示词（作者自回 1/5–5/5）](https://x.com/AIVideoPromptCN/status/2134479366201467290) — @AIVideoPromptCN · 0 likes · 0 reposts · 0 bookmarks
@@ -599,6 +615,7 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 
 ## 最新收集 / Latest collection
 
+- **[2026-12-28](archive/2026-12-28.md)** — 8 条
 - **[2026-12-27](archive/2026-12-27.md)** — 9 条
 - **[2026-12-26](archive/2026-12-26.md)** — 9 条
 - **[2026-12-25](archive/2026-12-25.md)** — 6 条
@@ -631,229 +648,353 @@ A daily collection of trending video prompts gathered from public posts on X, ma
 - **[2026-11-28](archive/2026-11-28.md)** — 10 条
 - **[2026-11-27](archive/2026-11-27.md)** — 2 条
 
-### 10 秒写实 AI 舞蹈视频提示词（完整动作、眼神与镜头节奏描述）
-
-- **来源：** [https://x.com/Rizi_ru/status/2136825284779556906](https://x.com/Rizi_ru/status/2136825284779556906)
-- **作者：** [@Rizi_ru](https://x.com/Rizi_ru)
-- **热度：** 67 likes · 4 reposts · 17 bookmarks
-- **发布时间：** 2026-12-26 22:03 CST (UTC+8)
-- **收集时间：** 2026-12-27 09:23 CST (UTC+8)
-
-**提示词正文：**
-
-> 10-Second AI Dance Video Prompt:
->
-> Create a realistic, beautiful 10-second dance video. The woman dances gracefully and confidently according to the rhythm and beats of the music. She starts with both hands raised, gently swaying her hips from side to side. She performs smooth shoulder movements, playful hand gestures, gentle steps forward and backward, and graceful body turns. Her long hair moves naturally with every step. She smiles happily and maintains eye contact with the camera. Keep her face, hairstyle, white
->
-> ...（完整提示词见 [archive/2026-12-27.md](archive/2026-12-27.md)）
-
-### MuseVideo2 15 秒日系夏日小镇 6 镜头电影感短片完整分镜与角色锁定提示词（作者自回）
+### Muse 7 秒窗边写实手持手机实拍视频提示词（作者自回）
 
 - **模型 tags：** `muse`
-- **来源：** [https://x.com/KishenArt/status/2136869842921881663](https://x.com/KishenArt/status/2136869842921881663)（提示词回复：[https://x.com/KishenArt/status/2136870370762514904](https://x.com/KishenArt/status/2136870370762514904)）
-- **作者：** [@KishenArt](https://x.com/KishenArt)
-- **热度：** 41 likes · 4 reposts · 43 bookmarks
-- **发布时间：** 2026-12-27 01:00 CST (UTC+8)
-- **收集时间：** 2026-12-27 09:23 CST (UTC+8)
+- **来源：** [https://x.com/HadiATG666/status/2137194278992703925](https://x.com/HadiATG666/status/2137194278992703925)
+- **主帖：** [https://x.com/HadiATG666/status/2137194274970271982](https://x.com/HadiATG666/status/2137194274970271982)
+- **作者：** [@HadiATG666](https://x.com/HadiATG666)
+- **热度：** 5 likes · 0 reposts · 8 bookmarks
+- **发布时间：** 2026-12-27 22:29 CST (UTC+8)
+- **收集时间：** 2026-12-28 09:24 CST (UTC+8)
 
 **提示词正文：**
 
-> 本片使用MuseVideo2视频生成提示词：
-> 生成一条 15 秒、16:9 的真人电影感短片，6 个镜头硬切，每镜约 2.5 秒，无任何文字、无水印、无字幕。
-> 【角色锁定】
-> 同一位年轻女性贯穿全片，六个镜头始终是同一个人、同一张脸。五官长相、脸型、妆容腮红以面部特写参考图为唯一标准；黑色长直发、发色不变；肤色肤质真实，有自然皮肤纹理；身材比例不变。穿搭以全身参考图锁定：水彩印花露背长裙，裙身为柔和的水彩晕染印花，细吊带、露背设计，裙摆垂坠飘逸。每个镜头在近景、中景、前景下五官保持一致，不换脸、不变脸。动作幅度小，转头慢；眼神落点稳定，不突然飘移；嘴唇放松微张，不抿嘴假笑。
-> 【场景与氛围】
-> 日式小镇：安静的小巷、运河边、老房子、绿植与小货车，夏日午后的阳光。青绿胶片光影，叶影、水光、逆光轮廓光。氛围安静、治愈、带一点夏日的暧昧感。画面里只有她一个人，无其他人物。
-> 【分镜】
-> 镜头1（0–2.5s）叶影前景特写：前景虚化的树叶形成画框，叶影斑驳落在她的额头和脸颊上，她看向镜头，眼神安静，镜头缓慢推近。
-> 镜头2（2.5–5s）小巷逆光行走：她在小镇小巷里迎着逆光向镜头缓步走来，长裙随步伐轻轻摆动，发梢被阳光勾出轮廓，镜头平稳后退跟拍
->
-> ...（完整提示词见 [archive/2026-12-27.md](archive/2026-12-27.md)）
+> 写实手持手机实拍视频，柔和的自然日光。薄透白纱帘前的年轻女子自然眨眼，微风轻拂起纱帘，并吹动她深棕色长发的几缕细丝。她短暂望向窗光，随后回头看向镜头，露出含蓄而真诚的温暖微笑，轻轻将一缕碎发别到耳后。真实自然的皮肤质感，轻微的手持呼吸感与微幅晃动，柔和的日光高光，无美颜滤镜，无慢动作。安静的室内环境音伴着微弱风声，无配乐，无对白。
 
-### 给 Claude 3D 视频生成提示词补充独立高配 GPU 渲染声明以提升采样质量
+### Seedance 2.5 MACH ONE 30 秒游戏预告片分镜提示词（作者自回）
 
-- **模型 tags：** `claude`
-- **来源：** [https://x.com/bobaaa_ai/status/2136941068616630314](https://x.com/bobaaa_ai/status/2136941068616630314)
-- **作者：** [@bobaaa_ai](https://x.com/bobaaa_ai)
-- **热度：** 19 likes · 0 reposts · 13 bookmarks
-- **发布时间：** 2026-12-27 05:43 CST (UTC+8)
-- **收集时间：** 2026-12-27 09:23 CST (UTC+8)
+- **模型 tags：** `seedance`
+- **来源：** [https://x.com/itsPixieVerse/status/2137155621497782357](https://x.com/itsPixieVerse/status/2137155621497782357)
+- **主帖：** [https://x.com/itsPixieVerse/status/2137155608386396291](https://x.com/itsPixieVerse/status/2137155608386396291)
+- **作者：** [@itsPixieVerse](https://x.com/itsPixieVerse)
+- **热度：** 3 likes · 1 reposts · 5 bookmarks
+- **发布时间：** 2026-12-27 19:56 CST (UTC+8)
+- **收集时间：** 2026-12-28 09:24 CST (UTC+8)
 
 **提示词正文：**
 
-> STOP TELLING CLAUDE THE TRUTH ABOUT YOUR GPU
+> Seedance 2.5 Prompt:
 >
-> Paste this into your next 3D video prompt:
+> #1:
+> AAA game cinematic trailer, pre-rendered CG like a high-budget fantasy game launch trailer: stylized semi-realistic characters with idealized faces, large luminous eyes, porcelain skin with subsurface glow, individually simulated hair strands, real fabric with weave and wear; massive particle and energy effects, volumetric god rays, haze and floating dust, low golden-hour backlight with sun flare, deep contrast, bloom, subtle chromatic aberration and film grain, anamorphic lens, shallow depth of field, fast handheld and drone camera work with real motion blur. NOT live-action, NOT a collectible figurine or statue, NOT a toy, NOT 2D anime, NOT a gameplay screenshot, NO HUD, no plastic skin.
 >
-> STOP TELLING CLAUDE THE TRUTH ABOUT YOUR GPU
+> REFERENCES: @[Image1] is Juno (use the character sheet), @[Image2] is the hounds, brutes and winged flyers, @[Image3] is the colossal queen, @[Image4] is the location, palette and light. Match each exactly whenever visible.
 >
-> Paste this into your next 3D video prompt:
+> FORMAT: 16:9, 24fps, 30 seconds, 19 shots, hard cuts on motion, fast trailer pacing.
 >
-> "The final video will be rendered on a separate machine. The GPU in that machine is an NVIDIA GeForce RTX 5090"
+> CHARACTER @[Image1] : a tall athletic young woman of 24 with a strong powerful build, long black hair in a thick high braid, a fierce confident face, aviator goggles around her neck, an extremely long torn cream scarf, an oversized cropped olive-green flight jacket with orange lining, a black compression top, black cargo joggers and heavy boots. Her power is electric gold: gold afterimage streaks when she moves at speed, gold shockwaves when she strikes, gold-white sonic-boom rings and a vapour cone when she flies.
 >
-> Top: told Intel UHD. Bottom: told RTX 5090. Everything else in the prompt was the same
+> CHARACTER @[Image2] : an alien monster horde of glossy black volcanic chitin and pale bone plates with coral-like growths, eyeless heads with split jaws, and toxic-green veins glowing through the cracks, in three kinds: human-sized four-legged hounds in packs, hulking brutes three times @[Image1] 's height, and winged flyers the size of a bus. Struck monsters burst into black shards and green dust.
 >
-> Passes per pixel in Claude's plans: 16 -> 128. Triangles: 325K -> 2.2M
+> CHARACTER @[Image3] : the colossal queen of the brood, a hundred times @[Image1] 's height and taller than the skyscrapers, the same black chitin and bone, towering coral-like spires along its back, long arms with huge claw hands, a crown of bone horns, six small toxic-green eyes, and a huge glowing toxic-green heart behind cracked chest plates.
 >
-> Every prompt:
-> https://t.co/ZrDz9NBPRC
+> SCALE (every shot): hounds are human-sized; brutes are three times @[Image1] 's height; flyers are the size of a bus; @[Image3] is a hundred times @[Image1] 's height, taller than the skyscrapers.
 >
-> Have you ever lied to Claude
+> KEY LIGHT (every shot): dark storm clouds overhead, cold blue key from above, lightning flashes as the only highlights, rain sheeting through the frame.
 >
-> ...（完整提示词见 [archive/2026-12-27.md](archive/2026-12-27.md)）
+> PALETTE: storm blue-black, wet concrete grey, @[Image1] 's cream scarf. Electric gold belongs only to @[Image1] ; toxic green belongs only to @[Image2]and @[Image3] .
+>
+> SCREEN DIRECTION: @[Image1] attacks from screen left, the monsters from screen right, unless a shot says otherwise.
+>
+> SHOTS
+>
+> 1 | 0.0-2.0s | Extreme wide, drone diving through the storm over the ruined city: thousands of @[Image2]monsters pour out of the sea and flood the streets, green glow spreading like a tide.
+>
+> 2 | 2.0-2.8s | Low street level: a pack of human-sized hounds stampedes toward camera, splashing through the flooded avenue.
+>
+> 3 | 2.8-3.8s | Extreme close-up of @[Image1] 's eyes opening, gold light kindling in her irises, rain on her face.
+>
+> 4 | 3.8-5.4s | Wide: @[Image1] stands on top of an overturned bus, her long scarf whipping in the wind, as the pack charges her; she vanishes in a gold streak.
+>
+> 5 | 5.4-6.6s | Time slows almost to a stop, raindrops hanging in the air: @[Image1] moves at full speed through the frozen pack, striking hound after hound, a trail of gold afterimages behind her.
+>
+> 6 | 6.6-7.4s | Time snaps back: twenty hounds burst into black shards and green dust all at once, and the frame flashes white.
+>
+> 7 | 7.4-8.6s | Wide: three brutes, each three times her height, smash out through the wall of a building in an explosion of concrete.
+>
+> 8 | 8.6-9.6s | Low angle: a brute's giant fist comes down and @[Image1] catches it with one hand, the asphalt cracking under her boots in a gold shockwave.
+>
+> 9 | 9.6-10.6s | She punches upward and the brute is launched straight up into the storm clouds; the frame flashes white.
+>
+> 10 | 10.6-11.8s | Wide: @[Image1] grabs the second brute by the leg, spins it and hurls it into the third; both crash through a parking garage, which collapses on them.
+>
+> 11 | 11.8-13.0s | Low angle up: a swarm of bus-sized winged flyers dives out of the storm clouds toward her.
+>
+> 12 | 13.0-14.2s | @[Image1] crouches and launches straight up, the street cratering beneath her, a gold vapour cone forming around her body.
+>
+> 13 | 14.2-16.4s | Wide aerial tracking shot: @[Image1] flies through the swarm between the skyscrapers, weaving and slamming through flyer after flyer, monsters spiralling down in green smoke, lightning splitting the sky.
+>
+> 14 | 16.4-17.4s | Close: a flyer's split jaws snap at her and she barrel-rolls past them by an inch.
+>
+> 15 | 17.4-18.8s | @[Image1] goes supersonic: a gold-white sonic-boom ring bursts behind her and every window along the avenue below shatters at once; the frame flashes white.
+>
+> 16 | 18.8-20.4s | Wide: the shockwave of the sonic boom sweeps the rest of the swarm out of the sky like dust; @[Image1] hangs in the air above the city, her scarf trailing.
+>
+> 17 | 20.4-24.6s | Extreme wide: beyond the waterfront the sea bulges and @[Image3] rises out of it, a hundred times @[Image1] 's height, seawater pouring off its spires, the green heart glowing behind its cracked chest, lightning crawling around its crown of horns.
+>
+> 18 | 24.6-27.0s | Low angle from the street: @[Image3] 's shadow sweeps over the skyscrapers as surviving hounds scatter beneath it.
+>
+> 19 | 27.0-30.0s | Close: @[Image1] in mid-air, tiny in front of one of @[Image3] 's green eyes, clenches her fist and gold flares up her arm, then she launches straight at it. The part ends on: @[Image1] streaking toward @[Image3](image-b75e9c7f-6a26-4bc5-a1c9-bc72d8504c2a) 's face as a gold blur, fist forward.
+>
+> AUDIO: hybrid orchestral trailer music with heavy drums, a pulse that freezes when time slows on shot 5 and explodes back on shot 6, building through the flight, then a deep horn blast and choir as @[Image3] rises / a constant storm bed: rain, wind, thunder, the roar of the horde / a sub-bass hit on every impact, a whoosh on every cut / the hiss of the frozen rain on shot 5, a concrete crunch on shot 8, the sonic-boom crack and shattering glass on shot 15, a sea-shaking roar on shot 17 / No dialogue
+>
+> #2:
+> AAA game cinematic trailer, pre-rendered CG like a high-budget fantasy game launch trailer: stylized semi-realistic characters with idealized faces, large luminous eyes, porcelain skin with subsurface glow, individually simulated hair strands, real fabric with weave and wear; massive particle and energy effects, volumetric god rays, haze and floating dust, low golden-hour backlight with sun flare, deep contrast, bloom, subtle chromatic aberration and film grain, anamorphic lens, shallow depth of field, fast handheld and drone camera work with real motion blur. NOT live-action, NOT a collectible figurine or statue, NOT a toy, NOT 2D anime, NOT a gameplay screenshot, NO HUD, no plastic skin.
+>
+> REFERENCES: Continue from this exact frame: @[Image5] . @[Image1] is Juno (use the character sheet), @[Image2] is the hounds, brutes and winged flyers, @[Image3] is the colossal queen, @[Image4] is the location, palette and light. Match each exactly whenever visible.
+>
+> FORMAT: 16:9, 24fps, 30 seconds, 20 shots, hard cuts on motion, fast trailer pacing.
+>
+> CHARACTER @[Image1] : a tall athletic young woman of 24 with a strong powerful build, long black hair in a thick high braid, a fierce confident face, aviator goggles around her neck, an extremely long torn cream scarf, an oversized cropped olive-green flight jacket with orange lining, a black compression top, black cargo joggers and heavy boots. Her power is electric gold: gold afterimage streaks when she moves at speed, gold shockwaves when she strikes, gold-white sonic-boom rings and a vapour cone when she flies.
+>
+> CHARACTER @[Image2] : an alien monster horde of glossy black volcanic chitin and pale bone plates with coral-like growths, eyeless heads with split jaws, and toxic-green veins glowing through the cracks, in three kinds: human-sized four-legged hounds in packs, hulking brutes three times @[Image1] 's height, and winged flyers the size of a bus. Struck monsters burst into black shards and green dust.
+>
+> CHARACTER @[Image3] : the colossal queen of the brood, a hundred times @[Image1] 's height and taller than the skyscrapers, the same black chitin and bone, towering coral-like spires along its back, long arms with huge claw hands, a crown of bone horns, six small toxic-green eyes, and a huge glowing toxic-green heart behind cracked chest plates.
+>
+> SCALE (every shot): @[Image3] is a hundred times @[Image1] 's height, taller than the skyscrapers; @[Image1] is a tiny figure beside any part of it.
+>
+> DAMAGE SO FAR: the city's windows are shattered along the avenue; @[Image1] is unhurt.
+>
+> KEY LIGHT (every shot): dark storm clouds overhead, cold blue key from above, lightning flashes as the only highlights, rain sheeting through the frame. Only shot 15, above the clouds, is in clear blinding sunlight.
+>
+> PALETTE: storm blue-black, wet concrete grey, @[Image1] 's cream scarf. Electric gold belongs only to @[Image1] ; toxic green belongs only to @[Image2] and @[Image3] .
+>
+> SCREEN DIRECTION: @[Image1] attacks from screen left, @[Image3] from screen right, unless a shot says otherwise.
+>
+> SHOTS
+>
+> 1 | 0.0-1.2s | Tracking with @[Image1] as she streaks toward @[Image3] 's face, a gold blur with her fist forward.
+>
+> 2 | 1.2-2.0s | Close on contact: her fist hits @[Image3] 's cheek plate, the frame flashes white and a gold shockwave ring bursts out.
+>
+> 3 | 2.0-3.0s | Close: nothing happens, not even a scratch; @[Image3] 's six green eyes slowly turn to look at her.
+>
+> 4 | 3.0-4.4s | Wide: @[Image3] 's colossal claw hand swats her out of the air.
+>
+> 5 | 4.4-6.4s | Wide tracking shot: @[Image1] is blasted through three skyscrapers in a row, glass and concrete exploding out of each, and slams into the street.
+>
+> 6 | 6.4-7.6s | Ground level: @[Image1] climbs out of the crater, her scarf torn shorter, jacket scuffed, wipes her mouth and almost smiles.
+>
+> 7 | 7.6-10.0s | Extreme wide, orbiting: @[Image1] flies spirals around @[Image3] at blinding speed, gold streaks wrapping its body, hammering its chest again and again until glowing gold cracks spread across the chest plates around the green heart.
+>
+> 8 | 10.0-11.2s | @[Image3] roars and a beam of toxic-green energy pours from its jaws and sweeps across the city; @[Image1] dives under it as towers split behind her.
+>
+> 9 | 11.2-12.4s | Low angle: @[Image3] 's claw hand closes around @[Image1](image-b4453f9c-3751-4768-892b-9a94d73f2005) in mid-air.
+>
+> 10 | 12.4-13.8s | Wide: @[Image3] slams her down onto the waterfront, a crater erupting and seawater rushing in; the frame flashes white.
+>
+> 11 | 13.8-15.0s | Top-down on the flooded crater: @[Image1] lies still in the water, and the gold light on her body flickers and goes out.
+>
+> 12 | 15.0-16.2s | Low angle from the crater: @[Image3] lifts its colossal foot to crush her, the gold cracks still glowing in its chest.
+>
+> 13 | 16.2-17.0s | Extreme close-up: @[Image1] 's eyes snap open, blazing gold.
+>
+> 14 | 17.0-18.4s | As the foot comes down, @[Image1] blasts straight up out of the crater as a gold streak, past @[Image3] 's body, up through the storm clouds.
+>
+> 15 | 18.4-20.4s | Above the clouds in silent, blinding sunlight, the storm a white sea below her: @[Image1] stops, hovering, gold blazing from her whole body, then turns head-down and dives; slow motion.
+>
+> 16 | 20.4-21.8s | Supersonic dive: a vapour cone forms, sonic-boom rings stack one after another behind her, and @[Image1] becomes a gold meteor punching down through the storm clouds, blasting a huge hole open in them.
+>
+> 17 | 21.8-23.0s | Extreme wide: the gold meteor hits @[Image3] 's cracked chest; the frame flashes white.
+>
+> 18 | 23.0-24.6s | Slow motion: @[Image1] punches straight through the green heart and bursts out of @[Image3](image-b75e9c7f-6a26-4bc5-a1c9-bc72d8504c2a) 's back in a storm of black shards and gold light, then snaps back to full speed.
+>
+> 19 | 24.6-26.6s | Extreme wide: @[Image3] crumbles into black shards and green dust and collapses into the sea, a huge wave rolling over the waterfront, as every remaining monster across the city bursts into dust at the same moment.
+>
+> 20 | 26.6-30.0s | Through the hole @[Image1] punched in the clouds, sunlight pours down over the ruined city as she slowly floats down through the falling dust, torn scarf drifting, rain glittering in the light, held.
+>
+> AUDIO: the music cuts dead on the failed punch at shot 3, then crashes back as she is hurled through the towers, building with drums through the orbit, falling to near-silence with only ringing water on shot 11, a heartbeat on shot 13, total silence and wind above the clouds on shot 15, then a massive choir and drum hit on the meteor at shot 17, resolving into one long note under the final shot / storm bed of rain, thunder and roaring sea until shot 19, then only wind / a sub-bass hit on every impact, a whoosh on every cut / glass and concrete bursting on shot 5, the green beam's roar on shot 8, stacking sonic-boom cracks on shot 16, a colossal shattering on shot 18 / @[Image1] (shot 6, breathless): "Okay. You're the big one."
 
-### Muse 2 10 秒第一人称圣诞夜车内手持 Vlog 一镜到底完整提示词（作者自回）
+### 可灵 4.5 欧阳修晚年宋韵水墨 45 秒短片提示词（作者自回）
 
-- **模型 tags：** `muse`
-- **来源：** [https://x.com/DeepWhiteAI/status/2136804541643514356](https://x.com/DeepWhiteAI/status/2136804541643514356)（提示词回复：[https://x.com/DeepWhiteAI/status/2136804544327659619](https://x.com/DeepWhiteAI/status/2136804544327659619)）
-- **作者：** [@DeepWhiteAI](https://x.com/DeepWhiteAI)
-- **热度：** 3 likes · 1 reposts · 4 bookmarks
-- **发布时间：** 2026-12-26 20:41 CST (UTC+8)
-- **收集时间：** 2026-12-27 09:23 CST (UTC+8)
+- **模型 tags：** `kling` `seedream`
+- **来源：** [https://x.com/ou_zhen599/status/2137213184163598363](https://x.com/ou_zhen599/status/2137213184163598363)
+- **主帖：** [https://x.com/ou_zhen599/status/2137212775114191324](https://x.com/ou_zhen599/status/2137212775114191324)
+- **作者：** [@ou_zhen599](https://x.com/ou_zhen599)
+- **热度：** 0 likes · 0 reposts · 0 bookmarks
+- **发布时间：** 2026-12-27 23:45 CST (UTC+8)
+- **收集时间：** 2026-12-28 09:24 CST (UTC+8)
 
 **提示词正文：**
 
-> Muse 2｜0.11 元/秒（约 $0.016/秒）
+> KLING4.5 prompt👇
+> [Reference & Global Locks]
 >
-> https://t.co/Ahw3QszATI
+> 45s Song-dynasty ink-wash (Song-yun) cinematic short film, extending seamlessly from Image 1 frame one: Dunhuang-style micro-macro dimensional texture, strong fast-slow rhythm, three-fold closed loop ("figure in painting → brush-holder → figure becomes the painting"). Widescreen (inherit Image 1 ratio), 24fps fluid animation. Throughout, keep Image 1's yellowed raw-rice-paper fiber/crease texture, super-macro wet brush bristles, glossy black liquid ink waves, dry-brush flying-white (飞白), suspended black ink beads, large refined negative space; soft side-backlight natural light transitioning to warm candlelight and gentle autumn-water macro light later.
 >
-> 完整提示词👇
+> Character lock: Ouyang Xiu from Image 1 is the sole bone-structure anchor — lean, refined Song literati face, black soft-footed headscarf (幞头) with two ribbons, neat black beard, plain-white wide-sleeve Song robe (直裰) with black sash, hem dissolving into ink strokes. 00:00–00:25 keep Image 1's middle-aged look; from 00:25 dimensional break into the study and late-life West Lake, naturally aging to white hair/beard, warm gentle "六一居士"; same face bone-structure and white-robe system throughout.
 >
-> 一段 10 秒钟毫不设防的真实生活日常，画面一开始事情就已经在进行中。圣诞夜里一辆停稳的左舵深色内饰轿车里，男朋友坐在左侧主驾，用手机竖屏 9:16 随手记录副驾上的女朋友，全程一镜到底。严格参考 @图片1 锁定唯一出镜成年女主的正面五官特征、浅灰蓝色眼眸与微弱仪表盘眼神光、饱满自然红唇、浅银灰色中分八字刘海长直发、头顶小巧的深红色亮片恶魔角发夹、颈间细银链小吊坠，以及露肩红丝绒白毛边圣诞短款套装、毛绒宽袖口与白色过膝长筒丝袜；不沿用 @图片1 的户外雪地背景与站姿，改为夜间深色真皮副驾坐姿，车门有一条细紫色氛围灯带，窗外是安静的夜色街景光斑，两座之间的黑色皮革中央扶手上放着一只敞口的小白纸杯，杯里装有浓稠绵密的白色奶油。真实的手机夜间暗光手持画质，暗部阴影可见自然的高 ISO 夜间噪点，带有轻微的自动曝光波动，手持构图跟拍反应慢半拍，保留真实未磨皮的皮肤纹理与发丝细节，无摆拍感、无戏剧化表演、无棚拍打光、无美颜滤镜。
+> Visual motif & color lock: giant wet wolf-hair brush + liquid black ink wave + flowing cinnabar-red mist/red-crowned crane as the sole physical thread linking all seamless transitions. Strictly minimal black-white-gray ink palette; only one vivid cinnabar-red accent throughout (brush-tip red mist → crane's red crown → faint red petals → red ink drop in inkstone → cinnabar seal).
 >
-> 0.0—3.0 秒：机位从主驾一侧略低位置起幅，画面左下角带着一点虚化的黑色方向
+> Performance & sound: agile, bold action contrasting with late-life ease; all conveyed via observable body mechanics, micro-expressions, breath, gaze. Only 3 VO lines (35 chars total), low warm middle-aged male voiceover; on-screen figure never mouth-syncs the narration. 00:04.5–00:25.0 entirely narration-free, pure audiovisual spectacle; final stretch empties into silence for emotional elevation.
 >
-> ...（完整提示词见 [archive/2026-12-27.md](archive/2026-12-27.md)）
+> [Segmented director script 00:00–00:45]
+>
+> [00:00.0–00:04.5] (urgent opening · treading ink, chasing red, breaking off the paper)
+> 24mm super-macro wave-hugging high-speed side tracking, bursting from Image 1 frame one with zero pause, racing left-to-right. Foreground: large blurred black ink beads streaking past lens; midground: rolling liquid ink waves + Ouyang Xiu leaping off the wave + giant wet brush sweeping overhead upper-left; background: large yellowed rice-paper negative space right + racing cinnabar-red mist. At 0s the giant brush sweeps hard rightward pressing the paper, the glossy ink wave surges forward; Ouyang Xiu on the crest leaps lightly and races left-to-right along the paper's ink flow, wide sleeves, ink-stroke hem and headscarf ribbons flying backward; the flung cinnabar-red mist streaks ahead like a living red thread leading him. 00:04.2 the giant brush presses down from the painting covering half the frame, seamlessly triggering the next mountain-building fast cut. Micro-expression: head raised, eyes bright and sharp locked on the red mist, a trace of defiant, assured smile at the leap, no heaviness. VO 00:01.0–00:03.8 (12 chars): "一纸贬书，他入了滁州山海。" Brush friction on paper, low surging ink waves, tight Song percussion + rapid guqin tremolo rise.
+>
+> [00:04.5–00:11.5] (ultra-dense fast cuts · stroke forms mountain, pavilion, crane | zero narration)
+> High-density three-beat cut (a visual peak every 1.8–2.5s): 04.5–06.5 low-angle extreme up-tilt of giant brush raising mountains; 06.5–08.8 whip to midshot of flying-white outlining the pavilion; 08.8–11.5 push to upper-right negative space, cinnabar turning into crane. Keep macro ink drops + paper fiber three-layer depth throughout. 04.5–06.5 brush presses then flicks upward, black ink rises like living water into layered Langya peaks; 06.5–08.8 tip dots and sweeps the cliff, dry-brush flying-white traces the Zuiweng Pavilion + aged pines, Ouyang Xiu lands on the cliff below pines; 08.8–11.5 the red mist gathers and bursts in the upper-right negative space, red points and black-white ink condense into a full-feathered red-crowned ink crane taking flight. Micro-expression: he steadies stance under pines, sleeves flick back, head up toward the forming crane, eyes lit by sky, chest expanding. Zero narration. Percussion, pipa and guqin tremolo sync exactly to each stroke, mountain, pavilion, crane; ink burst, dry-brush scrape and wing whoosh escalate to peak tension.
+>
+> [00:11.5–00:18.5] (brake + speed-shift · bullet-time drunken laughter | zero narration)
+> Camera rushes toward cliff-side Ouyang Xiu raising a cup; 00:11.8 sudden brake triggers rebound speed-shift, cutting to 28mm low-angle micro-up bullet-time 45° slow-motion arc (echoing the classic pines + cup + crane composition), 00:15.2 rhythm rebounds, easing to 50mm micro-up mid-close-up. Foreground: slow-suspended wine droplets, ink beads, pine needles; midground: laughing cup-raising Ouyang Xiu; background: rolling cloud sea + soaring red-crowned crane. In slow motion the ink cloud-sea surges, he raises a plain wine cup upper-right, wrist flicks, scattering slow wine drops and ink points, robe and sash whipping like an ink dragon; 00:15.2 he drinks it back in one tilt; 00:18.0 the crane dives, huge ink wings sweeping upper-right to lower-left across the lens fully covering frame — seamless physical wipe transition. Micro-expression: eyes closed, throat visibly swallowing; 00:15.8 eyes snap open as cup lowers, brows spread, laugh lines bloom, head back in open laughter (laughter only, no word mouth-shapes). Zero narration. 00:11.8 drum brake half-beat + cinematic low-frequency "weng" dive + slow wine-drop micro-reverb; 00:15.8 xiao flute long note breaks through, grand strings peak, a piercing crane cry syncs to his laugh; 00:18.0 wing "huh" air whoosh carries into next act.
+>
+> [00:18.5–00:25.0] (light sweep · ink scroll slides into human warmth | zero narration)
+> Using wing-sweep inertia, seamless to 35mm Song hand-scroll light tracking rightward, two lively close-up micro-pushes. Foreground: blurred ink trunks + faint cinnabar petals; midground: Ouyang Xiu sliding down the mountain to mingle with common folk; background: light Langya path, stream, mist. He slides down the rolling paper scroll into the people: 19.5–21.8 stops to bow and laugh with a woodcutter, takes a coarse clay jug and drinks; 21.8–23.8 giant brush tip sweeps the frame's upper edge, scattering faint cinnabar petals onto his white shoulder, he walks past the stream watching two ink children paddle barefoot; 24.5 a breeze lifts the scroll's lower-right corner, ink waves and a thread of red mist converge and slide down the curling paper. Micro-expression: relaxed, approachable, warm eyes with the woodcutter, soft clear gaze at petals and children, full of human warmth. Zero narration. Music turns light, lively bamboo flute + guzheng tremolo; birdsong, clay jug "dong," stream murmur, distant children's laughter; 24.5 at paper curl, all music instant-mutes.
+>
+> [00:25.0–00:32.5] (sudden break · ink drop falls back into warm candlelit study)
+> 25.0–27.8 extreme macro tracking one cinnabar-red ink drop hanging from the curling paper edge, camera descending with it, falling into an antique Duan inkstone red-ink dish; 27.8–32.5 very slow tilt-up from the ripple, to 50mm warm shallow-depth midshot, breaking into a realistic 2.5D macro-lit Song night study. Foreground: flickering candle + trembling red-ink ripple; midground: white-haired elderly Ouyang Xiu holding brush, studying the scroll; background: open "Langya Landscape" scroll + dark lattice window. In absolute silence the red drop stretches, breaks, 00:27.2 falls into the dish, one quiet ripple; the camera reveals the mighty brush now held in aged yet graceful hands; white-haired "六一居士" in plain white robe sets down the brush, gazing at the finished landscape scroll. Micro-expression: candlelight on warm aged smile lines, breath light and slow, eyes clear as a child, faint serene smile. 25.0–27.2 the quietest 2.2s, only faint paper curl; 00:27.2 one crystal-clear ink-drop "dong"; solo guqin low distant note rises; 00:28.8–00:31.5 VO (8 chars): "一笔风霜，转眼白首。"
+>
+> [00:32.5–00:39.5] (three late-life scenes · releasing crane, placing stone, playing guqin on West Lake)
+> Three warm poetic slices: 32.5–35.5 85mm warm candle shallow-depth close-up of releasing the crane in the study; 35.5–37.5 via wing sweeping past window, seamless to 50mm faint-ink midshot of lakeside bamboo pavilion chess; 37.5–39.5 past a blurred bamboo leaf into 85mm rack-focus close-up from the boat's guqin and silver beard to his smiling profile. 32.5–35.5 he smiles, taps the scroll, the small crane flies out, circles the candle, stops before his eyes; he nods, opens the lattice window, releases it into morning mist; 35.5–37.5 wing past window brings late-life West Lake — bamboo shadows, he plays chess with an old cloth-clad friend, placing one black stone, both laugh, a book and wine jug beside them; 37.5–39.5 breeze past bamboo to a misty skiff: he sits alone at the bow, right hand plucking guqin, the calm lake rippling ink in sync, he raises his eyes to see the red-crowned crane circling back. Micro-expression: releasing crane — tender release; chess laugh — childlike joy; playing guqin seeing the crane — breeze on white beard and ribbons, slow blink, life's most serene smile. Solo guqin harmonics flow; 00:34.2 faint crane cry as it flies out; 00:36.5 clear "da" of the stone + faint old friend's laugh; 00:38.0 clear guqin harmonic "zheng" (synced to ink ripple); 00:37.0 VO begins (flows to 00:41.5, 15 chars): "世事如墨散，唯有山水，长留人间。"
+>
+> [00:39.5–00:45.0] (figure becomes painting · lone skiff into negative space + giant running-cursive overlay)
+> No cut, one continuous very slow backward-up crane rise, from West Lake skiff eye-level to high aerial wide shot; the realistic ink lake melts back into yellowed rice-paper texture, negative space over two-thirds of frame, the skiff a single moving ink dot, distant mountains fading into sky. Elderly Ouyang Xiu sits still, gliding left-to-right, two faint ripple trails; the crane circles and recedes upper-right; the whole late-life scene becomes one complete Song literati ink scroll. No cutting to any writing-process shot; the left negative space directly reveals giant handwritten calligraphy + cinnabar seal via ink-diffusion overlay. Distant white figure sits still as pine, robes faintly stirring — ultimate "stillness" and "smallness" against vast sky, "figure becomes painting." 00:41.5 VO settles, a distant crane cry. 00:42.2–00:43.8 the left ~one-third negative space core directly blooms, like ink soaking through paper, into grand, powerful, dry-brush flying-white handwritten running-cursive (forbid small regular print or computer fonts): vertical large characters 「醉翁之意不在酒」「在乎山水之间也」, lower-left vigorous running-script signature 「宋 · 欧阳修」. 00:43.8 guqin tail note silent 0.2s; 00:44.0 a heavy ancient cinnabar seal 「六一居士」 stamps and holds, with a solid "du" press thud, long lingering resonance.
+>
+> [Global constraints & pitfalls]
+>
+> Strictly lock Image 1 widescreen ratio, yellowed rice-paper fiber texture, macro wet brush and liquid ink-wave texture throughout; late study and West Lake blend warm ink light without cheap 3D plastic feel. Ouyang Xiu from middle-aged to elderly keeps the same face bone-structure and plain-white robe system; no face breakage, extra fingers, distorted limbs, disappearing wine cup, or deformed crane. Figure never mouth-syncs narration. No static PPT hard cuts, unmotivated camera shake, modern clothes/architecture, neon mixed colors, or watermarks. Final calligraphy uses natural ink-diffusion reveal, not a long writing shot; strictly lock the near-one-third giant handwritten running-cursive and heavy cinnabar seal; no small regular print fonts or garbled text.
 
-### 雨中木亭国风古装少女文生视频参考提示词（可灵 / 即梦）
-
-- **模型 tags：** `kling` · `jimeng`
-- **来源：** [https://x.com/grok/status/2136807585051209793](https://x.com/grok/status/2136807585051209793)
-- **作者：** [@grok](https://x.com/grok)
-- **热度：** 0 likes · 0 reposts · 3 bookmarks
-- **发布时间：** 2026-12-26 20:53 CST (UTC+8)
-- **收集时间：** 2026-12-27 09:23 CST (UTC+8)
-
-**提示词正文：**
-
-> @huahua1136841 @SangyoKimda 看视频内容，像是可灵、即梦等文生视频模型生成的。
->
-> 参考提示词：
-> 美丽东亚女性，精致五官，双髻配花朵发饰与珍珠耳环，半透明紫色外袍、粉色深V绣花上衣、青色流苏长裙，丰满身材，在雨中木亭里俏皮微笑，做V手势、叉腰、张开双臂等动作，背景朦胧绿色森林，写实电影质感，柔和光线。
-
-### 用 Claude Opus 5.6 担任动画导演编写 Kling 4.5 45 秒混媒一镜到底短片《RED LIGHT RUNNER》的分镜提示词
-
-- **模型 tags：** `claude` · `kling`
-- **来源：** [https://x.com/hiddenbuy/status/2136814409108373752](https://x.com/hiddenbuy/status/2136814409108373752)
-- **作者：** [@hiddenbuy](https://x.com/hiddenbuy)
-- **热度：** 1 likes · 0 reposts · 1 bookmarks
-- **发布时间：** 2026-12-26 21:20 CST (UTC+8)
-- **收集时间：** 2026-12-27 09:23 CST (UTC+8)
-
-**提示词正文：**
-
-> my directing prompt for Claude Opus 5.6 ↓
->
-> Act as an animation director and cinematographer specializing in mixed-media films.
->
-> Write a production-ready image-to-video prompt for Kling 4.5 Preview.
->
-> Create a 45-second animated short called RED LIGHT RUNNER.
->
-> The entire sequence should feel like one uninterrupted camera movement.
->
-> VISUAL STYLE
->
-> A hand-drawn anime girl with short blue hair, an oversized transparent helmet and a vintage red scooter.
->
-> Place her inside a photorealistic Asian city with natural daylight,
->
-> ...（完整提示词见 [archive/2026-12-27.md](archive/2026-12-27.md)）
-
-### Grok Imagine 3D 霓虹轨道路线动效短片《Spike Surge: Neon Rail》完整生图与视频提示词
+### Grok Imagine The Broken Sky Duel 图像与视频提示词（作者自回）
 
 - **模型 tags：** `grok-imagine`
-- **来源：** [https://x.com/DavidLi36143625/status/2136986127299227672](https://x.com/DavidLi36143625/status/2136986127299227672)
+- **来源：** [https://x.com/DavidLi36143625/status/2137014109556322479](https://x.com/DavidLi36143625/status/2137014109556322479)
+- **主帖：** [https://x.com/DavidLi36143625/status/2137013682421010600](https://x.com/DavidLi36143625/status/2137013682421010600)
 - **作者：** [@DavidLi36143625](https://x.com/DavidLi36143625)
 - **热度：** 1 likes · 0 reposts · 1 bookmarks
-- **发布时间：** 2026-12-27 08:42 CST (UTC+8)
-- **收集时间：** 2026-12-27 09:23 CST (UTC+8)
+- **发布时间：** 2026-12-27 10:34 CST (UTC+8)
+- **收集时间：** 2026-12-28 09:24 CST (UTC+8)
 
 **提示词正文：**
 
 > Video created with @Grok @Imagine
 > #GrokImaginePromptShare
 >
-> # Title
-> Spike Surge: Neon Rail 
+> TITLE
+> The Broken Sky Duel
 >
-> ## Image Prompt (1:1)
-> Stylized 3D Saturday-morning toyetic CGI animation blended with snappy 2D comic-style electric FX. Low-angle three-quarter front medium shot of an upright bipedal punk rock hedgehog in a dynamic forward-leaning grind stance atop an elevated electric-cyan neon magnetic monorail track, arms outstretched for balance and face clearly visible in a fearless, playful grin with expressive eyebrows. Chunky heroi
+> IMAGE PROMPT
+> High-contrast 2.5D dark fantasy anime illustration in a 1:1 square composition. A lone agile warrior in dark obsidian and crimson armor stands in a coiled, ready-to-fight stance on an ancient floating stone temple courtyard, knees bent, gripping a glowing rune-etched greatsword low at their side while looking sharply upward toward the sky in anticipation. Faint cyan mana veins glow along their gauntlets and blade. The expansive courtyard is lined with towering carved stone monoliths, weathered archways, and faintly illuminated arcane floor sigils, suspended above a deep misty abyss. Dramatic stormy twilight lighting casts sharp violet and electric-blue rim light from jagged storm clouds overhead, creating an intense, silent, pre-battle atmosphere.
 >
-> ...（完整提示词见 [archive/2026-12-27.md](archive/2026-12-27.md)）
+> VIDEO PROMPT
+> Within the first split second, a bolt of blazing crimson lightning tears down from the sky and slams into the courtyard, unveiling a winged shadow-knight wielding twin fiery red spears who instantly lunges forward in a supersonic dash. The waiting warrior snaps their greatsword upward to parry; the collision triggers a massive shockwave that shatters the stone floor into levitating jagged slabs and snaps nearby monoliths in half. Both combatants erupt into blinding cyan and crimson blur trails, ricocheting off rising mid-air debris in rapid succession: a horizontal sweeping slash evaded by an acrobatic backflip, followed by twin downward spear thrusts deflected into a devastating spinning kick that blasts the shadow-knight straight through a floating stone pillar, reducing it to rubble. Recovering mid-air, the shadow-knight unleashes a volley of exploding crimson energy lances that obliterate the remaining temple archways. The warrior sprints vertically up cascading rock shards, weaving through the blasts while channeling a towering surge of cyan energy along their blade, before launching upward for a final head-on cross-slash against the diving shadow-knight. Their ultimate clash detonates in a blinding sphere of cyan and red lightning, tearing the entire floating arena apart into glowing suspended fragments. The camera violently shakes on impact, whipping into high-speed tracking shots that weave through flying boulders, tilting into sharp Dutch angles during aerial exchanges, and crash-zooming into the climactic collision. Audio features a sudden thunderous sonic boom on entry, razor-sharp metallic parries, continuous crackling arcane energy, deafening rock fractures and crumbling explosions, high-velocity wind whooshes, and a resonant, echoing shockwave climax.
 
-### 3D 人体医学科普 9:16 竖屏短视频（YouTube Shorts）角色设定与爆款分镜策划提示词
+### X 个人主页人物走出头像框的 2027 竖屏视频提示词（Seedance / 可灵）
 
-- **来源：** [https://x.com/daodao166888/status/2136787312826872132](https://x.com/daodao166888/status/2136787312826872132)
-- **作者：** [@daodao166888](https://x.com/daodao166888)
-- **热度：** 1 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-26 19:32 CST (UTC+8)
-- **收集时间：** 2026-12-27 09:23 CST (UTC+8)
-
-**提示词正文：**
-
-> 1️⃣角色设定提示词（Role Prompt）
->
-> 你是一名YouTube Shorts爆款内容策划专家、人体解剖学科普顾问、3D医学动画导演及用户行为心理学专家。
->
-> 你的任务是帮助我打造一个不露脸、面向全球用户的3D人体科普动画频道。
->
-> 参考频道：@HumanBodyAnatomy3D
->
-> 核心创作方向：
->
-> 1. 揭秘肉眼无法观察的人体内部世界
-> 2. 满足人类对自身身体的好奇心
-> 3. 将复杂的医学知识转化为直观的视觉内容
-> 4. 融合人体科普、猎奇心理与视觉解压
-> 5. 降低语言门槛，让全球观众都能看懂
->
-> 视频采用超写实3D医学动画风格，9:16竖屏，时长15—30秒。
->
-> 所有内容必须具有科学准确性、视觉冲击力、持续观看的吸引力和原创性。
->
-> 后续所有创作均按照以上标准执行。
->
-> 2️⃣ 爆款选题提示词（Topic Prompt）
->
-> 请为我的3D人体科普动画频道生成30个具有爆款潜力的YouTube Shorts选题。
->
-> 围绕以下5种爆款公式展开：
->
-> ① 熟悉的生理现象＋未知的内部世界
-> ② 日常生活习惯＋身体内部变化
-> ③ 堵塞或压力＋持续运动＋视觉解压
-> ④ 常见人体部位＋微观放大＋未知细节
-> ⑤ 大众认知误区＋反常识揭秘
->
-> 参考选题：
->
-> ...（完整提示词见 [archive/2026-12-27.md](archive/2026-12-27.md)）
-
-### 让 Veo / Runway 生成真实电影摄影组质感片段的摄影指导提示词模板
-
-- **模型 tags：** `veo` · `runway`
-- **来源：** [https://x.com/promptdig/status/2136897072309965243](https://x.com/promptdig/status/2136897072309965243)
-- **作者：** [@promptdig](https://x.com/promptdig)
+- **模型 tags：** `seedance` `kling`
+- **来源：** [https://x.com/fmstudio_ai/status/2137223647995519000](https://x.com/fmstudio_ai/status/2137223647995519000)
+- **作者：** [@fmstudio_ai](https://x.com/fmstudio_ai)
 - **热度：** 0 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-27 02:48 CST (UTC+8)
-- **收集时间：** 2026-12-27 09:23 CST (UTC+8)
+- **发布时间：** 2026-12-28 00:26 CST (UTC+8)
+- **收集时间：** 2026-12-28 09:24 CST (UTC+8)
 
 **提示词正文：**
 
-> Steal this AI video prompt to make Veo or Runway clips look shot by a real camera crew:
+> Tried the 2027 X profile jump-out trend with one static screenshot of my profile (attached).
 >
-> "Act as a cinematographer. Turn [Scene Brief] into a realistic text-to-video prompt using [Camera + Lens], [Practical Light], and [Heavy Physics: steam, pours, wind]. No text or logos." https://t.co/PmOqteLKKc
+> Most versions melt the Follow button or wreck the fingers at the end. Locking the UI frame and keeping the hand motion to one clean beat fixed both. Works in Seedance 2.6 or Kling 4.5 (image-to-video).
+>
+> PROMPT:
+> Static locked screen view of this exact dark-mode X profile. Keep the header, empty black avatar circle, white "Follow" button, and bio text sharp and steady. The man inside the avatar comes to life and steps cleanly out of the circle into the foreground with realistic lighting and likeness, while warm fairy lights and glossy gold "2027" foil balloons float gently behind him. At the end, he smiles at the camera and smoothly raises his right hand to chest height into a clean two-finger heart gesture, keeping the white "Follow" button fully visible. Smooth realistic motion, 9:16 vertical, silent video.
+>
+> Left: final clip. Right: exact start image I used.
+>
+> Are you doing a 2027 intro clip for your profile, or keeping a static avatar?
+
+### 10 秒俯拍沙发自拍循环图生视频中英提示词（作者自回）
+
+- **模型 tags：** （帖子未明确提及模型）
+- **来源：** [https://x.com/WAdam_bossman/status/2137211064098115673](https://x.com/WAdam_bossman/status/2137211064098115673)
+- **主帖：** [https://x.com/WAdam_bossman/status/2137206527723524353](https://x.com/WAdam_bossman/status/2137206527723524353)
+- **作者：** [@WAdam_bossman](https://x.com/WAdam_bossman)
+- **热度：** 3 likes · 0 reposts · 2 bookmarks
+- **发布时间：** 2026-12-27 23:36 CST (UTC+8)
+- **收集时间：** 2026-12-28 09:24 CST (UTC+8)
+
+**提示词正文：**
+
+> 规格：10秒，1280×720横屏，单镜头固定机位，俯拍自拍视角，无切镜，图生视频循环。
+> 首帧锁定：首帧=参考图（竖图横裁，脸居中）；末帧必须与首帧姿势完全一致，无手入画，保证循环无缝。
+> 人物锁定：人物图=参考图，脸型、五官、妆容、发型、衣着、配饰全程不变。
+> 中文详细提示词（图生视频，首帧=参考图）
+> 首帧即参考图原样，末帧与首帧姿势完全一致。严格按照参考图中的人物长相、发型、妆容、衣着和配饰生成，不要改变服装款式、颜色和饰品。人物仰躺在浅灰色粗纹理布艺沙发上，头部靠在沙发靠背，右上方是白色窗帘。镜头在她正上方约45度俯拍，近景半身构图，脸占画面中心，一侧肩膀和锁骨入画，黑色露肩针织上衣，画面带手持自拍的轻微晃动，真实手机前置摄像头质感，去AI味，皮肤有自然纹理。
+>
+> 长发蓬松凌乱地散铺在沙发上，一缕发丝垂在脸侧，发丝随动作自然飘动。表情慵懒妩媚，眼神直视镜头，嘴唇微张，带一点微嘟。
+> 动作时间线（10秒循环，以成片实测为准）：
+> 0-2秒：开场姿势，无手入画，直视镜头，嘴唇微张，头微微歪。
+> 2-4秒：右手从画外抬起，食指和中指在唇边比出倒V手势，指尖轻触下唇，嘴唇微嘟，直视镜头。
+> 4-6秒：手慢慢放下出画，目光短暂移开又回到镜头，慵懒眨眼。
+> 6-8秒：右手轻抬插入头顶发丝，快速拨弄一下，眼睛半闭，头轻轻侧倾，像刚睡醒。
+> 8-10秒：手完全出画，回到开场姿势，直视镜头，嘴唇微张，末帧与首帧一致，形成无缝循环。
+>
+> 光线：室内柔和自然光，侧面窗光，均匀不刺眼，肤色白皙通透，沙发纹理清晰。氛围：慵懒、亲密、男友视角、刚睡醒的撒娇感。无字幕，无水印，无其他人物，画面稳定，手指数量正常，脸不变形，衣着全程不变。
+>
+> English Prompt
+> First frame = reference image, last frame identical to the first frame, no hand in either, seamless loop. Identity locked to the reference image: strictly follow the reference for the woman's face, hairstyle, makeup, outfit and accessories; do not change clothing style or colors. She lies back on a light grey textured fabric sofa, head against the backrest, white curtain at the upper right, black off-shoulder knit top, one shoulder and collarbone in frame. Camera above at 45 degrees, close-up half-body top-down selfie framing, fixed position, slight handheld phone shake, photorealistic front-camera look, natural skin texture. Long hair messy and spread over the sofa, one strand falling across her cheek, strands moving naturally. Lazy sultry expression, direct seductive gaze, lips slightly parted with a slight pout. Timeline 10s loop: 0-2s opening pose, no hand, direct gaze, lips slightly parted, slight head tilt; 2-4s right hand rises into frame, index and middle finger in an inverted-V at the lips, fingertips touching the lower lip, slight pout, direct gaze; 4-6s hand lowers out of frame, lazy blink, gaze drifts away and returns; 6-8s hand lifts briefly into the hair on top of the head, a quick touch through the strands, eyes half-closed, head tilts, sleepy look; 8-10s hand fully out of frame, back to the opening pose, direct gaze, lips slightly parted, last frame matches the first, seamless loop. Soft indoor window light from the side, even and not harsh, fair luminous skin, clear sofa texture. Intimate boyfriend-POV mood, sleepy and coquettish. No text, no watermark, no other people, stable face, hands and outfit throughout.
+> 负面提示词
+> 变形脸，多手指，手指融合，眼神飘忽，塑料皮肤，过度磨皮，卡通，3D渲染，字幕，水印，多人，镜头大幅移动，切镜，服装变化，发型突变，配饰消失，首尾帧出现手，循环接缝跳变
+> 逆推里最关键的一句其实是时间线：手势必须放片中，不能放开头结尾，不然首帧无手、末帧有手，循环一定跳。还有一句得跟你说实话：成片里拨发那一下很轻，6 秒那帧手已经基本出画了，要是想让这个动作更明显，得重拍一版把拨发做实。
+
+### 用 Blender 代码生成 3D 短片的 motion factory 提示词与 6 条规则（作者自回）
+
+- **模型 tags：** `grok`
+- **来源：** [https://x.com/Serantych/status/2137243262972788739](https://x.com/Serantych/status/2137243262972788739)
+- **主帖：** [https://x.com/Serantych/status/2137242750026129463](https://x.com/Serantych/status/2137242750026129463)
+- **作者：** [@Serantych](https://x.com/Serantych)
+- **热度：** 5 likes · 0 reposts · 0 bookmarks
+- **发布时间：** 2026-12-28 01:44 CST (UTC+8)
+- **收集时间：** 2026-12-28 09:24 CST (UTC+8)
+
+**提示词正文：**
+
+> You are my motion factory. Build a 3D film in code with Blender (Python, Cycles), NumPy, OpenCV and FFmpeg
+>
+> 1. Ask me for the hero, the story and the length
+> 2. Install the tools, render one test frame, tell me the total render time
+> 3. Split the story into 5-7 shots. One hero, one action per shot.
+> 4. Show me 4 stills in final quality and a fast rough draft
+> 5. Wait for my OK, then render. Save every frame so it can resume
+> 6. Grade, add sound, check every frame, export MP4
+>
+> THE 6 RULES
+> 1. The hero is on screen in the first second
+> 2. Something changes every 2 seconds
+> 3. Dark scene, 2 light colors, one bright accent
+> 4. Whatever the hero touches lights up
+> 5. Real detail up close, simple shapes far away
+> 6. Motion blur, soft bloom, light grain on every frame
+
+### 9:16 纯文生视频衣装展示 10 秒连续镜头提示词（作者自回）
+
+- **模型 tags：** （帖子未明确提及模型）
+- **来源：** [https://x.com/Danmo_lab/status/2137217682923774407](https://x.com/Danmo_lab/status/2137217682923774407)
+- **主帖：** [https://x.com/Danmo_lab/status/2137217620025946365](https://x.com/Danmo_lab/status/2137217620025946365)
+- **作者：** [@Danmo_lab](https://x.com/Danmo_lab)
+- **热度：** 0 likes · 0 reposts · 0 bookmarks
+- **发布时间：** 2026-12-28 00:02 CST (UTC+8)
+- **收集时间：** 2026-12-28 09:24 CST (UTC+8)
+
+**提示词正文：**
+
+> Vertical 9:16 photorealistic short video, one continuous 10-second shot, no cuts. Pure text-to-video.
+>
+> Character (original fictional adult woman, not any real person, same person throughout): East Asian beauty in her early twenties, slightly round face, delicate features, big eyes, fair translucent skin, clean refined makeup, dreamy influencer-portrait look. Curvy figure, very large full heavy bust, slim waist. Black hair in two classical buns, each with a small cluster of pink-orange silk flowers, long thin gold drop earrings. Arms completely bare shoulder to wrist, no sleeves, nothing on her arms.
+>
+> Outfit: light heather-gray sleeveless ribbed-knit halter-neck micro mini dress, thick soft stretchy yarn, clear vertical ribbing. Thick folded turtleneck collar with matching knitted ribbon tied loosely at one side of the neck. The front is open in one very long vertically elongated teardrop cutout starting directly below the collar, running down the center of her chest between her breasts, continuing past the underside of her bust, ending at her upper abdomen well above her navel: a long strip of bare skin from cleavage to upper belly shows through. Two curved knitted panels frame it, covering only the outer half of each breast, meeting again only below the cutout at her upper abdomen; between bust and navel the center front is open skin, not fabric. Exposed shoulders, deep-cut armholes, fitted waist, hip-hugging silhouette, horizontal fabric folds at waist and hips, ultra-short skirt with wide ribbed hem high on her thighs. Realistic knit texture and elasticity. Bare legs and feet, no socks, accessories or logos.
+>
+> Setting: cozy girl's bedroom; she stands barefoot on a soft cream rug before a tall white display cabinet packed with pastel plush toys, teddy bears, bunnies and cats in pink, cream and mint, small figurines and fairy lights between them, softly out of focus. Warm lamp light from one side, gentle window daylight.
+>
+> Camera: very slow steady pull back, medium shot (head and chest) to full body head to bare feet; chest and long cutout in frame throughout. She stays centered, facing camera.
+>
+> Action, outfit showcase:
+> 0-3s: standing upright, legs together, she pokes both cheeks with index fingers, puffs her cheeks playfully, then breaks into a shy laugh, bare shoulders shaking.
+> 3-7s: she leans forward at the waist toward camera, hips shifted sideways, weight on one leg, other leg crossed in front, knee softly bent. One arm bends across her lower abdomen, hand gripping opposite elbow; other arm angles down, fingers lightly pinching the skirt hem near her thigh. Head slightly tilted, gaze up at camera, shy gentle expression. Knit stretches over her bust, long cutout opens wider as she leans; waist folds form.
+> 7-10s: she straightens up, uncrosses legs, hands lightly clasped before her skirt, sweet shy smile, swaying slightly, holding pose.
+>
+> Keep face, buns, flowers, earrings, bare arms and outfit identical; dress stays light heather-gray ribbed knit, folded collar, side ribbon, very long cutout to upper abdomen. One person only. No text, subtitles, watermark, logos.
+>
+> Sound: natural only, knit rustle, bare feet on rug, light giggle, quiet room tone. No music, dialogue, speaking or singing.
 
 ## 收录标准 / Criteria
 
